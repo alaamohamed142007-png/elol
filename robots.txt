@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alaamohamed142007-png.github.io/elol/sitemap.xml
