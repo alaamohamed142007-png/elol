@@ -1,0 +1,308 @@
+/* إلول — مشغّل صوت المحاضرة + سطور الخصوصية
+   الصوت بيتعمل من فيديو المحاضرة نفسه (audio/lecture-NN.m4a) وبيتخزن
+   أوفلاين أول مرة يتشغّل، زي الـPDF. */
+
+/* ---------- سطر الخصوصية ---------- */
+
+.ll-priv {
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: #6f675d;
+}
+
+.ll-priv-gate {
+  margin: 10px 0 14px;
+  padding: 8px 12px;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  font-size: 12px;
+}
+
+.ll-cm > .ll-priv {
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #efe6d8;
+  color: #6f675d;
+}
+
+/* ---------- مشغّل صوت المحاضرة ---------- */
+
+.ll-audio-slot {
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+}
+
+.la-bar {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 12px;
+  border: 1px solid #e2d7c8;
+  border-radius: 14px;
+  background: #f7f0e6;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+}
+
+.la-play {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ll-teal, #3c7d68);
+  color: #fff;
+  font-size: 15px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.la-play:active { transform: scale(0.96); }
+
+.la-mid {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.la-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.la-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ds-ink, #33302b);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.la-time {
+  flex: 0 0 auto;
+  font-size: 11px;
+  color: var(--ds-ink-4, #9a9186);
+  font-variant-numeric: tabular-nums;
+}
+
+.la-track {
+  position: relative;
+  height: 6px;
+  margin-top: 7px;
+  border-radius: 6px;
+  background: #e2d7c8;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.la-fill {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  bottom: 0;
+  width: 0%;
+  border-radius: 6px;
+  background: var(--ll-teal, #3c7d68);
+}
+
+.la-note {
+  margin: 6px 2px 0;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: #8c4a5d;
+}
+
+.la-note[hidden] { display: none; }
+
+/* ---------- وضع المذاكرة: خط أكبر + ثيم ليلي ---------- */
+
+.ll-study-toggle-slot {
+  display: flex;
+  justify-content: flex-start;
+  margin: 12px 0 2px;
+}
+
+.lst-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 14px 0 12px;
+  border: 1px solid #e2d7c8;
+  border-radius: 999px;
+  background: #f7f0e6;
+  color: var(--ds-ink, #33302b);
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lst-btn .lst-ico {
+  font-size: 15px;
+  line-height: 1;
+  color: var(--ll-teal, #3c7d68);
+}
+
+.lst-switch {
+  position: relative;
+  width: 38px;
+  height: 22px;
+  border-radius: 999px;
+  background: #ded2c0;
+  transition: background 0.16s ease;
+  flex: 0 0 auto;
+}
+
+.lst-dot {
+  position: absolute;
+  top: 3px;
+  inset-inline-start: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+  transition: transform 0.16s ease;
+}
+
+.lst-btn[aria-pressed="true"] {
+  border-color: var(--ll-teal, #3c7d68);
+  background: #e4efe9;
+  color: #2f6a56;
+}
+
+.lst-btn[aria-pressed="true"] .lst-switch { background: var(--ll-teal, #3c7d68); }
+.lst-btn[aria-pressed="true"] .lst-dot { transform: translateX(-16px); }
+
+/* خط أكبر لقراءة المحتوى */
+
+html.ll-big .ll-card h3.ll-title { font-size: 23px; }
+html.ll-big .ll-ess-ar { font-size: 16.5px; line-height: 1.8; }
+html.ll-big .ll-ess-en { font-size: 13.5px; line-height: 1.6; }
+html.ll-big .ll-map-t { font-size: 16px; line-height: 1.75; }
+html.ll-big .ll-topics { font-size: 14.5px; line-height: 1.75; }
+html.ll-big .ll-cm-text { font-size: 15px; }
+html.ll-big .ll-reader-hint { font-size: 14px; }
+html.ll-big .ll-dua,
+html.ll-big .ll-hadith,
+html.ll-big .ll-ayah { font-size: 15.5px; line-height: 1.9; }
+html.ll-big .ll-opt { font-size: 15.5px; min-height: 50px; }
+html.ll-big .ll-st-q { font-size: 16.5px; line-height: 1.7; }
+html.ll-big .ll-dhikr-text { font-size: 16.5px; }
+html.ll-big .ll-chip { font-size: 15px; min-height: 48px; }
+html.ll-big .shim-p { font-size: 16px; line-height: 1.9; }
+html.ll-big .ll-ess-k { font-size: 13px; }
+
+/* ثيم ليلي للقراءة */
+
+html.ll-night {
+  color-scheme: dark;
+  --ds-page: #171a19;
+  --ds-raised: #1f2422;
+  --ds-ink: #e9e3d7;
+  --ds-ink-2: #b4ab9c;
+  --ds-ink-4: #8b8377;
+  --ds-hairline: #39413d;
+  --ll-sand: #232927;
+}
+
+html.ll-night body { background: #171a19; color: var(--ds-ink); }
+
+html.ll-night .ll-sheet-bar { background: #1b201e; }
+
+html.ll-night .ll-card,
+html.ll-night .ll-ess,
+html.ll-night .ll-khair,
+html.ll-night .ll-search-box,
+html.ll-night .ll-hit,
+html.ll-night .ll-quiz-score,
+html.ll-night .ll-opt,
+html.ll-night .ll-points li,
+html.ll-night .ll-tabs,
+html.ll-night .ll-dhikr-item,
+html.ll-night .ll-q-reveal,
+html.ll-night .ll-st-item,
+html.ll-night .ll-cm-item,
+html.ll-night .ll-offline {
+  background: #1f2422;
+  border-color: #39413d;
+  color: var(--ds-ink);
+}
+
+html.ll-night .ll-poll {
+  background: linear-gradient(180deg, #24352f, #1f2422);
+  border-color: #39413d;
+}
+
+html.ll-night .ll-flash {
+  background: linear-gradient(180deg, #242a27, #1f2422);
+  border-color: #3c7d68;
+}
+
+html.ll-night .ll-study-btn,
+html.ll-night .ll-st-btn,
+html.ll-night .ll-st-opt,
+html.ll-night .ll-poll-wa,
+html.ll-night .ll-resume,
+html.ll-night .ll-adhkar-btn {
+  background: #262c29;
+  border-color: #39413d;
+  color: var(--ds-ink);
+}
+
+html.ll-night .ll-study-btn:hover { background: #2f6a56; color: #fff; }
+
+html.ll-night .ll-study-btn.is-on {
+  background: #23413a;
+  border-color: #3c7d68;
+  color: #d6ecdf;
+}
+
+html.ll-night .ll-map-wrap { background: #1b201e; border-color: #39413d; }
+html.ll-night .ll-bar { background: #2c332f; }
+html.ll-night .ll-search-clear { background: #2c332f; color: var(--ds-ink-2); }
+
+html.ll-night .ll-cm-field input,
+html.ll-night .ll-cm-field textarea {
+  background: #141817;
+  border-color: #39413d;
+  color: var(--ds-ink);
+}
+
+html.ll-night .ll-cm-field > span { color: #8b8377; }
+
+html.ll-night .ll-poll-btn { background: #23413a; border-color: #3c7d68; color: #dff0e7; }
+
+html.ll-night .ll-dl { border-color: #39413d; color: #7fbfa6; }
+
+html.ll-night .lst-btn { background: #262c29; border-color: #39413d; color: var(--ds-ink); }
+html.ll-night .lst-btn[aria-pressed="true"] { background: #23413a; border-color: #3c7d68; color: #d6ecdf; }
+
+html.ll-night .la-bar { background: #222826; border-color: #39413d; }
+html.ll-night .la-track { background: #333a36; }
+html.ll-night .la-title { color: var(--ds-ink); }
+html.ll-night .ll-priv { color: #a49b8d; }
+html.ll-night .ll-cm > .ll-priv { background: #262c29; color: #b4ab9c; }
+
+html.ll-night .lq-panel { background: #1f2422; color: var(--ds-ink); }
+html.ll-night .lq-head { border-color: #39413d; }
+html.ll-night .lq-field select { background: #141817; border-color: #39413d; color: var(--ds-ink); }
+html.ll-night .lq-x { background: #262c29; border-color: #39413d; color: #b4ab9c; }
+html.ll-night .lq-skip { background: #262c29; border-color: #39413d; color: var(--ds-ink); }
+html.ll-night .lq-seek::-webkit-slider-runnable-track { background: #39413d; }
+html.ll-night .lq-seek::-moz-range-track { background: #39413d; }
+html.ll-night .lq-note { background: #262c29; color: #b4ab9c; }
+html.ll-night .lq-note.is-bad { background: #3a2730; color: #f0b9c7; }

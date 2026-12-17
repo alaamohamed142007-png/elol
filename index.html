@@ -11,6 +11,8 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="author" content="إلول" />
     <link rel="canonical" href="https://alaamohamed142007-png.github.io/elol/" />
+    <link rel="stylesheet" href="./quran.css" />
+    <link rel="stylesheet" href="./extras.css" />
     <link rel="icon" type="image/png" href="./icon.png" />
     <link rel="apple-touch-icon" href="./icon.png" />
 
@@ -95,6 +97,15 @@
       .elol-dl svg{width:15px;height:15px;flex:none}
       .ll-big .elol-dl{flex:none;align-self:center;margin:2px 14px 10px}
     </style>
+    <script>
+      /* وضع المذاكرة: يطبّق الاختيار المحفوظ قبل أول رسم للصفحة */
+      try {
+        if (localStorage.getItem('elol-study-v1') === '1') {
+          document.documentElement.classList.add('ll-big');
+          document.documentElement.classList.add('ll-night');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root">
@@ -175,6 +186,8 @@
       </div>
     </div>
 
+    <script src="./extras.js" defer></script>
+    <script src="./quran.js" defer></script>
     <script>
       /* offline support + video download (added 2026-12-17) */
       (function () {
