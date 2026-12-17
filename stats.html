@@ -101,8 +101,15 @@
       return '<div class="row"><span class="muted">' + r[0] + '</span><b>' + r[1] + '</b></div>';
     }).join('');
 
-    el('note').textContent = 'الأرقام دي من سجل الزوار اللي الموقع بيكتبه لوحده. آخر تحديث: ' +
-      d.generated_at + '. ' + (d.source || '');
+    var when = d.generated_at;
+    try {
+      var dt = new Date(when);
+      var hh = dt.getHours(), mm = dt.getMinutes();
+      when = dt.getDate() + '/' + (dt.getMonth() + 1) + ' الساعة ' + ((hh % 12) || 12) + ':' + ('0' + mm).slice(-2) +
+        ' ' + (hh < 12 ? 'ص' : 'م');
+    } catch (e) {}
+    el('note').textContent = 'الأرقام دي من سجل الزوار اللي الموقع بيكتبه لوحده، وبتتحدّث لما تطلبها. آخر تحديث: ' +
+      when + '.';
   }
 
   function open() {
