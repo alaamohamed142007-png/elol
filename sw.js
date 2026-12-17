@@ -2,7 +2,7 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v6';
+const VERSION = 'v7';
 const SHELL = 'elol-shell-' + VERSION;
 const RUNTIME = 'elol-runtime-' + VERSION;
 const QURAN_CACHE = 'elol-quran-audio-v1';
