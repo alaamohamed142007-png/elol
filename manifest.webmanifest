@@ -12,7 +12,7 @@
   "theme_color": "#f2ebdf",
   "categories": ["education"],
   "icons": [
-    { "src": "./icon-elol-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icon-elol-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "./icon-elol-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-elol-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
