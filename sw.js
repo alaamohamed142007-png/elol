@@ -71,7 +71,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL);
     const core = [abs('./'), abs('index.html'), abs('og-cover.jpg'), abs('icon.png'),
-      abs('ghalati.html'), abs('ghalati.css'), abs('ghalati.js'),
+      abs('ghalati.html'), abs('ghalati-v1.css'), abs('ghalati-v1.js'),
       abs('mistakes-v1.css'), abs('mistakes-v1.js')]
       .concat(AUDIO.map((f) => abs('audio/' + f)));
     await Promise.all(core.map(async (u) => {
