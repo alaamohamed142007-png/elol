@@ -60,6 +60,12 @@
     while (app.firstChild) app.removeChild(app.firstChild);
   }
 
+  function countWord(n) {
+    if (n === 1) return 'سؤال واحد';
+    if (n === 2) return 'سؤالين';
+    return arNum(n) + ' أسئلة';
+  }
+
   function lectureLabel(it) {
     if (it.lec) return 'محاضرة ' + arNum(it.lec) + (it.lecName ? ' · ' + it.lecName : '');
     return it.lecName || 'امتحان';
@@ -112,7 +118,7 @@
     var hn = el('p', 'gh-hero-n');
     hn.appendChild(document.createTextNode('عندك '));
     hn.appendChild(el('b', null, arNum(list.length)));
-    hn.appendChild(document.createTextNode(list.length === 1 ? ' سؤال غلط' : ' سؤال غلط'));
+    hn.appendChild(document.createTextNode(list.length === 1 ? ' سؤال غلط' : ' أسئلة غلط'));
     hero.appendChild(hn);
     hero.appendChild(el('p', 'gh-hero-s',
       'من ' + arNum(order.length) + (order.length === 1 ? ' محاضرة' : ' محاضرات') + ' · محفوظين على جهازك لوحده'));
@@ -128,7 +134,7 @@
       var sec = el('section', 'gh-g');
       var head = el('h2', 'gh-gt');
       head.appendChild(document.createTextNode(lectureLabel(group[0])));
-      head.appendChild(el('span', null, arNum(group.length)));
+      head.appendChild(el('span', null, countWord(group.length)));
       sec.appendChild(head);
 
       var ol = el('ol', 'gh-items');
@@ -210,10 +216,9 @@
         var b = el('button', 'gh-opt');
         b.type = 'button';
         var label = it.opts[idx];
+        if (/[A-Za-z]/.test(label)) b.setAttribute('dir', 'ltr');
         if (letters && letters[idx]) b.appendChild(el('b', null, letters[idx]));
-        var span = el('span', null, label);
-        if (/[A-Za-z]/.test(label)) span.setAttribute('dir', 'ltr');
-        b.appendChild(span);
+        b.appendChild(el('span', null, label));
         b.addEventListener('click', function () { answer(idx); });
         box.appendChild(b);
       })(i);
