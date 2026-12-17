@@ -1,0 +1,4 @@
+/* إلول — حالات صندوق تعليقات المحاضرة:
+   خطأ في تحميل التعليقات، وفشل حفظ التعليق. */
+.ll-cm-empty.ll-cm-err{color:#9a4b34}
+.ll-cm-note.ll-cm-fail{color:#9a4b34;font-weight:600}
