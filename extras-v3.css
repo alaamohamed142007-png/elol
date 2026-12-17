@@ -1,0 +1,274 @@
+/* إلول — طبقة تظبيط (v3) · 2026-12-17
+   بتكمّل الستايل اللي ناقص في الصفحة (الهيكل والعارض والزرارات الصغيرة)،
+   وبتصلّح لون المصطلح في بطاقات المصطلحات. مفيش تغيير في اتجاه التصميم:
+   نفس المتغيرات (--ds-*) ونفس الخط Cairo ونفس الكروت. */
+
+/* ===== 1) هيكل الصفحة: كان بيطلع بخط المتصفح الافتراضي ومن غير هوامش ===== */
+.shim-card {
+  padding-inline: 16px;
+  padding-block-end: 34px;
+  font-family: var(--ds-font-text);
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--ds-ink);
+}
+
+.shim-header {
+  padding-block: 4px 2px;
+}
+
+.shim-header-title {
+  margin: 6px 0 0;
+  font-family: var(--ds-font-display);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.34;
+  letter-spacing: -.01em;
+  color: var(--ds-ink);
+}
+
+.shim-header-fact {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: var(--ll-teal-dark);
+}
+
+.shim-header-intro {
+  margin: 8px 0 0;
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: var(--ds-ink-2);
+}
+
+.shim-group {
+  margin-block-start: 24px;
+}
+
+.shim-group-label {
+  margin: 0 0 10px;
+  font-family: var(--ds-font-display);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -.005em;
+  color: var(--ds-ink);
+}
+
+.shim-group-body {
+  display: block;
+}
+
+.shim-p {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: var(--ds-ink-2);
+}
+
+.shim-p:last-child {
+  margin-block-end: 0;
+}
+
+.shim-closing {
+  margin: 16px 0 0;
+  font-size: 12.5px;
+  line-height: 1.85;
+  color: var(--ds-ink-4);
+}
+
+.ll-hello {
+  font-family: var(--ds-font-text);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===== 2) عارض صفحة المحاضرة على الشاشة كلها ===== */
+.shim-viewer[open] {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  border: 0;
+  background: #0b0e0f;
+  color: #f2ece2;
+  font-family: var(--ds-font-text);
+}
+
+.shim-viewer::backdrop {
+  background: #0b0e0f;
+}
+
+.shim-viewer-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  padding: 10px 12px;
+  padding-top: max(10px, env(safe-area-inset-top));
+  border-bottom: 1px solid #ffffff1f;
+  background: #11161a;
+}
+
+.shim-viewer-title {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #f2ece2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shim-viewer-stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 8px;
+}
+
+.shim-viewer-stage img {
+  display: block;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.shim-viewer-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex: none;
+  padding: 10px 14px;
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  border-top: 1px solid #ffffff1f;
+  background: #11161a;
+}
+
+.shim-viewer-step {
+  min-height: 42px;
+  padding: 0 18px;
+  border: 1px solid #ffffff2e;
+  border-radius: 999px;
+  background: transparent;
+  color: #cfe6dc;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.shim-viewer-step:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
+.shim-viewer-count {
+  font-size: 12.5px;
+  color: #a9b7b0;
+  direction: ltr;
+  font-variant-numeric: tabular-nums;
+}
+
+.shim-viewer .ll-sheet-close {
+  border-color: #ffffff2e;
+  background: #ffffff14;
+  color: #f2ece2;
+}
+
+/* ===== 3) زرار القفل (كان زرار المتصفح الافتراضي) ===== */
+.ll-sheet-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 12px;
+  background: var(--ds-raised);
+  color: var(--ds-ink);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.ll-sheet-close:active {
+  background: #efe6d8;
+}
+
+/* ===== 4) شرطة نسبة التصويت في السؤال السريع (كانت مش باينة) ===== */
+/* الصف كان متقسم 4 أعمدة وفيه 3 عناصر، فالشرطة كانت بتاخد عمود عرضه صفر */
+.ll-poll-row {
+  grid-template-columns: auto 1fr auto;
+}
+
+.ll-poll-bar {
+  display: block;
+  min-width: 36px;
+  height: 8px;
+  border-radius: 999px;
+  background: #e8ded0;
+  overflow: hidden;
+}
+
+/* الهوامش الجديدة ضيّقت الصف، فالزرار كان بيلف سطرين */
+.ll-poll-acts {
+  flex-wrap: nowrap;
+}
+
+.ll-poll-btn {
+  padding-inline: 10px;
+  font-size: 13.5px;
+}
+
+.ll-poll-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ll-teal), #9ad9c6);
+}
+
+/* ===== 5) المصطلح في بطاقات المصطلحات: كان أبيض على كريمي ===== */
+.ll-flash-v,
+.ll-flash.is-flipped .ll-flash-v {
+  color: var(--ds-ink);
+}
+
+html.ll-night .ll-flash-v,
+html.ll-night .ll-flash.is-flipped .ll-flash-v {
+  color: #f2ece2;
+}
+
+/* ===== 6) على الشاشات الكبيرة: نفس الخط بس أكبر شوية ===== */
+@media (min-width: 720px) {
+  .shim-card {
+    padding-inline: 24px;
+  }
+
+  .shim-header-title {
+    font-size: 31px;
+  }
+
+  .shim-header-intro,
+  .shim-p {
+    font-size: 15.5px;
+  }
+}
