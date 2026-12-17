@@ -507,3 +507,126 @@ h1 {
   .lp-avatar { width: 52px; height: 52px; }
   .lp-name { font-size: 24px; }
 }
+
+/* ---------- المصطلحات التفاعلية (CSS بس، من غير جافاسكريبت) ----------
+   كل مصطلح إنجليزي في نص المحاضرة جواه checkbox مخفي و label. الضغط على
+   الـ label بيعلّم الـ checkbox، وده اللي بيوّرِي المعنى العربي في مكانه. */
+
+.lp-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 9px 12px;
+  border: 1px dashed #d8c7ae;
+  border-radius: 12px;
+  background: #f8f1e5;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ds-ink-2);
+}
+.lp-hint-i {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-block-start: 1px;
+  border-radius: 50%;
+  background: var(--ll-sand);
+  color: var(--ll-rose);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+.tm { display: inline; }
+
+.tm-c {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  opacity: 0;
+  white-space: nowrap;
+}
+
+.tm-w {
+  display: inline;
+  padding: 0 2px;
+  border-bottom: 1.5px dotted var(--ll-rose);
+  border-radius: 4px;
+  color: var(--ll-teal-dark);
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.tm-w:hover { background: #e9f2ec; }
+
+.tm-c:checked + .tm-w {
+  background: var(--ll-teal);
+  border-bottom-color: transparent;
+  color: #fff;
+}
+
+.tm-c:focus-visible + .tm-w {
+  outline: 2px solid var(--ll-rose);
+  outline-offset: 2px;
+}
+
+.tm-g {
+  display: none;
+  max-width: 100%;
+  margin-inline: 6px 3px;
+  margin-block: 2px;
+  padding: 2px 9px 3px;
+  border-inline-start: 3px solid var(--ll-rose);
+  border-radius: 8px;
+  background: #f3ead9;
+  color: var(--ds-ink);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.7;
+  vertical-align: top;
+}
+.tm-c:checked ~ .tm-g { display: inline-block; }
+
+/* قسم مصطلحات المحاضرة */
+
+.lp-tlist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 14px;
+  background: var(--ds-raised);
+  overflow: hidden;
+}
+
+.lp-tlist li {
+  padding: 10px 14px;
+  border-block-start: 1px solid #ece3d5;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+.lp-tlist li:first-child { border-block-start: 0; }
+
+.lp-tl-t {
+  display: block;
+  color: var(--ll-teal-dark);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.lp-tl-a {
+  display: block;
+  margin-block-start: 1px;
+  color: var(--ds-ink);
+  font-size: 13px;
+  line-height: 1.75;
+}
