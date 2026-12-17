@@ -2,3 +2,11 @@
    خطأ في تحميل التعليقات، وفشل حفظ التعليق. */
 .ll-cm-empty.ll-cm-err{color:#9a4b34}
 .ll-cm-note.ll-cm-fail{color:#9a4b34;font-weight:600}
+
+/* إلول — زرار التواصل على واتساب (لينك صاحب الموقع) */
+.ll-contact{margin:9px 0 0}
+.ll-wa-contact{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 14px;border:1px solid var(--ll-teal,#3c7d68);border-radius:999px;background:var(--ll-teal,#3c7d68);color:#fffdf7;font-family:inherit;font-size:13px;font-weight:700;line-height:1.3;text-decoration:none;box-shadow:0 2px 10px #3c7d6826}
+.ll-wa-contact svg{width:16px;height:16px;flex:none}
+.ll-wa-contact:hover{background:var(--ll-teal-dark,#2f6a56);border-color:var(--ll-teal-dark,#2f6a56);color:#fff}
+.ll-wa-contact:active{background:#28604f}
+.ll-wa-contact:focus-visible{outline:2px solid var(--ll-teal-dark,#2f6a56);outline-offset:2px}
