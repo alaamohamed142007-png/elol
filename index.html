@@ -149,7 +149,7 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-exams-v7.js"></script>
+    <script type="module" crossorigin src="./assets/index-exams-v8.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-exams-v1.css">
     <link rel="stylesheet" href="./extras-v3.css" />
     <link rel="stylesheet" href="./extras-v4.css" />
@@ -181,10 +181,7 @@
       .elol-net-dot{width:7px;height:7px;border-radius:50%;background:var(--ll-rose,#b06a80);flex:none}
       .elol-net-toast{position:fixed;inset-inline:14px;bottom:calc(58px + env(safe-area-inset-bottom));z-index:90;margin:0 auto;max-width:420px;padding:11px 14px;border:1px solid #e2d7c8;border-radius:14px;background:#fbf1e7;color:#8f5f45;font-family:var(--ds-font-text,"Cairo",-apple-system,Arial,sans-serif);font-size:13px;font-weight:600;line-height:1.7;text-align:center;box-shadow:0 8px 24px #33302b24}
       .elol-net-toast[hidden]{display:none}
-      .elol-dl{display:inline-flex;align-items:center;gap:6px;margin-block:10px 2px;padding:9px 14px;border:1px solid var(--ll-teal,#3c7d68);border-radius:12px;background:#e9f2ec;color:var(--ll-teal-dark,#2f6a56);font-family:var(--ds-font-text,"Cairo",-apple-system,Arial,sans-serif);font-size:13px;font-weight:700;line-height:1.4;text-decoration:none}
-      .elol-dl:active{background:#dcebe2}
-      .elol-dl svg{width:15px;height:15px;flex:none}
-      .ll-big .elol-dl{flex:none;align-self:center;margin:2px 14px 10px}
+      video.ll-video,video.ll-big-video{-webkit-touch-callout:none}
       .elol-lecture-page{display:inline-flex;align-items:center;gap:5px;margin-block:8px 0;padding:6px 12px;border:1px solid var(--ds-hairline,#e2d7c6);border-radius:999px;background:#faf4ea;color:var(--ll-teal-dark,#2f6a56);font-family:var(--ds-font-text,"Cairo",Arial,sans-serif);font-size:12.5px;font-weight:700;line-height:1.4;text-decoration:none}
       .elol-lecture-page:active{background:#e9f2ec}
     </style>
@@ -350,8 +347,8 @@
         }
         var VIDEO_MSG = 'الفيديو محتاج نت. الملخصات والامتحانات شغالة عادي أوفلاين.';
 
-        /* --- video or download tapped with no connection --- */
-        var HARD = 'video, .elol-dl';
+        /* --- video tapped with no connection --- */
+        var HARD = 'video';
         var SOFT = '.ll-poster, .ll-play, .ll-expand';
         document.addEventListener('click', function (e) {
           var t = e.target;
@@ -372,85 +369,12 @@
         window.addEventListener('online', paint);
         window.addEventListener('offline', function () { buildUI(); paint(); });
 
-        /* --- "تنزيل الفيديو" next to every lecture video --- */
-        var DL_TEXT = 'تنزيل الفيديو';
-        function lectureFile(n) { return 'elol-lecture-' + n + '.mp4'; }
-        function makeButton(href, name) {
-          var a = document.createElement('a');
-          a.className = 'elol-dl';
-          a.href = href;
-          a.setAttribute('download', name);
-          a.setAttribute('target', '_blank');
-          a.setAttribute('rel', 'noopener');
-          a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v10.5"/><path d="m7.5 9.8 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>';
-          var s = document.createElement('span');
-          s.textContent = DL_TEXT;
-          a.appendChild(s);
-          return a;
-        }
-        function isBtn(node) {
-          return !!(node && node.classList && node.classList.contains('elol-dl'));
-        }
-        /* one download button per lecture player / poster, always its last child */
-        function syncBox(box) {
-          var n = null, i, m;
-          var video = box.querySelector('video');
-          if (video) {
-            m = /(?:^|\/)(\d{2})\.mp4(?:[?#]|$)/i.exec(video.getAttribute('src') || '');
-            if (m) n = m[1];
-          }
-          if (!n) {
-            var poster = box.querySelector('.ll-poster');
-            var bg = poster ? (poster.style.backgroundImage || '') : '';
-            m = /(?:^|\/)(\d{2})-\d+-[^"')]+\.webp/i.exec(bg);
-            if (m) n = m[1];
-          }
-          var btns = [];
-          for (i = 0; i < box.children.length; i++) if (isBtn(box.children[i])) btns.push(box.children[i]);
-          if (!n) {
-            for (i = 0; i < btns.length; i++) btns[i].parentNode.removeChild(btns[i]);
-            return;
-          }
-          var href = new URL('media/' + n + '.mp4', document.baseURI).href;
-          var name = lectureFile(n);
-          var btn = btns.shift() || null;
-          for (i = 0; i < btns.length; i++) btns[i].parentNode.removeChild(btns[i]);
-          if (!btn) {
-            box.appendChild(makeButton(href, name));
-            return;
-          }
-          if (btn.getAttribute('href') !== href) btn.setAttribute('href', href);
-          if (btn.getAttribute('download') !== name) btn.setAttribute('download', name);
-          if (btn !== box.lastElementChild) box.appendChild(btn);
-        }
-        function sync() {
-          if (!document.body) return;
-          var boxes = document.querySelectorAll('.ll-media, .ll-big');
-          for (var i = 0; i < boxes.length; i++) syncBox(boxes[i]);
-        }
-        var pending = 0;
-        function schedule() {
-          if (pending) return;
-          pending = setTimeout(function () {
-            pending = 0;
-            try { sync(); } catch (e) {}
-          }, 120);
-        }
-        function boot() {
-          buildUI();
-          schedule();
-        }
+        function boot() { buildUI(); }
         if (document.readyState === 'loading') {
           document.addEventListener('DOMContentLoaded', boot);
         } else {
           boot();
         }
-        if (window.MutationObserver) {
-          new MutationObserver(schedule).observe(document.documentElement, {
-            childList: true, subtree: true, attributes: true, attributeFilter: ['src', 'style']
-          });
-        }
-        setInterval(function () { try { sync(); } catch (e) {} }, 2000);
       })();
     </script>
   </body>
