@@ -72,7 +72,7 @@ self.addEventListener('install', (event) => {
     const cache = await caches.open(SHELL);
     const core = [abs('./'), abs('index.html'), abs('og-cover.jpg'), abs('icon.png'),
       abs('ghalati.html'), abs('ghalati.css'), abs('ghalati.js'),
-      abs('mistakes.css'), abs('mistakes.js')]
+      abs('mistakes-v1.css'), abs('mistakes-v1.js')]
       .concat(AUDIO.map((f) => abs('audio/' + f)));
     await Promise.all(core.map(async (u) => {
       try { await cache.add(new Request(u, { cache: 'reload' })); } catch (e) {}
