@@ -149,7 +149,7 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-exams-v6.js"></script>
+    <script type="module" crossorigin src="./assets/index-exams-v7.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-exams-v1.css">
     <link rel="stylesheet" href="./extras-v3.css" />
     <link rel="stylesheet" href="./extras-v4.css" />
@@ -191,6 +191,8 @@
     <script>
       /* امسح إعداد وضع المذاكرة القديم، فهو لم يعد مستخدمًا. */
       try { localStorage.removeItem('elol-study-v1'); } catch (e) {}
+      try { localStorage.removeItem('ll-visitor-v1'); } catch (e) {}
+      window.addEventListener('pageshow', function (event) { if (event.persisted) window.location.reload(); });
       document.documentElement.classList.remove('ll-big', 'll-night');
     </script>
     <style id="elol-logo">
@@ -291,7 +293,7 @@
     <script src="./mistakes-v1.js" defer></script>
     <script src="./lecture-pages-v1.js" defer></script>
     <script src="./quran.js" defer></script>
-    <script src="./extras-v5-entry.js" defer></script>
+    <script src="./extras-v5-session.js" defer></script>
     <script src="./extras-v6.js" defer></script>
     <script src="./extras-v8.js" defer></script>
     <script>
