@@ -2,7 +2,7 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = 'elol-shell-' + VERSION;
 const RUNTIME = 'elol-runtime-' + VERSION;
 const QURAN_CACHE = 'elol-quran-audio-v1';
@@ -70,7 +70,9 @@ async function shellUrls() {
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL);
-    const core = [abs('./'), abs('index.html'), abs('og-cover.jpg'), abs('icon.png')]
+    const core = [abs('./'), abs('index.html'), abs('og-cover.jpg'), abs('icon.png'),
+      abs('ghalati.html'), abs('ghalati.css'), abs('ghalati.js'),
+      abs('mistakes.css'), abs('mistakes.js')]
       .concat(AUDIO.map((f) => abs('audio/' + f)));
     await Promise.all(core.map(async (u) => {
       try { await cache.add(new Request(u, { cache: 'reload' })); } catch (e) {}
@@ -150,7 +152,10 @@ async function pruneShell(html) {
 
 /* navigation: always try the network so a new build lands, fall back to cache */
 async function handleDoc(req) {
-  const key = abs('index.html');
+  const url = new URL(req.url);
+  const isIndex = url.pathname === BASE || url.pathname === BASE + 'index.html';
+  /* the app shell lives under index.html; any other page keeps its own key */
+  const key = isIndex ? abs('index.html') : url.origin + url.pathname;
   try {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 7000);
@@ -163,7 +168,7 @@ async function handleDoc(req) {
         status: 200,
         headers: { 'Content-Type': 'text/html; charset=utf-8' }
       })).catch(() => {});
-      pruneShell(html).catch(() => {});
+      if (isIndex) pruneShell(html).catch(() => {});
       return res;
     }
     throw new Error('status ' + (res && res.status));
