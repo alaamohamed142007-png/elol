@@ -42,8 +42,21 @@
       var input = g.querySelector('.ll-intro-field input');
       var btn = g.querySelector('.ll-intro-btn');
       if (!btn) return;
-      if (!input || !input.value) {
+      if (!input) {
         if (++tries < 30) setTimeout(attempt, 100);
+        return;
+      }
+      if (!input.value) {
+        // الاسم المحفوظ بيتحط في الخانة وبعدها الدخول على طول
+        try {
+          var set = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+          set.call(input, name);
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+        } catch (e) {
+          if (++tries < 30) setTimeout(attempt, 100);
+          return;
+        }
+        if (++tries < 30) { setTimeout(attempt, 150); return; }
         return;
       }
       try {
