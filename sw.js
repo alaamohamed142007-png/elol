@@ -2,13 +2,18 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v26';
+const VERSION = 'v27';
 const SHELL = 'elol-shell-' + VERSION;
 // Keep existing offline downloads; only the shell changed.
 const RUNTIME = 'elol-runtime-v12';
 const QURAN_CACHE = 'elol-quran-audio-v1';
 const MAX_QURAN_TRACKS = 3;
 const BASE = new URL('./', self.location.href).pathname; // '/elol/'
+// Retired pages must not be served from an old offline cache.
+function isRetiredStats(pathname) {
+  try { pathname = decodeURIComponent(pathname); } catch (e) { return false; }
+  return pathname === BASE + 'stats.html' || pathname === BASE + 'stats.json';
+}
 const VIDEO_RE = /\/media\/[^/]*\.(mp4|webm|mov|m4v)$/i;
 /* small audio files (gate salawat, greeting, khair) are precached so the
    "صلّي على النبي" button and the name gate keep working with no connection */
@@ -96,6 +101,13 @@ self.addEventListener('activate', (event) => {
       keys.filter((k) => k.indexOf('elol-') === 0 && k !== SHELL && k !== RUNTIME && k !== QURAN_CACHE)
           .map((k) => caches.delete(k))
     );
+    await Promise.all(keys.filter((k) => k.indexOf('elol-') === 0 &&
+      (k === SHELL || k === RUNTIME || k === QURAN_CACHE)).map(async (k) => {
+      const cache = await caches.open(k);
+      const requests = await cache.keys();
+      await Promise.all(requests.filter((r) => isRetiredStats(new URL(r.url).pathname))
+        .map((r) => cache.delete(r)));
+    }));
     await self.clients.claim();
   })());
 });
@@ -243,6 +255,10 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.indexOf(BASE) !== 0) return;
+  if (isRetiredStats(url.pathname)) {
+    event.respondWith(new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store' } }));
+    return;
+  }
   if (url.pathname === BASE + '__quran-audio-status') {
     event.respondWith(quranStatus(url));
     return;
