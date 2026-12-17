@@ -98,13 +98,9 @@
       .ll-big .elol-dl{flex:none;align-self:center;margin:2px 14px 10px}
     </style>
     <script>
-      /* وضع المذاكرة: يطبّق الاختيار المحفوظ قبل أول رسم للصفحة */
-      try {
-        if (localStorage.getItem('elol-study-v1') === '1') {
-          document.documentElement.classList.add('ll-big');
-          document.documentElement.classList.add('ll-night');
-        }
-      } catch (e) {}
+      /* امسح إعداد وضع المذاكرة القديم، فهو لم يعد مستخدمًا. */
+      try { localStorage.removeItem('elol-study-v1'); } catch (e) {}
+      document.documentElement.classList.remove('ll-big', 'll-night');
     </script>
   </head>
   <body>

@@ -169,71 +169,16 @@
   else init();
 })();
 
-/* إلول — وضع المذاكرة (خط أكبر + ثيم ليلي) + مؤقت مذاكرة ٢٥ دقيقة.
-   الاتنين بيتحفظوا على الجهاز، وشغالين أوفلاين. */
+/* إلول — مؤقت مذاكرة ٢٥ دقيقة + حاسبة موعد الولادة. */
 (function () {
   'use strict';
 
-  var KEY = 'elol-study-v1';
   var TKEY = 'elol-timer-v1';
   var TOTAL = 25 * 60;
   var mountedOn = null;
   var t = { left: TOTAL, endAt: 0, running: false, done: false };
   var els = {};
   var iv = 0;
-
-  /* ---------- وضع المذاكرة ---------- */
-
-  function read() {
-    try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; }
-  }
-
-  function apply(on) {
-    var d = document.documentElement;
-    if (on) { d.classList.add('ll-big'); d.classList.add('ll-night'); }
-    else { d.classList.remove('ll-big'); d.classList.remove('ll-night'); }
-  }
-
-  function save(on) {
-    try { localStorage.setItem(KEY, on ? '1' : '0'); } catch (e) {}
-  }
-
-  function buildToggle() {
-    var btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'lst-btn';
-    btn.setAttribute('aria-pressed', read() ? 'true' : 'false');
-    btn.setAttribute('aria-label', 'وضع المذاكرة: خط أكبر وثيم ليلي');
-
-    var ico = document.createElement('span');
-    ico.className = 'lst-ico';
-    ico.setAttribute('aria-hidden', 'true');
-    ico.textContent = '☾';
-
-    var txt = document.createElement('span');
-    txt.className = 'lst-txt';
-    txt.textContent = 'وضع المذاكرة';
-
-    var sw = document.createElement('span');
-    sw.className = 'lst-switch';
-    sw.setAttribute('aria-hidden', 'true');
-    var dot = document.createElement('span');
-    dot.className = 'lst-dot';
-    sw.appendChild(dot);
-
-    btn.appendChild(ico);
-    btn.appendChild(txt);
-    btn.appendChild(sw);
-
-    btn.addEventListener('click', function () {
-      var on = btn.getAttribute('aria-pressed') !== 'true';
-      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      apply(on);
-      save(on);
-    });
-
-    return btn;
-  }
 
   /* ---------- مؤقت المذاكرة ---------- */
 
@@ -574,7 +519,6 @@
     slot.innerHTML = '';
     var row = document.createElement('div');
     row.className = 'lst-row';
-    row.appendChild(buildToggle());
     row.appendChild(buildTimer());
     row.appendChild(buildEdd());
     slot.appendChild(row);
@@ -592,7 +536,6 @@
   }
 
   function init() {
-    apply(read());
     loadTimer();
     tick();
     if (t.running) {

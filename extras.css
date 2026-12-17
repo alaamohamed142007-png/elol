@@ -125,7 +125,7 @@
 
 .la-note[hidden] { display: none; }
 
-/* ---------- وضع المذاكرة: خط أكبر + ثيم ليلي ---------- */
+/* ---------- صف المؤقت والحاسبة ---------- */
 
 .ll-study-toggle-slot {
   display: flex;
@@ -155,37 +155,6 @@
   line-height: 1;
   color: var(--ll-teal, #3c7d68);
 }
-
-.lst-switch {
-  position: relative;
-  width: 38px;
-  height: 22px;
-  border-radius: 999px;
-  background: #ded2c0;
-  transition: background 0.16s ease;
-  flex: 0 0 auto;
-}
-
-.lst-dot {
-  position: absolute;
-  top: 3px;
-  inset-inline-start: 3px;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
-  transition: transform 0.16s ease;
-}
-
-.lst-btn[aria-pressed="true"] {
-  border-color: var(--ll-teal, #3c7d68);
-  background: #e4efe9;
-  color: #2f6a56;
-}
-
-.lst-btn[aria-pressed="true"] .lst-switch { background: var(--ll-teal, #3c7d68); }
-.lst-btn[aria-pressed="true"] .lst-dot { transform: translateX(-16px); }
 
 /* خط أكبر لقراءة المحتوى */
 
@@ -288,9 +257,6 @@ html.ll-night .ll-poll-btn { background: #23413a; border-color: #3c7d68; color: 
 
 html.ll-night .ll-dl { border-color: #39413d; color: #7fbfa6; }
 
-html.ll-night .lst-btn { background: #262c29; border-color: #39413d; color: var(--ds-ink); }
-html.ll-night .lst-btn[aria-pressed="true"] { background: #23413a; border-color: #3c7d68; color: #d6ecdf; }
-
 html.ll-night .la-bar { background: #222826; border-color: #39413d; }
 html.ll-night .la-track { background: #333a36; }
 html.ll-night .la-title { color: var(--ds-ink); }
@@ -312,7 +278,7 @@ a.ll-study-btn.ll-wa {
   text-decoration: none;
 }
 
-/* ---------- صف وضع المذاكرة + مؤقت المذاكرة ---------- */
+/* ---------- صف المؤقت والحاسبة ---------- */
 
 .lst-row {
   display: flex;
