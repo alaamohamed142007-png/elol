@@ -1,1 +1,1 @@
-# [إلول | ملخصات التمريض](https://alaamohamed142007-png.github.io/elol/)
+# [اللول ملخصات تمريض](https://alaamohamed142007-png.github.io/elol/)

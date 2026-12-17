@@ -2,9 +2,10 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v12';
+const VERSION = 'v13';
 const SHELL = 'elol-shell-' + VERSION;
-const RUNTIME = 'elol-runtime-' + VERSION;
+// Keep existing offline downloads; only the shell changed.
+const RUNTIME = 'elol-runtime-v12';
 const QURAN_CACHE = 'elol-quran-audio-v1';
 const MAX_QURAN_TRACKS = 3;
 const BASE = new URL('./', self.location.href).pathname; // '/elol/'
@@ -20,7 +21,7 @@ function abs(p) {
 const OFFLINE_PAGE = [
   '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">',
   '<meta name="viewport" content="width=device-width,initial-scale=1">',
-  '<title>إلول | مفيش نت</title>',
+  '<title>اللول ملخصات تمريض | مفيش نت</title>',
   '<style>body{margin:0;padding:40px 22px;background:#f2ebdf;color:#33302b;',
   'font-family:"Cairo",-apple-system,Arial,sans-serif;line-height:1.9;text-align:center}',
   'h1{font-size:22px;margin:0 0 10px}p{color:#6f675d;font-size:15px;margin:0}</style></head>',
