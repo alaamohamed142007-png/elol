@@ -306,3 +306,8 @@ html.ll-night .lq-seek::-webkit-slider-runnable-track { background: #39413d; }
 html.ll-night .lq-seek::-moz-range-track { background: #39413d; }
 html.ll-night .lq-note { background: #262c29; color: #b4ab9c; }
 html.ll-night .lq-note.is-bad { background: #3a2730; color: #f0b9c7; }
+
+/* زرار "ابعت لصاحبك" في صف أزرار المحاضرة */
+a.ll-study-btn.ll-wa {
+  text-decoration: none;
+}
