@@ -61,3 +61,10 @@
 @media (min-width: 560px) {
   .ll-subj-grid { grid-template-columns: 1fr 1fr 1fr; }
 }
+
+/* أغلفة فيديوهات المحاضرات: المتصفح ميرسمهاش ولا يحمّل صورتها غير لما تقرب للشاشة */
+.ll-poster-wrap {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
+}
+@media (min-width: 560px) { .ll-poster-wrap { contain-intrinsic-size: auto 330px; } }

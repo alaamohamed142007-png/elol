@@ -72,13 +72,79 @@
     group.parentNode.insertBefore(sec, group);
   }
 
+  /* صور المحاضرات تحت الطي: تتحمّل وقت ما الطالب ينزل ليها، مش أول ما يفتح */
+  function lazyImages() {
+    var imgs = document.querySelectorAll('img');
+    for (var i = 0; i < imgs.length; i++) {
+      var img = imgs[i];
+      var cls = img.className || '';
+      if (cls.indexOf('ll-avatar') > -1 || cls.indexOf('ll-intro') > -1) continue;
+      if (img.getAttribute('loading') !== 'lazy') {
+        img.setAttribute('loading', 'lazy');
+        img.setAttribute('decoding', 'async');
+      }
+    }
+  }
+
+  /* أغلفة المحاضرات بتيجي كـ background-image — بنأجّلها لحد ما الكارت يقرب للشاشة */
+  var bgIO = null;
+
+  function deferBg(el) {
+    if (!el || el.nodeType !== 1 || el.getAttribute('data-ll-bg-done')) return;
+    var bg = el.style && el.style.backgroundImage;
+    if (!bg || bg === 'none' || bg.indexOf('url(') < 0) return;
+    el.setAttribute('data-ll-bg-done', '1');
+    var r = el.getBoundingClientRect();
+    var near = (window.innerHeight || 800) + 700;
+    if (r.top < near && r.bottom > -700) return;
+    el.setAttribute('data-ll-bg', bg);
+    el.style.backgroundImage = 'none';
+    if (bgIO) bgIO.observe(el);
+  }
+
+  function scanBgs(root) {
+    if (!root || !root.querySelectorAll) return;
+    var els = root.querySelectorAll('[style*="background-image"]');
+    for (var i = 0; i < els.length; i++) deferBg(els[i]);
+  }
+
+  function startBgDefer() {
+    if (!window.IntersectionObserver || bgIO) return;
+    bgIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        if (el.getAttribute('data-ll-bg')) {
+          el.style.backgroundImage = el.getAttribute('data-ll-bg');
+          el.removeAttribute('data-ll-bg');
+        }
+        bgIO.unobserve(el);
+      });
+    }, { rootMargin: '700px 0px' });
+
+    scanBgs(document.body);
+    new MutationObserver(function (muts) {
+      for (var i = 0; i < muts.length; i++) {
+        var added = muts[i].addedNodes;
+        for (var k = 0; k < added.length; k++) {
+          var n = added[k];
+          if (n.nodeType !== 1) continue;
+          deferBg(n);
+          scanBgs(n);
+        }
+      }
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   function boot() {
     try { build(); } catch (e) {}
+    try { lazyImages(); } catch (e) {}
+    try { startBgDefer(); } catch (e) {}
     if (window.MutationObserver) {
       var t = 0;
       new MutationObserver(function () {
         if (t) return;
-        t = setTimeout(function () { t = 0; try { build(); } catch (e) {} }, 250);
+        t = setTimeout(function () { t = 0; try { build(); } catch (e) {} try { lazyImages(); } catch (e) {} try { startBgDefer(); } catch (e) {} }, 250);
       }).observe(document.body, { childList: true, subtree: true });
     }
   }
