@@ -1,0 +1,244 @@
+/* إلول — مواعيد الصلاة وسجل «صليت / مسليتش». نفس متغيرات الموقع وخط Cairo. */
+
+.ll-pr-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  border-radius: 999px;
+  background: var(--ds-raised, #faf4ea);
+  color: var(--ll-teal-dark, #2f6a56);
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ll-pr-btn svg { flex: none; }
+.ll-pr-btn b { font-weight: 700; }
+
+.ll-ps {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.ll-ps[hidden] { display: none; }
+
+.ll-ps-bd {
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 18, 12, 0.48);
+}
+
+.ll-ps-card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 16px 16px 22px;
+  border-radius: 20px 20px 0 0;
+  background: var(--ds-page, #f2ebdf);
+  color: var(--ds-ink, #33302b);
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.22);
+}
+
+.ll-ps-hd {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-block-end: 4px;
+}
+
+.ll-ps-hd-tx { flex: 1; min-width: 0; }
+.ll-ps-hd-tx b { display: block; font-size: 17px; font-weight: 700; }
+.ll-ps-hd-tx span { display: block; margin-block-start: 2px; font-size: 11.5px; color: var(--ds-ink-2, #6f675d); }
+
+.ll-ps-x {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  border-radius: 50%;
+  background: var(--ds-raised, #faf4ea);
+  color: var(--ds-ink-2, #6f675d);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+
+.ll-ps-place {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: 8px;
+  padding: 8px 10px;
+  border: 1px dashed var(--ds-hairline, #e2d7c6);
+  border-radius: 12px;
+  background: #fffdf7;
+  font-size: 12px;
+  color: var(--ds-ink-2, #6f675d);
+}
+
+.ll-ps-place-tx { flex: 1; min-width: 0; line-height: 1.5; }
+.ll-ps-place-tx b { color: var(--ds-ink, #33302b); }
+.ll-ps-place-tx small { color: var(--ds-ink-4, #9a9186); }
+
+.ll-ps-loc {
+  flex: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #bcd6c8;
+  background: #e9f2ec;
+  color: #2f6a56;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ll-ps-loc[disabled] { opacity: 0.6; }
+
+.ll-ps-next {
+  margin: 6px 0 12px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: #e9f2ec;
+  border: 1px solid #bcd6c8;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #2f6a56;
+}
+
+.ll-ps-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+
+.ll-ps-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  border-radius: 14px;
+  background: var(--ds-raised, #faf4ea);
+}
+
+.ll-ps-row.is-next { border-color: #bcd6c8; background: #eef6f1; }
+
+.ll-ps-nm { flex: 1; min-width: 0; font-size: 14px; font-weight: 700; }
+.ll-ps-tm { font-size: 13px; font-weight: 700; color: var(--ds-ink-2, #6f675d); direction: ltr; }
+
+.ll-ps-yn { display: flex; gap: 6px; flex: none; }
+
+.ll-ps-y,
+.ll-ps-n {
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  background: #fffdf7;
+  color: var(--ds-ink-2, #6f675d);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ll-ps-y[aria-pressed="true"] { background: #2f6a56; border-color: #2f6a56; color: #fffdf7; }
+.ll-ps-n[aria-pressed="true"] { background: #a4553f; border-color: #a4553f; color: #fffdf7; }
+
+.ll-ps-sub {
+  margin: 16px 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ds-ink, #33302b);
+}
+
+.ll-ps-rem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  border-radius: 14px;
+  background: var(--ds-raised, #faf4ea);
+}
+
+.ll-ps-rem-tx { flex: 1; min-width: 0; font-size: 12.5px; line-height: 1.5; }
+.ll-ps-rem-tx small { display: block; font-size: 11px; color: var(--ds-ink-4, #9a9186); }
+
+.ll-ps-tog {
+  flex: none;
+  min-width: 62px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  background: #fffdf7;
+  color: var(--ds-ink-2, #6f675d);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ll-ps-tog[aria-pressed="true"] { background: #2f6a56; border-color: #2f6a56; color: #fffdf7; }
+
+.ll-ps-hist { display: grid; gap: 5px; }
+
+.ll-ps-hrow { display: grid; grid-template-columns: 46px repeat(7, 1fr); gap: 4px; align-items: center; }
+.ll-ps-hrow > span { font-size: 10.5px; color: var(--ds-ink-2, #6f675d); text-align: center; }
+.ll-ps-hrow > span:first-child { text-align: start; font-weight: 700; font-size: 11px; }
+
+.ll-ps-hd2 { font-size: 9.5px !important; color: var(--ds-ink-4, #9a9186) !important; }
+
+.ll-ps-cell {
+  height: 22px;
+  border-radius: 7px;
+  background: #efe6d8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+  color: #b7ae9f;
+}
+
+.ll-ps-cell.is-y { background: #cfe3d6; color: #2f6a56; font-weight: 700; }
+.ll-ps-cell.is-n { background: #f0d6cf; color: #a4553f; font-weight: 700; }
+
+.ll-ps-note {
+  margin: 14px 0 0;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--ds-ink-4, #9a9186);
+}
+
+.ll-ps-toast {
+  position: fixed;
+  inset-inline: 12px;
+  bottom: 18px;
+  z-index: 95;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #2f6a56;
+  color: #fffdf7;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.6;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ll-ps-card { animation: ll-ps-up 0.18s ease-out; }
+  @keyframes ll-ps-up { from { transform: translateY(14px); opacity: 0.6; } to { transform: none; opacity: 1; } }
+}
