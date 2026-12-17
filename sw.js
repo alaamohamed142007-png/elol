@@ -2,7 +2,7 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'elol-shell-' + VERSION;
 const RUNTIME = 'elol-runtime-' + VERSION;
 const BASE = new URL('./', self.location.href).pathname; // '/elol/'
@@ -68,7 +68,7 @@ async function shellUrls() {
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(SHELL);
-    const core = [abs(''), abs('index.html'), abs('og-cover.jpg'), abs('icon.png')]
+    const core = [abs('./'), abs('index.html'), abs('og-cover.jpg'), abs('icon.png')]
       .concat(AUDIO.map((f) => abs('audio/' + f)));
     await Promise.all(core.map(async (u) => {
       try { await cache.add(new Request(u, { cache: 'reload' })); } catch (e) {}
@@ -166,7 +166,7 @@ async function handleDoc(req) {
     }
     throw new Error('status ' + (res && res.status));
   } catch (e) {
-    const hit = (await caches.match(key)) || (await caches.match(abs('')));
+    const hit = (await caches.match(key)) || (await caches.match(abs('./')));
     if (hit) return hit;
     return new Response(OFFLINE_PAGE, {
       status: 200,
