@@ -326,6 +326,15 @@
 
 .lq-note[hidden] { display: none; }
 
+.lq-offline-hint {
+  margin: 6px 2px 0;
+  color: #718078;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.lq-offline-hint[hidden] { display: none; }
+
 .lq-note.is-bad {
   background: #f7e6ea;
   color: #8c4a5d;

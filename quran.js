@@ -41,6 +41,8 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
   var tAll = null;
   var nowLine = null;
   var note = null;
+  var offlineHint = null;
+  var offlineCheckId = 0;
   var prevBtn = null;
   var nextBtn = null;
   var state = { r: 0, s: 1 };
@@ -226,6 +228,8 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
 
     note = el('p', 'lq-note');
     note.hidden = true;
+    offlineHint = el('p', 'lq-offline-hint', 'متاحة من غير نت');
+    offlineHint.hidden = true;
 
     audio = document.createElement('audio');
     audio.className = 'lq-audio';
@@ -238,6 +242,7 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
     panel.appendChild(bar);
     panel.appendChild(skips);
     panel.appendChild(note);
+    panel.appendChild(offlineHint);
     panel.appendChild(audio);
 
     wrap.appendChild(back);
@@ -261,22 +266,29 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
     audio.addEventListener('loadedmetadata', function () {
       tAll.textContent = fmt(audio.duration);
       paint();
+      checkOffline();
     });
     audio.addEventListener('timeupdate', function () {
       if (!audio.duration || !isFinite(audio.duration)) return;
       seek.value = String(Math.round((audio.currentTime / audio.duration) * 1000));
       tNow.textContent = fmt(audio.currentTime);
     });
-    audio.addEventListener('play', function () { paint(); setMedia(); });
+    audio.addEventListener('play', function () { paint(); setMedia(); checkOffline(); });
     audio.addEventListener('pause', paint);
     audio.addEventListener('ended', function () {
       paint();
+      checkOffline();
       var list = surahsOf(RECITERS[state.r]);
       var i = list.indexOf(state.s);
       if (i > -1 && i < list.length - 1) step(1);
     });
     audio.addEventListener('waiting', function () { say('بيحمّل…', false); });
-    audio.addEventListener('playing', function () { hideNote(); });
+    audio.addEventListener('playing', function () {
+      hideNote();
+      checkOffline();
+      window.setTimeout(checkOffline, 1800);
+      window.setTimeout(checkOffline, 7000);
+    });
     audio.addEventListener('error', function () {
       if (!audio.getAttribute('src')) return;
       say(navigator.onLine === false
@@ -341,6 +353,30 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
   }
   function hideNote() { if (note) note.hidden = true; }
 
+  function proxyUrl(path, r, s) {
+    var proxy = new URL(path, document.baseURI);
+    proxy.searchParams.set('src', urlFor(r, s));
+    return proxy.href;
+  }
+
+  function audioSrc(r, s) {
+    if (!navigator.serviceWorker || !navigator.serviceWorker.controller) return urlFor(r, s);
+    return proxyUrl('./__quran-audio', r, s);
+  }
+
+  function checkOffline() {
+    if (!offlineHint) return;
+    var id = ++offlineCheckId;
+    offlineHint.hidden = true;
+    if (!navigator.serviceWorker || !navigator.serviceWorker.controller) return;
+    fetch(proxyUrl('./__quran-audio-status', RECITERS[state.r], state.s), { cache: 'no-store' })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (result) {
+        if (id === offlineCheckId) offlineHint.hidden = !(result && result.available);
+      })
+      .catch(function () {});
+  }
+
   function setMedia() {
     try {
       if (!('mediaSession' in navigator)) return;
@@ -356,17 +392,14 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
   function load(autoplay) {
     var r = RECITERS[state.r];
     hideNote();
-    audio.setAttribute('src', urlFor(r, state.s));
+    audio.setAttribute('src', audioSrc(r, state.s));
     audio.load();
     paint();
+    checkOffline();
     if (autoplay) play();
   }
 
   function play() {
-    if (navigator.onLine === false) {
-      say('التلاوة محتاجة نت. أول ما النت يرجع هتشتغل.', true);
-      return;
-    }
     pausePageMedia(audio);
     var p;
     try { p = audio.play(); } catch (e) { say('الصوت مش راضي يشتغل.', true); return; }
@@ -447,6 +480,13 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
   function init() {
     readSaved();
     tick();
+    if (navigator.serviceWorker) {
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        checkOffline();
+        if (audio && audio.paused && audio.getAttribute('src') &&
+            audio.getAttribute('src').indexOf('/__quran-audio') === -1) load(false);
+      });
+    }
     if (window.MutationObserver) {
       new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true });
     }

@@ -2,9 +2,11 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = 'elol-shell-' + VERSION;
 const RUNTIME = 'elol-runtime-' + VERSION;
+const QURAN_CACHE = 'elol-quran-audio-v1';
+const MAX_QURAN_TRACKS = 3;
 const BASE = new URL('./', self.location.href).pathname; // '/elol/'
 const VIDEO_RE = /\/media\/[^/]*\.(mp4|webm|mov|m4v)$/i;
 /* small audio files (gate salawat, greeting, khair) are precached so the
@@ -88,7 +90,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(
-      keys.filter((k) => k.indexOf('elol-') === 0 && k !== SHELL && k !== RUNTIME)
+      keys.filter((k) => k.indexOf('elol-') === 0 && k !== SHELL && k !== RUNTIME && k !== QURAN_CACHE)
           .map((k) => caches.delete(k))
     );
     await self.clients.claim();
@@ -175,6 +177,58 @@ async function handleDoc(req) {
   }
 }
 
+/* Quran audio is requested through this same-origin route so this worker can
+   keep a bounded local copy. Only the known CDN's recitation files are allowed. */
+function quranSource(url) {
+  const raw = url.searchParams.get('src');
+  if (!raw) return null;
+  try {
+    const source = new URL(raw);
+    if (source.protocol !== 'https:' || source.hostname !== 'cdn.mp3quran.net' || source.port ||
+        !/^\/audio\/[a-z0-9-]+\/r\d+\/\d{3}\.mp3$/i.test(source.pathname)) return null;
+    return source;
+  } catch (e) { return null; }
+}
+
+async function trimQuranCache(cache) {
+  const keys = await cache.keys();
+  while (keys.length > MAX_QURAN_TRACKS) {
+    await cache.delete(keys.shift());
+  }
+}
+
+async function quranStatus(url) {
+  const source = quranSource(url);
+  if (!source) return new Response('Bad audio source', { status: 400 });
+  const cache = await caches.open(QURAN_CACHE);
+  const available = !!(await cache.match(source.href));
+  return new Response(JSON.stringify({ available }), {
+    status: 200,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
+  });
+}
+
+async function quranAudio(event, request, url) {
+  const source = quranSource(url);
+  if (!source) return new Response('Bad audio source', { status: 400 });
+  const cache = await caches.open(QURAN_CACHE);
+  const hit = await cache.match(source.href);
+  if (hit) return hit;
+
+  try {
+    // Do not forward the media element's Range header. Fetch the complete CORS-enabled
+    // MP3 once so the cached copy can satisfy later playback while offline.
+    const response = await fetch(source.href, { mode: 'cors', credentials: 'omit' });
+    if (!response.ok) return response;
+    const saving = cache.put(source.href, response.clone()).then(() => trimQuranCache(cache));
+    saving.catch(() => {});
+    try { event.waitUntil(saving); } catch (e) {}
+    return response;
+  } catch (e) {
+    return new Response('', { status: 504, statusText: 'offline' });
+  }
+}
+
 /* ---- fetch routing ---- */
 
 self.addEventListener('fetch', (event) => {
@@ -183,6 +237,14 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.indexOf(BASE) !== 0) return;
+  if (url.pathname === BASE + '__quran-audio-status') {
+    event.respondWith(quranStatus(url));
+    return;
+  }
+  if (url.pathname === BASE + '__quran-audio') {
+    event.respondWith(quranAudio(event, req, url));
+    return;
+  }
   if (/\/sw\.js$/i.test(url.pathname)) return; // never intercept our own script
   if (VIDEO_RE.test(url.pathname)) return; // videos: network only
 
