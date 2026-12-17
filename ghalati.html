@@ -10,8 +10,31 @@
     <link rel="icon" type="image/png" href="./icon-elol-192-v2.png" />
     <link rel="apple-touch-icon" href="./apple-touch-elol-v2.png" />
     <link rel="stylesheet" href="./ghalati-v1.css" />
-  </head>
+  <style>
+html:not([data-elol-entry="open"]) {overflow:hidden}
+html:not([data-elol-entry="open"]) [data-elol-gated-content] {visibility:hidden}
+html[data-elol-entry="open"] .elol-entry-gate {display:none!important}
+.elol-entry-gate {position:fixed;inset:0;z-index:2147483647;background:#f2ebdf}
+</style>
+<link rel="stylesheet" href="./entry-gate-v1.css" />
+<script src="./entry-gate-v1.js"></script>
+</head>
   <body>
+<div class="elol-entry-gate" role="dialog" aria-modal="true" aria-labelledby="elol-entry-heading">
+  <div class="elol-entry-card">
+    <div class="elol-entry-brand"><img src="./assets/avatar-4-6e710b3a.jpg" width="48" height="48" alt="" />اللول ملخصات تمريض</div>
+    <h2 id="elol-entry-heading">اكتب اسمك عشان تدخل</h2>
+    <p>الدخول مجاني ومن غير حساب.</p>
+    <form>
+      <label for="elol-entry-name">اسمك</label>
+      <input id="elol-entry-name" name="visitor" type="text" maxlength="24" autocomplete="given-name" enterkeyhint="go" required />
+      <button type="submit" disabled>ادخل</button>
+    </form>
+    <p class="elol-entry-privacy">اسمك ووقت زيارتك بيروحوا لصاحب الموقع بس.</p>
+    <noscript><p>شغّل جافاسكريبت في المتصفح عشان تقدر تدخل باسمك.</p></noscript>
+  </div>
+</div>
+    <div data-elol-gated-content inert>
     <header class="gh-top">
       <a class="gh-back" href="./">→ رجوع للموقع</a>
       <h1 class="gh-title">غلطاتي <span aria-hidden="true">📕</span></h1>
@@ -22,6 +45,7 @@
       <p class="gh-loading">بنجهّز غلطاتك…</p>
     </main>
 
+    </div>
     <script src="./ghalati-v1.js"></script>
   </body>
 </html>

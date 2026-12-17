@@ -156,7 +156,7 @@
     <link rel="stylesheet" href="./extras-v7.css" />
     <style>
       /* static fallback shown before the app boots (and to crawlers); replaced by the app */
-      .ll-fallback{max-width:720px;margin:0 auto;padding:28px 20px 40px;background:var(--ds-page,#f2ebdf);color:var(--ds-ink,#33302b);font-family:var(--ds-font-text,"Cairo",-apple-system,"Helvetica Neue",Arial,sans-serif);line-height:1.75}
+      .ll-fallback{display:none!important;max-width:720px;margin:0 auto;padding:28px 20px 40px;background:var(--ds-page,#f2ebdf);color:var(--ds-ink,#33302b);font-family:var(--ds-font-text,"Cairo",-apple-system,"Helvetica Neue",Arial,sans-serif);line-height:1.75}
       .ll-fallback h1{font-family:var(--ds-font-display,"Cairo",Georgia,serif)}
       .ll-fallback h2{margin:22px 0 10px;font-family:var(--ds-font-display,"Cairo",Georgia,serif);font-size:21px;line-height:1.45;letter-spacing:-.01em;color:var(--ds-ink,#33302b)}
       .ll-fallback p{margin:0 0 12px;font-size:14.5px;line-height:1.85;color:var(--ds-ink-2,#6f675d)}
@@ -206,6 +206,7 @@
     </style>
   </head>
   <body>
+    <noscript><p style="padding:20px;text-align:center">شغّل جافاسكريبت في المتصفح عشان تقدر تدخل باسمك.</p></noscript>
     <div id="root">
       <div class="ll-fallback">
         <div class="ll-brand">
@@ -290,7 +291,7 @@
     <script src="./mistakes-v1.js" defer></script>
     <script src="./lecture-pages-v1.js" defer></script>
     <script src="./quran.js" defer></script>
-    <script src="./extras-v5.js" defer></script>
+    <script src="./extras-v5-entry.js" defer></script>
     <script src="./extras-v6.js" defer></script>
     <script src="./extras-v8.js" defer></script>
     <script>

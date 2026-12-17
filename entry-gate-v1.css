@@ -1,0 +1,13 @@
+.elol-entry-gate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;overflow:auto;box-sizing:border-box;padding:24px 16px;background:#f2ebdf;color:#33302b;font-family:Cairo,system-ui,Arial,sans-serif}
+.elol-entry-card{box-sizing:border-box;width:min(100%,370px);margin:auto;padding:24px 20px;border:1px solid #e2d7c6;border-radius:22px;background:#faf4ea;box-shadow:0 10px 32px #47362115;text-align:right}
+.elol-entry-brand{display:flex;align-items:center;gap:12px;margin-block-end:18px;font-size:14px;font-weight:750;color:#315e52}
+.elol-entry-brand img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.elol-entry-card h2{font-weight:750;font-family:inherit;font-size:24px;line-height:1.4;margin:0 0 6px;color:#33302b}
+.elol-entry-card p{margin:0 0 16px;font-size:14px;line-height:1.65;color:#605849}
+.elol-entry-card label{display:block;margin:0 0 7px;font-size:14px;font-weight:750}
+.elol-entry-card input,.elol-entry-card button{width:100%;min-height:46px;border-radius:12px;box-sizing:border-box;font:inherit}
+.elol-entry-card input{padding:8px 11px;border:1px solid #aaa091;background:#fffdf7;color:#33302b;margin:0 0 10px}
+.elol-entry-card button{background:#2f6a56;border:1px solid #2f6a56;color:#fffdf7;font-weight:750;cursor:pointer;padding:8px 12px}
+.elol-entry-card button:disabled{opacity:.65;cursor:default}
+.elol-entry-card :focus-visible{outline:2px solid #2f6a56;outline-offset:2px}
+.elol-entry-card p.elol-entry-privacy{margin:12px 0 0;font-size:12.5px}
