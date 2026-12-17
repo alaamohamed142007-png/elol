@@ -399,6 +399,169 @@
     return root;
   }
 
+  /* ---------- حاسبة موعد الولادة (قاعدة ناجيل) ---------- */
+
+  var edSheet = null;
+
+  function eddFrom(lmp) {
+    var t = new Date(lmp.getFullYear(), lmp.getMonth(), lmp.getDate());
+    t.setDate(t.getDate() + 7);
+    var y = t.getFullYear() + 1, m = t.getMonth() - 3, d = t.getDate();
+    if (m < 0) { m += 12; y -= 1; }
+    var dim = new Date(y, m + 1, 0).getDate();
+    if (d > dim) d = dim;
+    return new Date(y, m, d);
+  }
+
+  function arDate(d) {
+    try { return d.toLocaleDateString('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' }); }
+    catch (e) { return d.getDate() + '/' + (d.getMonth() + 1) + '/' + d.getFullYear(); }
+  }
+
+  function arNum(n) { try { return Number(n).toLocaleString('ar-EG'); } catch (e) { return String(n); } }
+
+  function computeEdd(value) {
+    if (!value) return null;
+    var parts = value.split('-');
+    if (parts.length !== 3) return null;
+    var lmp = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    if (isNaN(lmp.getTime())) return null;
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var days = Math.floor((today - lmp) / 86400000);
+    return {
+      edd: eddFrom(lmp),
+      days: days,
+      weeks: Math.floor(days / 7),
+      rest: ((days % 7) + 7) % 7
+    };
+  }
+
+  function buildEdd() {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'lst-btn ed-open';
+    btn.setAttribute('aria-label', 'حاسبة موعد الولادة');
+
+    var ico = document.createElement('span');
+    ico.className = 'lst-ico';
+    ico.setAttribute('aria-hidden', 'true');
+    ico.textContent = '📅';
+
+    var txt = document.createElement('span');
+    txt.className = 'lst-txt';
+    txt.textContent = 'موعد الولادة';
+
+    btn.appendChild(ico);
+    btn.appendChild(txt);
+    btn.addEventListener('click', openEdd);
+    return btn;
+  }
+
+  function openEdd() {
+    if (!edSheet) {
+      var wrap = document.createElement('div');
+      wrap.className = 'ed-sheet';
+      wrap.setAttribute('dir', 'rtl');
+
+      var back = document.createElement('div');
+      back.className = 'ed-backdrop';
+      back.addEventListener('click', closeEdd);
+
+      var panel = document.createElement('div');
+      panel.className = 'ed-panel';
+      panel.setAttribute('role', 'dialog');
+      panel.setAttribute('aria-modal', 'true');
+      panel.setAttribute('aria-label', 'حاسبة موعد الولادة');
+
+      var head = document.createElement('div');
+      head.className = 'ed-head';
+      var hb = document.createElement('b');
+      hb.textContent = 'حاسبة موعد الولادة';
+      var x = document.createElement('button');
+      x.type = 'button';
+      x.className = 'ed-x';
+      x.textContent = '×';
+      x.setAttribute('aria-label', 'اقفل الحاسبة');
+      x.addEventListener('click', closeEdd);
+      head.appendChild(hb);
+      head.appendChild(x);
+
+      var lab = document.createElement('label');
+      lab.className = 'ed-field';
+      var lk = document.createElement('span');
+      lk.textContent = 'أول يوم في آخر دورة شهرية';
+      var inp = document.createElement('input');
+      inp.type = 'date';
+      inp.className = 'ed-date';
+      lab.appendChild(lk);
+      lab.appendChild(inp);
+
+      var out = document.createElement('div');
+      out.className = 'ed-out';
+      out.setAttribute('aria-live', 'polite');
+
+      var rule = document.createElement('p');
+      rule.className = 'ed-rule';
+      rule.textContent = 'القاعدة (ناجيل): أول يوم من آخر دورة + ٧ أيام − ٣ شهور + سنة. الحساب تقديري، والسونار بيظبطه.';
+
+      panel.appendChild(head);
+      panel.appendChild(lab);
+      panel.appendChild(out);
+      panel.appendChild(rule);
+      wrap.appendChild(back);
+      wrap.appendChild(panel);
+      document.body.appendChild(wrap);
+      edSheet = wrap;
+
+      inp.addEventListener('change', function () { renderEdd(inp.value, out); });
+      inp.addEventListener('input', function () { renderEdd(inp.value, out); });
+    }
+    edSheet.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    try { edSheet.querySelector('.ed-date').focus(); } catch (e) {}
+  }
+
+  function renderEdd(value, out) {
+    out.innerHTML = '';
+    var r = computeEdd(value);
+    if (!r) {
+      var p0 = document.createElement('p');
+      p0.className = 'ed-empty';
+      p0.textContent = 'اختار التاريخ الأول من آخر دورة.';
+      out.appendChild(p0);
+      return;
+    }
+    var l1 = document.createElement('p');
+    l1.className = 'ed-line';
+    l1.appendChild(document.createTextNode('موعد الولادة المتوقع: '));
+    var b1 = document.createElement('b');
+    b1.textContent = arDate(r.edd);
+    l1.appendChild(b1);
+
+    var l2 = document.createElement('p');
+    l2.className = 'ed-line';
+    if (r.days < 0) {
+      l2.textContent = 'التاريخ ده لسه في المستقبل.';
+    } else if (r.days > 300) {
+      l2.textContent = 'فات على التاريخ ده ' + arNum(r.days) + ' يوم — راجع التاريخ.';
+    } else {
+      l2.appendChild(document.createTextNode('النهارده: '));
+      var b2 = document.createElement('b');
+      b2.textContent = arNum(r.weeks) + ' أسبوع و ' + arNum(r.rest) + ' يوم';
+      l2.appendChild(b2);
+      l2.appendChild(document.createTextNode(' من آخر دورة.'));
+    }
+    out.appendChild(l1);
+    out.appendChild(l2);
+  }
+
+  function closeEdd() {
+    if (!edSheet) return;
+    edSheet.hidden = true;
+    document.documentElement.style.overflow = '';
+  }
+
   /* ---------- التركيب ---------- */
 
   function tick() {
@@ -410,6 +573,7 @@
     row.className = 'lst-row';
     row.appendChild(buildToggle());
     row.appendChild(buildTimer());
+    row.appendChild(buildEdd());
     slot.appendChild(row);
     mountedOn = slot;
     paintTimer();

@@ -397,3 +397,123 @@ html.ll-night .ltr { background: #262c29; border-color: #39413d; color: var(--ds
 html.ll-night .ltr-btn { background: #23413a; color: #d6ecdf; }
 html.ll-night .ltr.is-done { background: #3a2730; border-color: #b06a80; }
 html.ll-night .ltr.is-done .ltr-time { color: #f0b9c7; }
+
+/* ---------- حاسبة موعد الولادة ---------- */
+
+.ed-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+}
+
+.ed-sheet[hidden] { display: none; }
+
+.ed-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 26, 23, 0.55);
+}
+
+.ed-panel {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #faf4ea;
+  color: #33302b;
+  border-radius: 24px 24px 0 0;
+  padding: 16px 16px calc(20px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -12px 34px rgba(20, 30, 26, 0.26);
+  direction: rtl;
+}
+
+.ed-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2d7c6;
+}
+
+.ed-head b {
+  font-family: var(--ds-font-display, "Cairo", serif);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.ed-x {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #e2d7c6;
+  background: #fff;
+  color: #6f675d;
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ed-field { display: block; margin-top: 14px; }
+
+.ed-field > span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6f675d;
+}
+
+.ed-date {
+  width: 100%;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #e2d7c6;
+  border-radius: 13px;
+  background: #fff;
+  color: #33302b;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.ed-out { margin-top: 14px; }
+
+.ed-line {
+  margin: 0 0 8px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: #efe6d8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ed-line b { color: #2f6a56; }
+
+.ed-empty {
+  margin: 0;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: #efe6d8;
+  color: #6f675d;
+  font-size: 13px;
+}
+
+.ed-rule {
+  margin: 12px 2px 0;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #6f675d;
+}
+
+html.ll-night .ed-panel { background: #1f2422; color: var(--ds-ink); }
+html.ll-night .ed-head { border-color: #39413d; }
+html.ll-night .ed-x { background: #262c29; border-color: #39413d; color: #b4ab9c; }
+html.ll-night .ed-date { background: #141817; border-color: #39413d; color: var(--ds-ink); }
+html.ll-night .ed-line,
+html.ll-night .ed-empty { background: #262c29; color: var(--ds-ink); }
+html.ll-night .ed-line b { color: #7fbfa6; }
