@@ -55,7 +55,6 @@
           fallback: false
         };
         write(LOC, loc);
-        try { localStorage.removeItem(CACHE); } catch (e) {}
         cb(loc, null);
       });
     }, function () {
@@ -228,8 +227,9 @@
   function paintPlace(rec) {
     var tx = sheet.querySelector('.ll-ps-place-tx');
     var btn = sheet.querySelector('.ll-ps-loc');
-    var name = (rec && rec.name) || FALLBACK.name;
-    var fb = rec ? rec.fallback : true;
+    var loc = savedLoc();
+    var name = (rec && rec.name) || loc.name || FALLBACK.name;
+    var fb = rec ? rec.fallback : !!loc.fallback;
     tx.innerHTML = 'المواعيد لـ <b>' + name + '</b>' + (fb ? ' <small>(مش مكانك)</small>' : '');
     btn.textContent = fb ? 'مكاني' : 'تغيير';
   }
@@ -358,7 +358,14 @@
   function load(force) {
     if (force) { try { localStorage.removeItem(CACHE); } catch (e) {} }
     var loc = savedLoc();
-    fetchTimes(loc, function (rec, stale) { paint(rec, stale); });
+    fetchTimes(loc, function (rec, stale) {
+      paint(rec, stale);
+      if (!rec) {
+        setTimeout(function () {
+          fetchTimes(loc, function (r2, s2) { if (r2) paint(r2, s2); });
+        }, 1500);
+      }
+    });
   }
 
   /* ---------- الزر في الهيدر ---------- */
