@@ -290,6 +290,7 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
       tNow.textContent = fmt(audio.currentTime);
     });
 
+    syncSheet();
     return wrap;
   }
 
@@ -302,6 +303,16 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
       o.textContent = 'سورة ' + surahName(list[i]);
       suraSel.appendChild(o);
     }
+  }
+
+  function syncSheet() {
+    if (!recSel || !suraSel) return;
+    recSel.value = String(state.r);
+    fillSurahs();
+    var list = surahsOf(RECITERS[state.r]);
+    if (list.indexOf(state.s) === -1) state.s = list[0];
+    suraSel.value = String(state.s);
+    paint();
   }
 
   function paint() {
@@ -395,6 +406,7 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
 
   function openSheet() {
     if (!sheet) return;
+    if (!suraSel || !suraSel.options.length) syncSheet();
     if (!audio.getAttribute('src')) load(false);
     sheet.hidden = false;
     document.documentElement.style.overflow = 'hidden';
@@ -441,14 +453,7 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && sheet && !sheet.hidden) closeSheet();
     });
-    if (recSel) {
-      recSel.value = String(state.r);
-      fillSurahs();
-      var list = surahsOf(RECITERS[state.r]);
-      if (list.indexOf(state.s) === -1) state.s = list[0];
-      suraSel.value = String(state.s);
-      paint();
-    }
+    syncSheet();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
