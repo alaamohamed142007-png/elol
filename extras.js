@@ -514,12 +514,15 @@
       document.body.appendChild(wrap);
       edSheet = wrap;
 
+      wrap._inp = inp;
+      wrap._out = out;
       inp.addEventListener('change', function () { renderEdd(inp.value, out); });
       inp.addEventListener('input', function () { renderEdd(inp.value, out); });
     }
     edSheet.hidden = false;
     document.documentElement.style.overflow = 'hidden';
-    try { edSheet.querySelector('.ed-date').focus(); } catch (e) {}
+    renderEdd(edSheet._inp.value, edSheet._out);
+    try { edSheet._inp.focus(); } catch (e) {}
   }
 
   function renderEdd(value, out) {
