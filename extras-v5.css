@@ -1,0 +1,112 @@
+/* إلول — طبقة v5: سطر التعريف في أول شاشة، اللينك القصير، ودعوة التثبيت.
+   نفس بالِت الموقع (نفس الألوان والخط Cairo) — مفيش تغيير في اتجاه التصميم. */
+
+/* 1) السطر الواضح في أول شاشة */
+.ll-first-line {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 7px 15px;
+  border: 1px solid #cfe0d6;
+  border-radius: 999px;
+  background: #e9f2ec;
+  color: #2f6a56;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+/* 2) اللينك القصير تحت زراير المشاركة */
+.ll-share-short {
+  margin: 7px 0 0;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  font-size: 12px;
+  line-height: 1.6;
+  color: #6f675d;
+}
+.ll-share-short a {
+  color: #2f6a56;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px dotted #b06a80;
+}
+
+/* 3) دعوة تثبيت الموقع على الشاشة */
+.ll-a2hs {
+  position: fixed;
+  inset-inline: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  border: 1px solid #ded0ba;
+  border-radius: 16px;
+  background: #faf4ea;
+  box-shadow: 0 10px 28px #33302b26;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  transform: translateY(150%);
+  transition: transform .28s ease;
+}
+.ll-a2hs.is-in { transform: none; }
+
+.ll-a2hs-ic {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #e9f2ec;
+  color: #2f6a56;
+}
+
+.ll-a2hs-tx {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #6f675d;
+}
+.ll-a2hs-tx b {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #33302b;
+}
+
+.ll-a2hs-go {
+  flex: none;
+  min-height: 34px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 999px;
+  background: #3c7d68;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.ll-a2hs-go:active { background: #2f6a56; }
+
+.ll-a2hs-x {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #efe6d8;
+  color: #6f675d;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 30px;
+  text-align: center;
+}
+
+@media print {
+  .ll-a2hs { display: none; }
+}
