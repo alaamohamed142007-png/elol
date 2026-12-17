@@ -25,6 +25,38 @@
     }
   }
 
+  /* ---------- 1b) الزائر اللي دخل قبل كده: مفيش انتظار للتحية ---------- */
+
+  function skipGateForReturning() {
+    var gate = document.querySelector('.ll-intro');
+    if (!gate || gate.getAttribute('data-ll-gate') === '1') return;
+    var name = '';
+    try { name = window.localStorage.getItem('ll-visitor-v1') || ''; } catch (e) { return; }
+    name = String(name).replace(/^"+|"+$/g, '').trim();
+    if (!name) return;
+    gate.setAttribute('data-ll-gate', '1');
+    var tries = 0;
+    (function attempt() {
+      var g = document.querySelector('.ll-intro');
+      if (!g) return;
+      var input = g.querySelector('.ll-intro-field input');
+      var btn = g.querySelector('.ll-intro-btn');
+      if (!btn) return;
+      if (!input || !input.value) {
+        if (++tries < 30) setTimeout(attempt, 100);
+        return;
+      }
+      try {
+        var audio = g.querySelector('audio');
+        if (audio) {
+          audio.muted = true;
+          audio.playbackRate = 8;
+        }
+        btn.click();
+      } catch (e) {}
+    })();
+  }
+
   /* ---------- 2) اللينك القصير في المشاركة ---------- */
 
   function swapUrl(text) {
@@ -199,6 +231,7 @@
 
   function run() {
     addFirstLine();
+    skipGateForReturning();
     shortShares();
     addShortLabel();
   }
