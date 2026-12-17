@@ -2,7 +2,7 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v9';
+const VERSION = 'v10';
 const SHELL = 'elol-shell-' + VERSION;
 const RUNTIME = 'elol-runtime-' + VERSION;
 const QURAN_CACHE = 'elol-quran-audio-v1';
@@ -11,7 +11,7 @@ const BASE = new URL('./', self.location.href).pathname; // '/elol/'
 const VIDEO_RE = /\/media\/[^/]*\.(mp4|webm|mov|m4v)$/i;
 /* small audio files (gate salawat, greeting, khair) are precached so the
    "صلّي على النبي" button and the name gate keep working with no connection */
-const AUDIO = ['gate-salawat-v2.mp3', 'greeting.mp3', 'khair.mp3', 'salawat.mp3'];
+const AUDIO = ['gate-salawat-v2.mp3', 'greeting.mp3', 'khair.mp3', 'salawat.mp3', 'salawat-v2.mp3'];
 
 function abs(p) {
   return new URL(p, self.location.href).href;
