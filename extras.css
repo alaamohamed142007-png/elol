@@ -311,3 +311,89 @@ html.ll-night .lq-note.is-bad { background: #3a2730; color: #f0b9c7; }
 a.ll-study-btn.ll-wa {
   text-decoration: none;
 }
+
+/* ---------- صف وضع المذاكرة + مؤقت المذاكرة ---------- */
+
+.lst-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.ltr {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 0 8px 0 12px;
+  border: 1px solid #e2d7c8;
+  border-radius: 999px;
+  background: #f7f0e6;
+  color: var(--ds-ink, #33302b);
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+}
+
+.ltr-ico { font-size: 14px; line-height: 1; color: var(--ll-teal, #3c7d68); }
+
+.ltr-time {
+  min-width: 46px;
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  direction: ltr;
+}
+
+.ltr-btn {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: #e4efe9;
+  color: #2f6a56;
+  font-size: 12px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ltr-btn:active { transform: scale(0.95); }
+
+.ltr.is-run { border-color: var(--ll-teal, #3c7d68); }
+.ltr.is-run .ltr-time { color: #2f6a56; }
+
+.ltr.is-done { border-color: #b06a80; background: #f7e6ea; }
+.ltr.is-done .ltr-time { color: #8c4a5d; }
+
+.ltr-toast {
+  position: fixed;
+  inset-inline: 16px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 96;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #2f6a56;
+  color: #fff;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  font-size: 13.5px;
+  line-height: 1.6;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(20, 30, 26, 0.28);
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.ltr-toast.is-on { opacity: 1; transform: translateY(0); }
+
+html.ll-night .ltr { background: #262c29; border-color: #39413d; color: var(--ds-ink); }
+html.ll-night .ltr-btn { background: #23413a; color: #d6ecdf; }
+html.ll-night .ltr.is-done { background: #3a2730; border-color: #b06a80; }
+html.ll-night .ltr.is-done .ltr-time { color: #f0b9c7; }
