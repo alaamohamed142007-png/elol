@@ -103,6 +103,18 @@
         if (parts.length > 1) out.name = parts[parts.length - 1].trim();
       }
     }
+    /* الامتحان بيتفتح في dialog برّه الكارت، فبنعرف رقم المحاضرة من اسمھا */
+    if (!out.n && out.name) {
+      var cards = document.querySelectorAll('.ll-card');
+      for (var j = 0; j < cards.length; j++) {
+        var ttl = cards[j].querySelector('.ll-title');
+        if (ttl && txt(ttl) === out.name) {
+          var m2 = /^l(\d+)$/.exec(cards[j].id || '');
+          if (m2) out.n = m2[1];
+          break;
+        }
+      }
+    }
     return out;
   }
 
