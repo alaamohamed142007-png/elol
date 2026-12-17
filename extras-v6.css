@@ -1,0 +1,63 @@
+/* إلول — قسم «المواد» (كارت لكل مادة). نفس المتغيرات والخط Cairo. */
+
+.ll-subj-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.ll-subj {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 11px 12px;
+  border: 1px solid var(--ds-hairline, #e2d7c6);
+  border-radius: 14px;
+  background: var(--ds-raised, #faf4ea);
+  color: var(--ds-ink, #33302b);
+  text-decoration: none;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  line-height: 1.4;
+}
+
+.ll-subj-ic {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: #efe6d8;
+  color: #6f675d;
+}
+
+.ll-subj-tx { display: flex; flex-direction: column; min-width: 0; }
+.ll-subj-tx b {
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.ll-subj-tx span {
+  margin-block-start: 3px;
+  font-size: 11px;
+  color: #9a9186;
+}
+
+.ll-subj.is-ready {
+  border-color: #bcd6c8;
+  background: #e9f2ec;
+}
+.ll-subj.is-ready .ll-subj-ic {
+  background: #3c7d68;
+  color: #fff;
+}
+.ll-subj.is-ready .ll-subj-tx b { color: #24503f; }
+.ll-subj.is-ready .ll-subj-tx span { color: #3c7d68; font-weight: 700; }
+.ll-subj.is-ready:active { background: #dcebe2; }
+
+.ll-subj.is-soon { opacity: .78; }
+
+@media (min-width: 560px) {
+  .ll-subj-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
