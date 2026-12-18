@@ -9,7 +9,7 @@
     <meta name="description" content="اللول ملخصات تمريض (ELOL Nursing): 12 محاضرة تمريض عملي لطلبة كلية التمريض: ملف مذاكرة PDF وفيديو شرح لكل محاضرة، الخلاصة وخطوات المحاضرة بالترتيب، بطاقات مصطلحات، وامتحان سريع." />
     <meta name="keywords" content="محاضرات التمريض العملي, تمريض عملي, كلية التمريض, ملخصات تمريض, أسئلة تمريض, امتحان تمريض عملي, تقييم ما قبل الولادة, تقييم الوذمة, تحليل البول, البارتوجرام, سلفات الماغنسيوم, الأوكسيتوسين, العناية بالعجان, العناية بالثدي, المنعكسات الوترية, رعاية المولود الفورية, تدليك الرحم, الراوندات العملية, practical nursing lectures, nursing practical" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="author" content="اللول ملخصات تمريض" />
+    <meta name="author" content="اللول ملخصات تمريض (ELOL Nursing)" />
     <link rel="canonical" href="https://alaamohamed142007-png.github.io/elol/" />
     <link rel="stylesheet" href="./quran.css" />
     <link rel="stylesheet" href="./extras-v2.css" />
@@ -23,7 +23,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="اللول ملخصات تمريض" />
     <meta property="og:locale" content="ar_EG" />
-    <meta property="og:title" content="اللول ملخصات تمريض — محاضرات التمريض العملي PDF وفيديو" />
+    <meta property="og:title" content="اللول ملخصات تمريض | ELOL Nursing — محاضرات التمريض العملي PDF وفيديو" />
     <meta property="og:description" content="ملف مذاكرة وفيديو شرح لكل محاضرة، مع الخلاصة وخطوات المحاضرة وبطاقات المصطلحات وامتحان سريع بعد كل محاضرة." />
     <meta property="og:url" content="https://alaamohamed142007-png.github.io/elol/" />
     <meta property="og:image" content="https://alaamohamed142007-png.github.io/elol/og-cover.jpg" />
@@ -33,7 +33,7 @@
     <meta property="og:image:alt" content="اللول ملخصات تمريض — محاضرات التمريض العملي" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="اللول ملخصات تمريض — محاضرات التمريض العملي PDF وفيديو" />
+    <meta name="twitter:title" content="اللول ملخصات تمريض | ELOL Nursing — محاضرات التمريض العملي PDF وفيديو" />
     <meta name="twitter:description" content="ملف مذاكرة وفيديو شرح لكل محاضرة، مع الخلاصة وخطوات المحاضرة وامتحان سريع." />
     <meta name="twitter:image" content="https://alaamohamed142007-png.github.io/elol/og-cover.jpg" />
     <meta name="twitter:image:alt" content="اللول ملخصات تمريض" />
@@ -43,13 +43,27 @@
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "Organization",
+            "@id": "https://alaamohamed142007-png.github.io/elol/#organization",
+            "name": "اللول ملخصات تمريض",
+            "alternateName": ["ELOL Nursing", "ELOL", "إلول", "ايلول", "اللول", "إلول ملخصات التمريض"],
+            "url": "https://alaamohamed142007-png.github.io/elol/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://alaamohamed142007-png.github.io/elol/icon-elol-512-v2.png",
+              "width": 512,
+              "height": 512
+            }
+          },
+          {
             "@type": "WebSite",
             "@id": "https://alaamohamed142007-png.github.io/elol/#website",
             "url": "https://alaamohamed142007-png.github.io/elol/",
             "name": "اللول ملخصات تمريض",
             "alternateName": ["ELOL Nursing", "ELOL", "ايلول", "إلول", "إلول ملخصات التمريض"],
             "inLanguage": "ar",
-            "description": "صفحة فيها 12 محاضرة من محاضرات التمريض العملي، لكل محاضرة ملف مذاكرة PDF وفيديو شرح وخلاصة وخطوات وامتحان سريع."
+            "description": "صفحة فيها 12 محاضرة من محاضرات التمريض العملي، لكل محاضرة ملف مذاكرة PDF وفيديو شرح وخلاصة وخطوات وامتحان سريع.",
+            "publisher": { "@id": "https://alaamohamed142007-png.github.io/elol/#organization" }
           },
           {
             "@type": "Course",
@@ -60,12 +74,7 @@
             "url": "https://alaamohamed142007-png.github.io/elol/",
             "educationalLevel": "كلية التمريض",
             "teaches": "مهارات التمريض العملي في التوليد والنساء ورعاية المولود",
-            "provider": {
-              "@type": "Organization",
-              "name": "اللول ملخصات تمريض",
-              "alternateName": ["ELOL Nursing", "ELOL", "ايلول", "إلول", "إلول ملخصات التمريض"],
-              "url": "https://alaamohamed142007-png.github.io/elol/"
-            },
+            "provider": { "@id": "https://alaamohamed142007-png.github.io/elol/#organization" },
             "hasPart": [
             {
               "@type": "LearningResource",
@@ -194,6 +203,8 @@
     </script>
     <style id="elol-logo">
       /* لوجو إلول: علامة نبض بالقلب تحت الاسم، وبس. */
+      .ll-name-wrap{margin:0;font:inherit;font-weight:inherit}
+      .ll-name-wrap .ll-tag{display:block}
       .ll-heart{display:none}
       .ll-name,.ll-intro-name{display:inline-block}
       .ll-name::after,.ll-intro-name::after{
@@ -211,14 +222,14 @@
         <div class="ll-brand">
           <img class="ll-avatar" src="./assets/avatar-4-6e710b3a.jpg" alt="اللول ملخصات تمريض" width="104" height="104" />
           <div class="ll-who">
-            <h1 class="ll-name" aria-label="اللول ملخصات تمريض">اللول <span class="ll-heart" aria-hidden="true">♥</span><span class="ll-h1-desc"> | ملخصات التمريض</span></h1>
+            <h1 class="ll-name" aria-label="اللول ملخصات تمريض | ELOL Nursing">اللول ملخصات تمريض <span class="ll-heart" aria-hidden="true">♥</span><span class="ll-h1-desc"> | ELOL Nursing</span></h1>
           </div>
         </div>
         <h2>محاضرات التمريض العملي — 12 محاضرة بملف مذاكرة PDF وفيديو شرح</h2>
         <p>الصفحة دي فيها 12 محاضرة من محاضرات التمريض العملي لطلبة كلية التمريض، كل محاضرة بملف مذاكرة PDF وفيديو شرح، ومعاهم خلاصة النقاط وخطوات المحاضرة بالترتيب، وبطاقات مصطلحات، وامتحان سريع. الملفات بتنزل وتتطبع، والصفحة بتشتغل على الموبايل، وبتحفظ آخر محاضرة وقفت عندها.</p>
         <p>المحاضرات كلها في التوليد والنساء ورعاية المولود: تقييم ما قبل الولادة، تقييم الوذمة، تحليل البول، البارتوجرام، سلفات الماغنسيوم، الأوكسيتوسين، العناية بالعجان، العناية بالثدي، المنعكسات الوترية، رعاية المولود الفورية، تدليك الرحم، والراوندات العملية الخمسة.</p>
         <p>وكل محاضرة ليها صفحة لوحدها فيها الخلاصة وخطوات المحاضرة بالترتيب وامتحان سريع، غير ملف الـ PDF وفيديو الشرح. اختار المحاضرة من الفهرس اللي تحت.</p>
-        <p>اللول ملخصات تمريض. ولو بتدور على ايلول، ده نفس الموقع.</p>
+        <p>اللول ملخصات تمريض (ELOL Nursing). ولو بتدور على ايلول، ده نفس الموقع.</p>
         <p class="ll-static-contact">للتواصل مع صاحب الموقع على واتساب: <a href="https://wa.me/201551217310?s=t" rel="noopener">كلمني على واتساب</a></p>
         <h2>فهرس المحاضرات الـ 12</h2>
         <ul class="ll-seo-list">
