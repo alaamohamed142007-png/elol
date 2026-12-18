@@ -16,6 +16,8 @@
   var nav = null;
   var idxEl = null;
   var queued = false;
+  var seenBar = null;
+  var scrolledSinceBar = false;
 
   /* ---------- الفهرس: العنصر اللي بيبدأ منه قسم الفهرس ---------- */
 
@@ -65,7 +67,11 @@
   /* دعوة التثبيت تختفي أول ما الزائر يعمل سكرول (عشان ما تغطّيش المحتوى) */
   function hideInstallOnScroll() {
     var b = document.querySelector(INSTALL_SEL);
-    if (!b || b.getAttribute('data-ll-away') === '1') return;
+    if (!b) { seenBar = null; return; }
+    if (b !== seenBar) { seenBar = b; scrolledSinceBar = false; }
+    if (b.getAttribute('data-ll-away') === '1') return;
+    /* بس لما الزائر يعمل سكرول بنفسه — مش أول ما الشريط يظهر */
+    if (!scrolledSinceBar) return;
     if ((window.pageYOffset || window.scrollY || 0) <= 160) return;
     b.setAttribute('data-ll-away', '1');
     b.classList.remove('is-in');
@@ -173,7 +179,10 @@
   function boot() {
     buildNav();
     queue();
-    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('scroll', function () {
+      scrolledSinceBar = true;
+      queue();
+    }, { passive: true });
     window.addEventListener('resize', queue);
     window.addEventListener('orientationchange', queue);
     if (window.MutationObserver) {
