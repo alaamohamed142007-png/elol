@@ -8,6 +8,7 @@
   var SHORT_LABEL = 'is.gd/elolnursing';
   var FIRST_LINE = '١٢ محاضرة تمريض عملي · مجاني · الدخول بالاسم بس';
   var A2HS_KEY = 'll-a2hs-v1';
+  var A2HS_SHOWN = 'll-a2hs-shown-v1';
 
   /* ---------- 1) السطر الواضح في أول شاشة ---------- */
 
@@ -79,7 +80,10 @@
   function isStandalone() {
     if (window.navigator.standalone === true) return true;
     try {
-      return !!(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+      if (!window.matchMedia) return false;
+      return !!(window.matchMedia('(display-mode: standalone)').matches ||
+        window.matchMedia('(display-mode: fullscreen)').matches ||
+        window.matchMedia('(display-mode: minimal-ui)').matches);
     } catch (e) {
       return false;
     }
@@ -91,6 +95,15 @@
 
   function remember() {
     try { window.localStorage.setItem(A2HS_KEY, 'off'); } catch (e) {}
+  }
+
+  /* الدعوة تظهر مرة واحدة بس لكل زائر — بعد ما تظهر بنفتكرها */
+  function wasShown() {
+    try { return window.localStorage.getItem(A2HS_SHOWN) === '1'; } catch (e) { return false; }
+  }
+
+  function markShown() {
+    try { window.localStorage.setItem(A2HS_SHOWN, '1'); } catch (e) {}
   }
 
   function isIOS() {
@@ -109,7 +122,7 @@
   }
 
   function showBar(kind) {
-    if (!document.querySelector(".ll-open") || bar || isStandalone() || wasDismissed()) return;
+    if (!document.querySelector(".ll-open") || bar || isStandalone() || wasDismissed() || wasShown()) return;
     bar = document.createElement('div');
     bar.className = 'll-a2hs';
     bar.setAttribute('role', 'dialog');
@@ -166,13 +179,14 @@
     bar.appendChild(go);
     bar.appendChild(x);
     document.body.appendChild(bar);
+    markShown();
     setTimeout(function () {
       if (bar) bar.classList.add('is-in');
     }, 60);
   }
 
   function scheduleShow(delay) {
-    if (!document.querySelector(".ll-open") || timer || isStandalone() || wasDismissed()) return;
+    if (!document.querySelector(".ll-open") || timer || isStandalone() || wasDismissed() || wasShown()) return;
     timer = setTimeout(function () {
       timer = 0;
       if (deferred) showBar('native');
