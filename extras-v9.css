@@ -1,0 +1,78 @@
+/* إلول — طبقة v9: شريط تنقل صغير بيظهر بعد ما الفهرس يطلع من الشاشة
+   (الفهرس / فوق)، ومسافة تحت الصفحة وقت ما فيه شريط ثابت في الآخر
+   عشان دعوة التثبيت ما تغطّيش آخر حاجة في الصفحة.
+   نفس متغيرات الموقع وخط Cairo — مفيش تغيير في اتجاه التصميم. */
+
+/* 1) مساحة تحت الصفحة بدل ما الشريط الثابت يغطّي المحتوى */
+body.ll-has-bottom-ui {
+  padding-bottom: calc(var(--ll-bottom-pad, 0px) + env(safe-area-inset-bottom, 0px));
+}
+
+/* 2) شريط التنقل: الفهرس / فوق */
+.ll-nav {
+  position: fixed;
+  inset-inline: 12px;
+  bottom: calc(var(--ll-nav-bottom, 12px) + env(safe-area-inset-bottom, 0px));
+  z-index: 70;
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 4px;
+  border: 1px solid #ded0ba;
+  border-radius: 999px;
+  background: #faf4ea;
+  box-shadow: 0 8px 22px #33302b1f;
+  font-family: var(--ds-font-text, "Cairo", -apple-system, Arial, sans-serif);
+  opacity: 0;
+  transform: translateY(160%);
+  transition: transform .24s ease, opacity .24s ease;
+  pointer-events: none;
+}
+
+.ll-nav.is-in {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.ll-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #2f6a56;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ll-nav-btn svg {
+  flex: none;
+  display: block;
+}
+
+.ll-nav-btn:active {
+  background: #e9f2ec;
+}
+
+.ll-nav-sep {
+  width: 1px;
+  margin: 7px 3px;
+  background: #e6dac7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ll-nav { transition: none; }
+}
+
+@media print {
+  .ll-nav { display: none; }
+  body.ll-has-bottom-ui { padding-bottom: 0; }
+}
