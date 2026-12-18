@@ -5,7 +5,7 @@
 const VERSION = 'v41';
 const SHELL = 'elol-shell-' + VERSION;
 // Keep existing offline downloads; only the shell changed.
-const RUNTIME = 'elol-runtime-v12';
+const RUNTIME = 'elol-runtime-v13';
 const QURAN_CACHE = 'elol-quran-audio-v1';
 const MAX_QURAN_TRACKS = 3;
 const BASE = new URL('./', self.location.href).pathname; // '/elol/'
