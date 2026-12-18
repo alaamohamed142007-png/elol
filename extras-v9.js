@@ -32,6 +32,21 @@
     return idxEl;
   }
 
+  /* أي فيديو ظاهر على الشاشة (أو شغال) -> الشريط يستخبى عشان ما يغطّيش
+     شريط التشغيل والكنترولز */
+  function videoInView() {
+    var vids = document.querySelectorAll('video');
+    var vh = window.innerHeight || document.documentElement.clientHeight || 0;
+    for (var i = 0; i < vids.length; i++) {
+      var v = vids[i];
+      var r = v.getBoundingClientRect();
+      if (r.width < 8 || r.height < 8) continue;
+      if (r.bottom > 0 && r.top < vh) return true;
+      if (!v.paused && !v.ended) return true;
+    }
+    return false;
+  }
+
   function indexOutOfView() {
     var el = indexBlock();
     if (!el) return false;
@@ -74,7 +89,7 @@
     hideInstallOnScroll();
     var bar = installBar();
     var barH = bar ? Math.round(bar.getBoundingClientRect().height) || 83 : 0;
-    var show = indexOutOfView();
+    var show = indexOutOfView() && !videoInView();
 
     if (nav) {
       nav.style.setProperty('--ll-nav-bottom', (barH ? barH + 20 : 12) + 'px');
@@ -165,6 +180,10 @@
       new MutationObserver(queue).observe(document.body, { childList: true });
     }
     window.addEventListener('appinstalled', queue);
+    var mediaEvents = ['play', 'playing', 'pause', 'ended', 'loadedmetadata'];
+    for (var i = 0; i < mediaEvents.length; i++) {
+      document.addEventListener(mediaEvents[i], queue, true);
+    }
   }
 
   if (document.readyState === 'loading') {
