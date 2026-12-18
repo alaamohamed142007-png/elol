@@ -8,6 +8,9 @@ body.ll-has-bottom-ui {
   padding-bottom: calc(var(--ll-bottom-pad, 0px) + env(safe-area-inset-bottom, 0px));
 }
 
+/* 3) دعوة التثبيت تختفي أول ما الزائر يعمل سكرول، عشان ما تفضلش فوق المحتوى */
+.ll-a2hs.ll-a2hs-away { display: none; }
+
 /* 2) شريط التنقل: الفهرس / فوق */
 .ll-nav {
   position: fixed;

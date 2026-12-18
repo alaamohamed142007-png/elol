@@ -42,7 +42,23 @@
   /* ---------- الشريط الثابت في الآخر (دعوة التثبيت) ---------- */
 
   function installBar() {
-    return document.querySelector(INSTALL_SEL);
+    var b = document.querySelector(INSTALL_SEL);
+    if (!b || b.getAttribute('data-ll-away') === '1') return null;
+    return b;
+  }
+
+  /* دعوة التثبيت تختفي أول ما الزائر يعمل سكرول (عشان ما تغطّيش المحتوى) */
+  function hideInstallOnScroll() {
+    var b = document.querySelector(INSTALL_SEL);
+    if (!b || b.getAttribute('data-ll-away') === '1') return;
+    if ((window.pageYOffset || window.scrollY || 0) <= 160) return;
+    b.setAttribute('data-ll-away', '1');
+    b.classList.remove('is-in');
+    setTimeout(function () {
+      b.classList.add('ll-a2hs-away');
+      b.setAttribute('aria-hidden', 'true');
+      queue();
+    }, 320);
   }
 
   /* ---------- الحساب والتحديث ---------- */
@@ -55,6 +71,7 @@
 
   function update() {
     queued = false;
+    hideInstallOnScroll();
     var bar = installBar();
     var barH = bar ? Math.round(bar.getBoundingClientRect().height) || 83 : 0;
     var show = indexOutOfView();
