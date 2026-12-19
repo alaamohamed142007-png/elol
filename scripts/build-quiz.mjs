@@ -293,6 +293,24 @@ ${rows}
 `;
 }
 
+
+/* ---------- أوراق بنك الأسئلة ---------- */
+function bankQuizzes() {
+  const bank = C.bank;
+  if (!bank || !bank.papers) return;
+  for (const paper of bank.papers) {
+    const dir = path.join(ROOT, 'c', COURSE, 'bank', paper.id);
+    const qf = path.join(dir, 'questions.json');
+    if (!fs.existsSync(qf)) continue;
+    const raw = JSON.parse(fs.readFileSync(qf, 'utf8'));
+    const list = (raw.questions || []).map(norm).filter(Boolean);
+    const sec = { n: '٠', ar: paper.name, en: paper.name, slug: 'bank/' + paper.id };
+    fs.writeFileSync(path.join(dir, 'quiz.html'), page(sec, list, sec.slug));
+    fs.writeFileSync(path.join(dir, 'questions.html'), printPage(sec, list, sec.slug));
+    console.log('wrote bank quiz', paper.id, list.length + 'q');
+  }
+}
+
 let n = 0;
 for (const sec of C.sections) {
   const dir = path.join(ROOT, 'c', COURSE, sec.slug);
@@ -306,4 +324,5 @@ for (const sec of C.sections) {
   console.log('wrote', path.relative(ROOT, path.join(dir, 'quiz.html')), '+ questions.html', list.length + 'q', scored + ' scored');
   n++;
 }
+bankQuizzes();
 console.log(n + ' quiz pages');

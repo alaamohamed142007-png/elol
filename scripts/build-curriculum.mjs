@@ -274,8 +274,11 @@ function bankBlock(c, ctx) {
     const readyCount = c.bank.paperSlots.filter((sl) => paper.files && paper.files[sl.k]).length;
     const rows = c.bank.paperSlots.map((sl) => {
       const has = paper.files && paper.files[sl.k];
+      const BANK_FILES = { pdf: 'paper.pdf', video: 'video.mp4', selftest: 'quiz.html' };
+      const fileName = paper.files && paper.files[sl.k];
       const href = has
-        ? rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + paper.id + '/' + (paper.files[sl.k] === true ? sl.k : paper.files[sl.k])
+        ? rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + paper.id + '/' +
+          (fileName === true ? BANK_FILES[sl.k] || sl.file : fileName)
         : null;
       const label = (paper.labels && paper.labels[sl.k]) || sl.name;
       const inner = `<span class="cy-slot-k">${esc(label)}</span>
