@@ -43,6 +43,10 @@
     return hit;
   }
 
+  function arNum(n) {
+    try { return Number(n).toLocaleString('ar-EG'); } catch (e) { return String(n); }
+  }
+
   function valid(it) {
     return it && typeof it.q === 'string' && it.q &&
       Object.prototype.toString.call(it.opts) === '[object Array]' &&
