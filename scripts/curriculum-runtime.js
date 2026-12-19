@@ -414,6 +414,11 @@
     hide(document.querySelector('.ll-lectures-group'));
     hide(document.getElementById('ll-lectures'));
     for (var j = 0; j < YEAR_GROUP_LABELS.length; j++) hide(groupByLabel(YEAR_GROUP_LABELS[j]));
+    /* اسم السنة في سطر التنقل، وحاسبة موعد الولادة مالهاش لازمة في أولى */
+    var sw = document.querySelector('.cy-switch b');
+    if (sw && sw.textContent !== y.name) sw.textContent = y.name;
+    hide(document.querySelector('.lst-btn.ed-open'));
+
     var tools = document.querySelector('.ll-tools');
     if (tools) {
       var pts = tools.querySelector('[data-ll-points], .ll-points-btn');
