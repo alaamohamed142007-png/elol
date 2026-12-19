@@ -486,6 +486,35 @@ ${bankBlock(c, { depth, courseId: 'health-assessment-clinical' })}
 }
 
 /* ---------- 4) صفحة مادة — التمريض العملي (نسا وتوليد) ---------- */
+function lectureCard(l, c, depth) {
+  const base = rel(depth);
+  const slots = (c.lectureSlots || []).map((sl) => ({
+    name: sl.name,
+    file: sl.tpl.replace(/NN/g, l.n).replace(/SLUG/g, l.slug)
+  })).filter((sl) => fs.existsSync(sl.file));
+  const chip = slots.length
+    ? `<span class="cy-state is-live">${ar(slots.length)} من ${ar(slots.length)}</span>`
+    : '<span class="cy-state">لسه</span>';
+  const list = slots.map((sl) => `          <li><a class="cy-slot is-on" href="${esc(base + sl.file)}">
+            <span class="cy-slot-k">${esc(sl.name)}</span>
+            <span class="cy-slot-s">افتح</span>
+          </a></li>`).join('\n');
+  return `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-n" aria-hidden="true">${esc(l.n)}</span>
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(l.ar)}</span>
+            <span class="cy-sec-en" dir="ltr">${esc(l.en)}</span>
+            <span class="cy-sec-len" dir="ltr">${esc(l.length)}</span>
+          </span>
+          ${chip}
+        </div>
+        <ul class="cy-slots">
+${list}
+        </ul>
+      </li>`;
+}
+
 function obgynPage(c) {
   const depth = 3;
   const body = `    <p class="cy-kicker">ثانية تخصصي</p>
@@ -496,16 +525,9 @@ function obgynPage(c) {
     <a class="cy-cta" href="${esc(rel(depth))}?in=1">افتح الكورس التفاعلي</a>
     <p class="cy-note">${esc(c.note)}</p>
 
-    <h2 class="cy-sec-title">المحاضرات <small>${count(c.lectures.length, 'محاضرة', 'محاضرات')} · لكل واحدة صفحة وملف PDF وفيديو</small></h2>
-    <ul class="cy-lects">
-${c.lectures.map((l) => `      <li><a class="cy-lect" href="${esc(rel(depth) + 'l/' + l.slug + '/')}">
-        <span class="cy-lect-n" aria-hidden="true">${esc(l.n)}</span>
-        <span class="cy-lect-t">
-          <span class="cy-lect-ar">${esc(l.ar)}</span>
-          <span class="cy-lect-en" dir="ltr">${esc(l.en)}</span>
-        </span>
-        <span class="cy-lect-len" dir="ltr">${esc(l.length)}</span>
-      </a></li>`).join('\n')}
+    <h2 class="cy-sec-title">المحاضرات <small>${count(c.lectures.length, 'محاضرة', 'محاضرات')} · كل محاضرة كارت فيه ملفاتها</small></h2>
+    <ul class="cy-sections">
+${c.lectures.map((l) => lectureCard(l, c, depth)).join('\n')}
     </ul>
 
     <h2 class="cy-sec-title">آخر المادة <small>ملاحظات وبنك أسئلة وتصويت</small></h2>

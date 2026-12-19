@@ -625,6 +625,23 @@
           "ar": "تصويت نهائي",
           "en": "Final Vote"
         }
+      ],
+      "lectureSlots": [
+        {
+          "k": "pdf",
+          "name": "ملخص المحاضرة",
+          "tpl": "pdf/NN.pdf"
+        },
+        {
+          "k": "video",
+          "name": "فيديو الشرح",
+          "tpl": "media/NN.mp4"
+        },
+        {
+          "k": "page",
+          "name": "صفحة المحاضرة والأسئلة",
+          "tpl": "l/SLUG/"
+        }
       ]
     }
   }

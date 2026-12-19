@@ -825,3 +825,6 @@ a.cy-slot:hover { border-color: #bcd5c8; }
   .fn-ar { font-size: 10.5pt; }
   .fn-en { font-size: 9.5pt; }
 }
+
+/* طول الفيديو جوه هيدر كارت المحاضرة */
+.cy-sec-len { font-size: 11.5px; font-weight: 700; color: var(--ds-ink-3); }
