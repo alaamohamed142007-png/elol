@@ -47,8 +47,21 @@
     return document.querySelector('.ll-greet-btn');
   }
 
+  function styleButton() {
+    if (document.getElementById('elol-sound-style')) return;
+    var st = document.createElement('style');
+    st.id = 'elol-sound-style';
+    /* الصفحة الرئيسية مش بتحمّل ملف ستايل الكورسات، فالستايل هنا مع الزرار */
+    st.textContent = '.ll-tools .elol-sound-btn{grid-column:1/-1;justify-self:center;' +
+      'width:auto!important;max-width:max-content;display:inline-flex;align-items:center;gap:5px;' +
+      'padding:7px 14px;border:1px solid #bcd5c8;border-radius:999px;background:#e9f2ec;' +
+      'color:#2f6a56;font:inherit;font-size:12px;font-weight:700;cursor:pointer}';
+    (document.head || document.documentElement).appendChild(st);
+  }
+
   function addSoundButton() {
     if (button || document.querySelector('.elol-sound-btn')) return;
+    styleButton();
     var tools = document.querySelector('.ll-tools');
     if (!tools) return;
     button = document.createElement('button');
