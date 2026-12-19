@@ -828,3 +828,11 @@ a.cy-slot:hover { border-color: #bcd5c8; }
 
 /* طول الفيديو جوه هيدر كارت المحاضرة */
 .cy-sec-len { font-size: 11.5px; font-weight: 700; color: var(--ds-ink-3); }
+
+/* زرار «شغّل الصوت» في الهيدر: بيظهر بس لو المتصفح منع التشغيل التلقائي */
+.elol-sound-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 7px 12px; border: 1px solid #bcd5c8; border-radius: 999px;
+  background: var(--ll-teal-soft); color: var(--ll-teal-dark);
+  font: inherit; font-size: 12px; font-weight: 700; cursor: pointer;
+}
