@@ -1,0 +1,806 @@
+{
+ "section": {
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "n": 1,
+  "slug": "bank/quiz-1-2-2024",
+  "title_ar": "كويز 1 و2 · 2024",
+  "title_en": "Quiz 1 & 2 · 2024"
+ },
+ "questions": [
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following sounds is normally heard during chest percussion?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Resonant sound",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "en": "Dullness sound",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Tympanic sound",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Hyperresonant sound",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following heart sounds occurs during the closure of the aortic and pulmonic valves?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "S4",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "S2",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "S3",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "S1",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Before measuring the patient's blood pressure, which of the following instructions should the nurse teach him?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Avoid emptying the urinary bladder",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Do excessive exercise",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Wait for 1–2 hours after eating",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "D",
+     "en": "Stop smoking for 5 hours",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following techniques is appropriate for assessing the patient's pulse?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Percussion",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Palpation",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Inspection",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Auscultation",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following types of inspection does the nurse stand at the end of the bed and assess patients' appearance, posture, and nutritional status?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Indirect inspection",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "General inspection",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Specific inspection",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Direct inspection",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "In the mnemonic CRAMPS, what does the letter \"M\" stand for?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Movement",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Muscles",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Masses",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which type of fever is characterized by temperature not reaching the baseline with daily fluctuation less than 1°C?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Remittent fever",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Continuous fever",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Cyclic fever",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Intermittent fever",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "The nurse auscultated heart sounds for a 3-year-old girl and heard an S3. What does this sound refer to?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "A probable sign of heart failure",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "A possible sign of patent ductus arteriosus",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "A possible sign of atrial septal defect",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "A normal finding",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "What are the characteristics of Kussmaul's respiration?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Rapid and shallow breathing pattern",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Rapid and deep breathing pattern",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Slow and shallow breathing pattern",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Slow and deep breathing pattern",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "During the physical examination, the nurse palpates the chest from one side to the 1 other and asks the patient to say \"99\". What does the nurse assess?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "The shape of the chest",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Presence of tenderness",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Chest expansion",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "tactile vocal fremitus",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "During performing cardiovascular assessment, which of the following techniques helps the nurse to locate the cardiac borders?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Percussion",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "en": "Auscultation",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Palpation",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Inspection",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "During examining Mr. Ali, the nurse finds that he purses his lips and flares his nostrils when breathing. What does this finding refer to?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Chest wall asymmetry",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Abnormal respiratory pattern",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Accessory muscle use",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "D",
+     "en": "Paradoxical movement",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following sites would the nurse assess the tricuspid area?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "3rd intercostal space left to the sternum",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "2nd intercostal space left to the sternum",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "2nd intercostal space right to the sternum",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "4th intercostal space left to the sternum",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following chest shapes is characterized by depression of the lower sternum?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Barrel chest",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Funnel chest",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Pigeon chest",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Thoracic kyphosis",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following sounds is low-pitched and heard over the remainder of the lungs?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Vesicular sound",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "en": "Bronchial sound",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Tracheal sound",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Broncho-vesicular sound",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following signs does the nurse observe during the inspection of the patient's abdomen?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Liver span",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Tenderness area",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Bowel sound",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Abdominal symmetry",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which part of the hand should the nurse use to palpate the pericardium area?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Fingertips",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Heel of hand",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Back of hand",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Palmar aspect of four fingers",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following assessment techniques would the nurse use to assess tenderness in the kidney?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Direct percussion",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Blunt percussion",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Indirect palpation",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Indirect percussion",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "What is the normal liver span at the midsternal line?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "6–12 cm",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "2–6 cm",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "4–8 cm",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "D",
+     "en": "8–14 cm",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following mnemonic should the nurse use during inspection of the patients' chest?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "SAMPLE",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "CSM",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "CRAMPS",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "D",
+     "en": "PQRST",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "A 45-year-old hypertensive patient admitted to the hospital for annual checkup. Which of the following heart sound can be expected for this patient?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "S3",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "S2",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "S1",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "S4",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following pattern of fever is characterized by periods of fever and periods of afebrile?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Remittent fever",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Continuous fever",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Sustained fever",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Relapsing fever",
+     "ar": "",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following conditions does cause continuous fever?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Malaria",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Typhoid",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Systemic lupus erythematosus",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Urinary tract infection",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "Which of the following terms refers to strong outward thrusts of the chest wall that 2 occur during systole?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Heaves",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "en": "Murmurs",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Bruits",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Thrills",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "MCQ",
+   "q_en": "To percuss the patient's bladder, which of the following regions does the nurse begin?",
+   "q_ar": "",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Under umbilical region",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "At the symphysis pubis",
+     "ar": "",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Before the umbilical region",
+     "ar": "",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "At umbilical region",
+     "ar": "",
+     "correct": false
+    }
+   ]
+  }
+ ]
+}

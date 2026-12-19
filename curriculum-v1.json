@@ -353,7 +353,8 @@
         {
           "n": "٣",
           "ar": "تصويت نهائي",
-          "en": "Final Vote"
+          "en": "Final Vote",
+          "vote": true
         }
       ],
       "stations": [
@@ -430,7 +431,9 @@
             "id": "quiz-1-2-2024",
             "name": "كويز 1 و2 · 2024",
             "files": {
-              "video": "video.mp4"
+              "pdf": "paper.pdf",
+              "video": "video.mp4",
+              "selftest": "quiz.html"
             },
             "labels": {
               "video": "فيديو حل الأسئلة — كويز 1 و2 2024"
@@ -480,6 +483,26 @@
             "id": "important-questions",
             "name": "Important questions",
             "files": {}
+          }
+        ]
+      },
+      "finalVote": {
+        "question": "",
+        "options": [
+          {
+            "id": "a",
+            "label": "",
+            "key": "alaa-elol-final-a"
+          },
+          {
+            "id": "b",
+            "label": "",
+            "key": "alaa-elol-final-b"
+          },
+          {
+            "id": "c",
+            "label": "",
+            "key": "alaa-elol-final-c"
           }
         ]
       }

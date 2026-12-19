@@ -161,6 +161,11 @@
     return n;
   }
 
+  function yearById(id) {
+    for (var i = 0; i < DATA.years.length; i++) if (DATA.years[i].id === id) return DATA.years[i];
+    return null;
+  }
+
   function currentYear() {
     for (var i = 0; i < DATA.years.length; i++) if (DATA.years[i].current) return DATA.years[i];
     return null;
@@ -258,21 +263,28 @@
 
   function switchLine() {
     if (document.querySelector('.cy-switch')) return;
-    var here = currentYear();
+    var m = /[?&]year=([a-z0-9-]+)/.exec(window.location.search || '');
+    var here = (m && yearById(m[1])) || currentYear();
     if (!here) return;
     style();
     var p = el('p', 'cy-switch');
     p.appendChild(document.createTextNode('السنة: '));
     p.appendChild(el('b', null, here.name));
-    var b = el('button', null, 'بدّل السنة');
-    b.type = 'button';
-    b.addEventListener('click', chooser);
-    p.appendChild(b);
+    var other = null;
+    for (var i = 0; i < DATA.years.length; i++) if (DATA.years[i].id !== here.id) other = DATA.years[i];
+    if (other) {
+      var b = el('button', null, 'روح لـ' + other.name);
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        saveYear(other.id);
+        window.location.href = DATA.root + '?year=' + other.id;
+      });
+      p.appendChild(b);
+    }
     var root = document.getElementById('root');
     if (root && root.parentNode) root.parentNode.insertBefore(p, root);
     else document.body.insertBefore(p, document.body.firstChild);
   }
-
 
   /* ---------- نفس الصفحة الرئيسية، بس بسنة تانية ---------- */
 

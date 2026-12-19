@@ -781,3 +781,22 @@ a.cy-slot:hover { border-color: #bcd5c8; }
 @media (min-width: 560px) {
   .cy-exam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* ---------- التصويت النهائي ---------- */
+
+.cy-vote { margin-block-start: 10px; }
+.cy-vote-q { margin: 0 0 8px; font-size: 14px; font-weight: 700; line-height: 1.7; }
+.cy-vote-acts { display: flex; flex-wrap: wrap; gap: 6px; }
+.cy-vote-btn {
+  padding: 8px 14px; border: 1px solid #bcd5c8; border-radius: 999px;
+  background: var(--ll-teal-soft); color: var(--ll-teal-dark);
+  font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.cy-vote-btn:disabled { opacity: 0.6; cursor: default; }
+.cy-vote-tally { display: grid; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+.cy-vote-row { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ds-ink-2); }
+.cy-vote-row b { min-width: 70px; color: var(--ds-ink); font-weight: 700; }
+.cy-vote-bar { flex: 1 1 auto; height: 8px; border-radius: 999px; background: #ece2d2; overflow: hidden; }
+.cy-vote-bar i { display: block; height: 100%; background: var(--ll-teal); border-radius: 999px; }
+.cy-vote-n { flex: none; font-size: 11.5px; color: var(--ds-ink-4); }
+.cy-vote-note { margin: 9px 0 0; font-size: 11.5px; color: var(--ds-ink-4); }

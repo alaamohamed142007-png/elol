@@ -305,6 +305,78 @@ ${cards}
     </ul>`;
 }
 
+function voteCard(f, c, ctx) {
+  const v = c.finalVote;
+  const ready = !!(v && v.question && v.options && v.options.every((o) => o.label));
+  const chip = ready ? '<span class="cy-state is-live">صوّت</span>' : '<span class="cy-state">لسه</span>';
+  if (!ready) {
+    return `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-n" aria-hidden="true">${esc(f.n)}</span>
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(f.ar)}</span>
+            <span class="cy-sec-en" dir="ltr">${esc(f.en)}</span>
+          </span>
+          ${chip}
+        </div>
+      </li>`;
+  }
+  const btns = v.options.map((o) => `            <button type="button" class="cy-vote-btn" data-id="${esc(o.id)}">${esc(o.label)}</button>`).join('\n');
+  return `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-n" aria-hidden="true">${esc(f.n)}</span>
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(f.ar)}</span>
+            <span class="cy-sec-en" dir="ltr">${esc(f.en)}</span>
+          </span>
+          ${chip}
+        </div>
+        <div class="cy-vote" data-vote='${esc(JSON.stringify(v))}'>
+          <p class="cy-vote-q">${esc(v.question)}</p>
+          <div class="cy-vote-acts">
+${btns}
+          </div>
+          <ul class="cy-vote-tally" hidden></ul>
+          <p class="cy-vote-note">صوتك بيتسجل مرة واحدة من الجهاز ده، والنتيجة بتظهر بعد ما تصوّت.</p>
+        </div>
+        <script>
+(function(){
+  var box=document.querySelector('.cy-vote'); if(!box) return;
+  var v=JSON.parse(box.getAttribute('data-vote'));
+  var KEY='elol:final-vote';
+  var voted=null; try{voted=localStorage.getItem(KEY);}catch(e){}
+  var tally=box.querySelector('.cy-vote-tally');
+  function api(path,key){ return fetch('https://countapi.mileshilliard.com/api/v1/'+path+'/'+key,{cache:'no-store'}).then(function(r){ if(r.status===404) return 0; return r.json().then(function(j){ return Number(j&&j.value)||0; }); }).catch(function(){ return 0; }); }
+  function paint(counts){
+    var total=counts.reduce(function(a,b){return a+b;},0);
+    tally.textContent='';
+    v.options.forEach(function(o,i){
+      var n=counts[i]||0, pct=total?Math.round(n/total*100):0;
+      var li=document.createElement('li'); li.className='cy-vote-row';
+      var b=document.createElement('b'); b.textContent=o.label;
+      var bar=document.createElement('span'); bar.className='cy-vote-bar';
+      var fill=document.createElement('i'); fill.style.width=pct+'%'; bar.appendChild(fill);
+      var num=document.createElement('span'); num.className='cy-vote-n'; num.textContent=n+' · '+pct+'%';
+      li.appendChild(b); li.appendChild(bar); li.appendChild(num); tally.appendChild(li);
+    });
+    tally.hidden=false;
+  }
+  function load(){ Promise.all(v.options.map(function(o){ return api('get',o.key); })).then(paint); }
+  box.querySelectorAll('.cy-vote-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(voted) return;
+      var id=btn.getAttribute('data-id');
+      var opt=v.options.filter(function(o){return o.id===id;})[0]; if(!opt) return;
+      box.querySelectorAll('.cy-vote-btn').forEach(function(b){ b.disabled=true; });
+      api('hit',opt.key).then(function(){ try{localStorage.setItem(KEY,id);}catch(e){} voted=id; load(); });
+    });
+  });
+  if(voted){ box.querySelectorAll('.cy-vote-btn').forEach(function(b){ b.disabled=true; }); load(); }
+})();
+        </script>
+      </li>`;
+}
+
 function haPage(c) {
   const depth = 3;
   const body = `    <p class="cy-kicker">أولى تخصصي</p>
@@ -325,6 +397,7 @@ ${c.sections.map((s) => sectionCard(s, c.slots, { depth, courseId: 'health-asses
     <h2 class="cy-sec-title">آخر المادة <small>ملاحظات وبنك أسئلة وتصويت</small></h2>
     <ul class="cy-sections">
 ${c.finals.map((f) => {
+      if (f.vote) return voteCard(f, c, { depth });
       const href = f.file ? rel(depth) + 'c/health-assessment-clinical/' + (f.dir || 'finals') + '/' + f.file : null;
       return `      <li class="cy-sec">
         <div class="cy-sec-head">
