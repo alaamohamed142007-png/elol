@@ -74,9 +74,13 @@
       return;
     }
     clearInterval(timer);
-    setTimeout(function () {
-      if (greeting && greeting.paused && !greeting.ended) addSoundButton();
-      else if (blocked) addSoundButton();
+    /* المحتوى بيتبني على مراحل، فبنحاول كذا مرة لحد ما الهيدر يظهر */
+    var tries2 = 0;
+    var t2 = setInterval(function () {
+      tries2++;
+      if (greeting && !greeting.paused && !greeting.ended) { clearInterval(t2); return; }
+      addSoundButton();
+      if (document.querySelector('.elol-sound-btn') || tries2 > 20) clearInterval(t2);
     }, 400);
   }, 250);
 })();
