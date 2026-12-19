@@ -260,7 +260,7 @@ function sectionCard(s, slots, ctx) {
             <span class="cy-sec-ar">${esc(s.ar)}</span>
             <span class="cy-sec-en" dir="ltr">${esc(s.en)}</span>
           </span>
-          <span class="cy-state${ready ? ' is-live' : ''}">${ready ? ar(ready) + ' من ' + ar(live.length) : 'لسه فاضي'}</span>
+          <span class="cy-state${ready ? ' is-live' : ''}">${ready ? (ready === live.length ? 'جاهزة كلها' : ar(ready) + ' من ' + ar(live.length)) : 'قريبًا'}</span>
         </div>
         <ul class="cy-slots">
 ${slotHtml}
@@ -292,7 +292,7 @@ function bankBlock(c, ctx) {
           <span class="cy-sec-t">
             <span class="cy-sec-ar">${esc(paper.name)}</span>
           </span>
-          <span class="cy-state${readyCount ? ' is-live' : ''}">${readyCount ? ar(readyCount) + ' من ' + ar(c.bank.paperSlots.length) : 'لسه'}</span>
+          <span class="cy-state${readyCount ? ' is-live' : ''}">${readyCount ? (readyCount === c.bank.paperSlots.length ? 'جاهزة كلها' : ar(readyCount) + ' من ' + ar(c.bank.paperSlots.length)) : 'قريبًا'}</span>
         </div>
         <ul class="cy-slots cy-bank-slots">
 ${rows}
@@ -526,7 +526,7 @@ function lectureCard(l, c, depth) {
     file: sl.tpl.replace(/NN/g, l.n).replace(/SLUG/g, l.slug)
   })).filter((sl) => fs.existsSync(sl.file));
   const chip = slots.length
-    ? `<span class="cy-state is-live">${ar(slots.length)} من ${ar(slots.length)}</span>`
+    ? `<span class="cy-state is-live">جاهزة كلها</span>`
     : '<span class="cy-state">لسه</span>';
   const list = slots.map((sl) => `          <li><a class="cy-slot is-on" href="${esc(base + sl.file)}">
             <span class="cy-slot-k">${esc(sl.name)}</span>
