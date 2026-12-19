@@ -236,7 +236,9 @@
 
         a.addEventListener('click', function (ev) {
           saveYear(y.id);
-          if (y.current) { ev.preventDefault(); enter(); }
+          ev.preventDefault();
+          if (y.current) enter();
+          else window.location.href = DATA.root + '?year=' + y.id;
         });
         box.appendChild(a);
       })(DATA.years[i]);
@@ -271,6 +273,155 @@
     else document.body.insertBefore(p, document.body.firstChild);
   }
 
+
+  /* ---------- نفس الصفحة الرئيسية، بس بسنة تانية ---------- */
+
+  var YEAR_GROUP_LABELS = ['قبل ما تبدأ', 'دوّر في المحاضرات', 'الفهرس', 'عن المحاضرات', 'قبل الامتحان'];
+
+  function groupByLabel(label) {
+    var labels = document.querySelectorAll('.shim-group-label');
+    for (var i = 0; i < labels.length; i++) {
+      if ((labels[i].textContent || '').trim() === label) {
+        return labels[i].closest('.shim-group') || labels[i].parentElement;
+      }
+    }
+    return null;
+  }
+
+  function courseIcon() {
+    return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" ' +
+      'stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v13H7.5A2.5 2.5 0 0 1 5 17.5z"/>' +
+      '<path d="M17 7h2v13h-2"/><path d="M8.5 9h5"/><path d="M8.5 12.5h5"/></svg>';
+  }
+
+  function paintCourses(y) {
+    var grid = document.querySelector('.ll-subjects .ll-subj-grid');
+    if (!grid) return;
+    var want = y.courses.map(function (c) { return c.name; }).join('|');
+    if (grid.getAttribute('data-cy-year') === want) return;
+    grid.textContent = '';
+    for (var i = 0; i < y.courses.length; i++) {
+      (function (c) {
+        var ready = c.state === 'live' && c.url;
+        var el2 = document.createElement(ready ? 'a' : 'div');
+        el2.className = 'll-subj' + (ready ? ' is-ready' : ' is-soon');
+        if (ready) {
+          el2.href = DATA.root + c.url;
+          el2.setAttribute('aria-label', c.name);
+        }
+        var ic = document.createElement('span');
+        ic.className = 'll-subj-ic';
+        ic.setAttribute('aria-hidden', 'true');
+        ic.innerHTML = courseIcon();
+        var tx = document.createElement('span');
+        tx.className = 'll-subj-tx';
+        var b = document.createElement('b');
+        b.textContent = c.name;
+        var sp = document.createElement('span');
+        sp.textContent = ready ? (c.meta || 'مفتوحة') : 'قريبًا';
+        tx.appendChild(b);
+        tx.appendChild(sp);
+        el2.appendChild(ic);
+        el2.appendChild(tx);
+        grid.appendChild(el2);
+      })(y.courses[i]);
+    }
+    grid.setAttribute('data-cy-year', want);
+  }
+
+  function paintHeader(y) {
+    var t = document.querySelector('.shim-header-title');
+    var f = document.querySelector('.shim-header-fact');
+    var n = document.querySelector('.shim-header-intro');
+    if (t && t.textContent !== y.name) t.textContent = y.name;
+    if (f) {
+      var live = 0;
+      for (var i = 0; i < y.courses.length; i++) if (y.courses[i].state === 'live') live++;
+      var fact = arNum(y.courses.length) + ' مواد' + (live ? ' · ' + arNum(live) + ' جاهزة' : '');
+      if (f.textContent !== fact) f.textContent = fact;
+    }
+    if (n) {
+      var intro = 'مواد السنة كلها في مكان واحد: افتح المادة تلاقي محاضراتها وملفاتها وأسئلتها.';
+      if (n.textContent !== intro) n.textContent = intro;
+    }
+  }
+
+  function paintExams(y) {
+    var sec = document.querySelector('.ll-exam-section');
+    if (!sec || !y.exams || !y.exams.rows) return;
+    if (sec.getAttribute('data-cy-year') === y.id) return;
+    var grid = sec.querySelector('.ll-exam-grid');
+    if (!grid) return;
+    grid.textContent = '';
+    for (var i = 0; i < y.exams.rows.length; i++) {
+      (function (r) {
+        var card = document.createElement('article');
+        card.className = 'll-exam-card';
+        var top = document.createElement('div');
+        top.className = 'll-exam-card-top';
+        var dg = document.createElement('div');
+        dg.className = 'll-exam-date-group';
+        var w = document.createElement('span');
+        w.className = 'll-exam-weekday';
+        w.textContent = r.w;
+        var d = document.createElement('span');
+        d.className = 'll-exam-date';
+        d.textContent = arNum(r.date);
+        dg.appendChild(w);
+        dg.appendChild(d);
+        var pill = document.createElement('span');
+        pill.className = 'll-exam-time';
+        pill.textContent = r.dur;
+        top.appendChild(dg);
+        top.appendChild(pill);
+        var subj = document.createElement('p');
+        subj.className = 'll-exam-subject';
+        subj.textContent = r.subject;
+        var place = document.createElement('p');
+        place.className = 'll-exam-place';
+        var pb = document.createElement('b');
+        pb.textContent = 'المكان';
+        var ps = document.createElement('span');
+        ps.textContent = r.place;
+        place.appendChild(pb);
+        place.appendChild(ps);
+        card.appendChild(top);
+        card.appendChild(subj);
+        card.appendChild(place);
+        grid.appendChild(card);
+      })(y.exams.rows[i]);
+    }
+    sec.setAttribute('data-cy-year', y.id);
+  }
+
+  function hide(node) {
+    if (node && node.style.display !== 'none') node.style.display = 'none';
+  }
+
+  function applyYear() {
+    var m = /[?&]year=([a-z0-9-]+)/.exec(window.location.search || '');
+    if (!m) return;
+    var y = null;
+    for (var i = 0; i < DATA.years.length; i++) if (DATA.years[i].id === m[1]) y = DATA.years[i];
+    if (!y) return;
+    if (!document.querySelector('.ll-subjects')) return; /* لسه الصفحة ما اتعملتش */
+
+    paintHeader(y);
+    paintCourses(y);
+    paintExams(y);
+
+    /* البلوكات اللي بتاعة محاضرات المادة الواحدة */
+    hide(document.querySelector('.ll-lectures-group'));
+    hide(document.getElementById('ll-lectures'));
+    for (var j = 0; j < YEAR_GROUP_LABELS.length; j++) hide(groupByLabel(YEAR_GROUP_LABELS[j]));
+    var tools = document.querySelector('.ll-tools');
+    if (tools) {
+      var pts = tools.querySelector('[data-ll-points], .ll-points-btn');
+      if (pts) hide(pts);
+    }
+    document.documentElement.setAttribute('data-elol-year', y.id);
+  }
+
   /* ---------- التشغيل ---------- */
 
   function isHome() {
@@ -284,9 +435,23 @@
     if (!document.body || !isHome()) return;
     var saved = null;
     try { saved = localStorage.getItem('elol:year'); } catch (e) {}
-    var fromCourse = /[?&]in=1/.test(window.location.search || '');
-    if (!saved && !fromCourse) chooser();
+    var q = window.location.search || '';
+    var yearParam = /[?&]year=/.test(q);
+    var fromCourse = /[?&]in=1/.test(q);
+    if (!saved && !fromCourse && !yearParam) chooser();
     else switchLine();
+    if (yearParam) {
+      applyYear();
+      if (window.MutationObserver) {
+        var pending = 0;
+        new MutationObserver(function () {
+          if (pending) return;
+          pending = setTimeout(function () { pending = 0; try { applyYear(); } catch (e) {} }, 250);
+        }).observe(document.body, { childList: true, subtree: true });
+      }
+      setTimeout(applyYear, 900);
+      setTimeout(applyYear, 2000);
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

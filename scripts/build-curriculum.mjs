@@ -375,6 +375,7 @@ function runtimeJs() {
     defaultCourse: 'obgyn-practical',
     years: D.years.map((y) => ({
       id: y.id, name: y.name, nAr: y.nAr, url: y.url, current: !!y.current,
+      exams: y.exams || null,
       courses: y.courses.map((c) => ({
         id: c.id, name: c.name, url: c.url || null, state: c.state, here: !!c.here
       }))
