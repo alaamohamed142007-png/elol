@@ -16,22 +16,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Light palpation — لمس سطحي",
+     "en": "Light palpation",
+     "ar": "لمس سطحي",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Deep palpation — لمس عميق",
+     "en": "Deep palpation",
+     "ar": "لمس عميق",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Moderate palpation — لمس متوسط",
+     "en": "Moderate palpation",
+     "ar": "لمس متوسط",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Bimanual palpation — لمس بإيدين",
+     "en": "Bimanual palpation",
+     "ar": "لمس بإيدين",
      "correct": true
     }
    ]
@@ -44,22 +48,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Feel internal organs and masses — حس الأعضاء الداخلية والكتل",
+     "en": "Feel internal organs and masses",
+     "ar": "حس الأعضاء الداخلية والكتل",
      "correct": true
     },
     {
      "letter": "B",
-     "text": "Evaluate surface characteristics — تقييم سطح الجسم",
+     "en": "Evaluate surface characteristics",
+     "ar": "تقييم سطح الجسم",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Elicit deep tendon reflexes — استثارة ردود الفعل",
+     "en": "Elicit deep tendon reflexes",
+     "ar": "استثارة ردود الفعل",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Determine the color of a structure — تحديد لون الجزء",
+     "en": "Determine the color of a structure",
+     "ar": "تحديد لون الجزء",
      "correct": false
     }
    ]
@@ -72,22 +80,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Lung — الرئة",
+     "en": "Lung",
+     "ar": "الرئة",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Spleen — الطحال",
+     "en": "Spleen",
+     "ar": "الطحال",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Distended bladder — المثانة الممتلئة",
+     "en": "Distended bladder",
+     "ar": "المثانة الممتلئة",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Stomach — المعدة",
+     "en": "Stomach",
+     "ar": "المعدة",
      "correct": true
     }
    ]
@@ -100,22 +112,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Light percussion — طرق خفيف",
+     "en": "Light percussion",
+     "ar": "طرق خفيف",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Deep palpation — لمس عميق",
+     "en": "Deep palpation",
+     "ar": "لمس عميق",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Bimanual percussion — طرق بإيدين",
+     "en": "Bimanual percussion",
+     "ar": "طرق بإيدين",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Light palpation — لمس سطحي",
+     "en": "Light palpation",
+     "ar": "لمس سطحي",
      "correct": true
     }
    ]
@@ -128,22 +144,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Light percussion — طرق خفيف",
+     "en": "Light percussion",
+     "ar": "طرق خفيف",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Intermediate percussion — طرق متوسط",
+     "en": "Intermediate percussion",
+     "ar": "طرق متوسط",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Mediate percussion — طرق غير مباشر",
+     "en": "Mediate percussion",
+     "ar": "طرق غير مباشر",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Blunt percussion — طرق بضهر الإيد",
+     "en": "Blunt percussion",
+     "ar": "طرق بضهر الإيد",
      "correct": true
     }
    ]

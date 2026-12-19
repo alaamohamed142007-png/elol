@@ -16,22 +16,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Emphysema — انتفاخ رئوي",
+     "en": "Emphysema",
+     "ar": "انتفاخ رئوي",
      "correct": true
     },
     {
      "letter": "B",
-     "text": "Lobar pneumonia — التهاب رئوي فصّي",
+     "en": "Lobar pneumonia",
+     "ar": "التهاب رئوي فصّي",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Normal lung tissue — رئة طبيعية",
+     "en": "Normal lung tissue",
+     "ar": "رئة طبيعية",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Pleural effusion — سائل في الغشاء",
+     "en": "Pleural effusion",
+     "ar": "سائل في الغشاء",
      "correct": false
     }
    ]
@@ -44,22 +48,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Low pitched sound — نبرة منخفضة",
+     "en": "Low pitched sound",
+     "ar": "نبرة منخفضة",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "High pitched sound — نبرة عالية",
+     "en": "High pitched sound",
+     "ar": "نبرة عالية",
      "correct": true
     },
     {
      "letter": "C",
-     "text": "Soft pitched sound — نبرة ناعمة",
+     "en": "Soft pitched sound",
+     "ar": "نبرة ناعمة",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Moderate pitched sound — نبرة متوسطة",
+     "en": "Moderate pitched sound",
+     "ar": "نبرة متوسطة",
      "correct": false
     }
    ]
@@ -72,22 +80,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Crepitus — فرقعة",
+     "en": "Crepitus",
+     "ar": "فرقعة",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Tenderness — ألم بالضغط",
+     "en": "Tenderness",
+     "ar": "ألم بالضغط",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Surface masses — كتل سطحية",
+     "en": "Surface masses",
+     "ar": "كتل سطحية",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Tactile vocal fremitus — اهتزاز الصوت",
+     "en": "Tactile vocal fremitus",
+     "ar": "اهتزاز الصوت",
      "correct": true
     }
    ]
@@ -100,22 +112,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Pallor — شحوب",
+     "en": "Pallor",
+     "ar": "شحوب",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Erythema — احمرار",
+     "en": "Erythema",
+     "ar": "احمرار",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Cyanosis — ازرقاق",
+     "en": "Cyanosis",
+     "ar": "ازرقاق",
      "correct": true
     },
     {
      "letter": "D",
-     "text": "Jaundice — صفار",
+     "en": "Jaundice",
+     "ar": "صفار",
      "correct": false
     }
    ]
@@ -128,22 +144,26 @@
    "options": [
     {
      "letter": "A",
-     "text": "Emphysema — انتفاخ رئوي",
+     "en": "Emphysema",
+     "ar": "انتفاخ رئوي",
      "correct": false
     },
     {
      "letter": "B",
-     "text": "Lobar pneumonia — التهاب رئوي فصّي",
+     "en": "Lobar pneumonia",
+     "ar": "التهاب رئوي فصّي",
      "correct": false
     },
     {
      "letter": "C",
-     "text": "Normal lung tissue — رئة طبيعية",
+     "en": "Normal lung tissue",
+     "ar": "رئة طبيعية",
      "correct": false
     },
     {
      "letter": "D",
-     "text": "Pleural effusion — سائل في الغشاء",
+     "en": "Pleural effusion",
+     "ar": "سائل في الغشاء",
      "correct": true
     }
    ]

@@ -18,17 +18,18 @@ const clean = (t) => String(t || '').replace(/^\s*\d+\.\s*/, '').trim();
 
 function norm(q) {
   if (q.type === 'mcq' && Array.isArray(q.options)) {
-    const opts = q.options.map((o) => String(o.text || '').trim());
+    const en = q.options.map((o) => String(o.en || o.text || '').trim());
+    const ar = q.options.map((o) => String(o.ar || '').trim());
     let ok = q.options.findIndex((o) => o.correct === true);
-    if (ok < 0 || opts.length < 2) return null;
-    return { kind: 'mcq', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts, ok, why: '' };
+    if (ok < 0 || en.length < 2) return null;
+    return { kind: 'mcq', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts: en, optsAr: ar, ok, why: '' };
   }
   if (q.type === 'tf') {
     const a = String(q.answer || '');
     const isTrue = /\(True\)/.test(a) ? true : /\(False\)/.test(a) ? false : /صح/.test(a);
     return {
       kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
-      opts: ['صح (True)', 'غلط (False)'], ok: isTrue ? 0 : 1,
+      opts: ['True', 'False'], optsAr: ['صح', 'غلط'], ok: isTrue ? 0 : 1,
       why: a.replace(/^الإجابة:\s*/, '').trim()
     };
   }
@@ -46,7 +47,7 @@ function page(sec, questions, slug) {
   for (const q of questions) {
     i++;
     const qq = esc(q.q);
-    const ar = q.ar ? `<span class="qz-ar">${esc(q.ar)}</span>` : '';
+    const ar = '';
     if (q.kind === 'short') {
       rows.push(`      <li class="qz-q" data-kind="short">
         <p class="qz-t" dir="ltr"><b>${i}</b> ${qq}</p>${ar}
@@ -211,7 +212,10 @@ function printPage(sec, questions, slug) {
         <p class="qp-ans"><b>الإجابة:</b> ${esc(q.why)}</p>
       </li>`;
     }
-    const opts = q.opts.map((o, k) => `<li class="qp-opt${k === q.ok ? ' is-right' : ''}" dir="ltr"><b>${'ABCD'[k] || k + 1}</b><span>${esc(o)}</span>${k === q.ok ? '<i aria-label="الإجابة الصحيحة">✓</i>' : ''}</li>`).join('\n          ');
+    const opts = q.opts.map((o, k) => {
+      const arb = q.optsAr && q.optsAr[k] ? ` <span class="qp-opt-ar" dir="rtl">${esc(q.optsAr[k])}</span>` : '';
+      return `<li class="qp-opt${k === q.ok ? ' is-right' : ''}" dir="ltr"><b>${'ABCD'[k] || k + 1}</b><span>${esc(o)}${arb}</span>${k === q.ok ? '<i aria-label="الإجابة الصحيحة">✓</i>' : ''}</li>`;
+    }).join('\n          ');
     return `      <li class="qp-q">
         <p class="qp-t" dir="ltr"><b>${i}</b> ${esc(q.q)}</p>${ar}
         <ul class="qp-opts">
@@ -248,6 +252,7 @@ function printPage(sec, questions, slug) {
 .qp-opt b{flex:none;color:var(--ll-teal-dark)}
 .qp-opt.is-right{border-color:#9ecab6;background:#e9f2ec}
 .qp-opt.is-right i{flex:none;margin-inline-start:auto;color:#2f6a56;font-style:normal;font-weight:700}
+.qp-opt-ar{color:#6f675d;font-size:12px}
 .qp-ans{margin:9px 0 0;padding:8px 10px;border-radius:9px;background:#f4ecdf;font-size:12.5px;line-height:1.75;color:var(--ds-ink-2)}
 @media print{
   body{background:#fff;font-size:11.5pt}
