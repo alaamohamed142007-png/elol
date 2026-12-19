@@ -5,6 +5,8 @@
   'use strict';
 
   var LEGACY_KEY = 'elol-mistakes-v1';
+  var app = document.getElementById('app');
+  var state = { mode: 'list', queue: [], i: 0, answered: -1, cleared: 0, missed: 0 };
 
   /* الغلطات بقت لكل مادة لوحدها (elol:c:<المادة>:mistakes-v1)، والصفحة دي
      بتجمع كل المواد مع بعض. لو طبقة السنوات مش محمّلة بنقرا المخزن القديم. */

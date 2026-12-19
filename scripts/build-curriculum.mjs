@@ -287,7 +287,7 @@ function obgynPage(c) {
     <p class="cy-en-title" dir="ltr">${esc(c.en)}</p>
     <p class="cy-lede">${esc(c.lede)}</p>
 
-    <a class="cy-cta" href="${esc(rel(depth))}">افتح الكورس التفاعلي</a>
+    <a class="cy-cta" href="${esc(rel(depth))}?in=1">افتح الكورس التفاعلي</a>
     <p class="cy-note">${esc(c.note)}</p>
 
     <h2 class="cy-sec-title">المحاضرات <small>${count(c.lectures.length, 'محاضرة', 'محاضرات')} · لكل واحدة صفحة وملف PDF وفيديو</small></h2>
@@ -343,7 +343,7 @@ function runtimeJs() {
     root: '/elol/',
     defaultCourse: 'obgyn-practical',
     years: D.years.map((y) => ({
-      id: y.id, name: y.name, url: y.url, current: !!y.current,
+      id: y.id, name: y.name, nAr: y.nAr, url: y.url, current: !!y.current,
       courses: y.courses.map((c) => ({
         id: c.id, name: c.name, url: c.url || null, state: c.state, here: !!c.here
       }))
