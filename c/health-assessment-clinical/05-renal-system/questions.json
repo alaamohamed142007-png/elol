@@ -11,7 +11,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "During the physical examination, the nurse auscultated the renal artery and heard bruit sounds. What does this sign indicate?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "أثناء الفحص، الممرض سمّع شريان الكلية وسمع لغط (bruit). العلامة دي بتدل على إيه؟",
       "type": "mcq",
       "why": "A renal bruit suggests turbulent flow through a narrowed renal artery.",
       "options": [
@@ -44,7 +44,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "Which of the following techniques is used for assessing the presence of kidney tenderness?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "أي طريقة من دي بنستخدمها عشان نقيّم وجود ألم في الكلية؟",
       "type": "mcq",
       "why": "Kidney tenderness is the costovertebral angle, assessed by percussion.",
       "options": [
@@ -77,7 +77,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "Mr. Ahmed has a large tumor in his left kidney. Which technique is used to determine the size of his tumor?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "مستر أحمد عنده ورم كبير في الكلية الشمال. أي طريقة بنستخدمها لتحديد حجم الورم؟",
       "type": "mcq",
       "why": "Palpation delineates organs and masses, so it is used to size a large tumor.",
       "options": [
@@ -110,7 +110,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "The nurse percussed the patient's bladder and reported retained urine. Which sound does she hear?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "الممرض طرق مثانة المريض وقال إن فيه بول محتبس. أي صوت سمعته؟",
       "type": "mcq",
       "why": "Dullness over the bladder after emptying signals retained urine; tympany is normal.",
       "options": [
@@ -143,7 +143,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "Where does the nurse place the stethoscope to auscultate the renal arteries?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "فين بيحط الممرض السماعة عشان يسمّع شرايين الكلى؟",
       "type": "mcq",
       "why": "The renal arteries are auscultated above the umbilicus and to both sides of it.",
       "options": [
@@ -176,56 +176,56 @@
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "The kidneys are normally palpable.",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "الكلى طبيعي إنها بتتلمس.",
       "type": "tf",
       "answer": "الإجابة: False"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "A renal bruit may indicate renal artery stenosis.",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "لغط الكلية (renal bruit) ممكن يدل على ضيق في شريان الكلية.",
       "type": "tf",
       "answer": "الإجابة: True"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "Tympany over the bladder after emptying suggests retained urine.",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "الصوت الطبلي فوق المثانة بعد التفضية بيدل على بول محتبس.",
       "type": "tf",
       "answer": "الإجابة: False"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "CVA tenderness is assessed by percussing over the 12th rib posteriorly while the patient sits up.",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "ألم الزاوية الضلعية الفقرية (CVA) بيتقيّم بالطرق على الضلع 12 من ورا والمريض قاعد.",
       "type": "tf",
       "answer": "الإجابة: True"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "An empty bladder is normally neither palpable nor tender.",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "المثانة الفاضية طبيعي إنها مش بتتلمس ومش مؤلمة.",
       "type": "tf",
       "answer": "الإجابة: True"
     },
     {
       "group": "ج) أسئلة مقالية قصيرة — Short answer",
       "q_en": "How do you assess the costovertebral angle for tenderness?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "إزاي بنقيّم الزاوية الضلعية الفقرية (costovertebral angle) للألم؟",
       "type": "short",
       "answer": "Answer: Ask the patient to sit up · place one hand over the posterior costovertebral angle at the 12th rib · percuss gently and note any discomfort."
     },
     {
       "group": "ج) أسئلة مقالية قصيرة — Short answer",
       "q_en": "What is the normal percussion sound over the bladder, and what does dullness mean?",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "إيه الصوت الطبيعي بالطرق على المثانة، وإيه معنى الصوت الغليظ؟",
       "type": "short",
       "answer": "Answer: Tympany is normal after emptying · dullness signals retained urine."
     },
     {
       "group": "ج) أسئلة مقالية قصيرة — Short answer",
       "q_en": "Describe how to palpate the right kidney.",
-      "q_ar": "اذكر نقاط النظر (inspection) في تقييم الكلى.",
+      "q_ar": "اشرح إزاي بنلمس الكلية اليمين.",
       "type": "short",
       "answer": "Answer: Patient supine, stand on his right · left hand between the posterior rib cage and the iliac crest · right hand on the abdomen · ask for a deep breath so the kidney moves down · press up with the left hand and down with the right."
     },

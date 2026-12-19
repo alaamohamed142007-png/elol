@@ -11,7 +11,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "After palpating the patient's skin temperature, the nurse found a localized area of warmth. Which of the following causes this finding?",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "بعد لمس حرارة جلد المريض، الممرض لاقى منطقة سخنة في مكان معين. أي سبب من دول بيعمل النتيجة دي؟",
       "type": "mcq",
       "why": "Localized warmth comes from infection, inflammation or a burn; generalized warmth comes with fever or hyperthyroidism.",
       "options": [
@@ -44,7 +44,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "Which of the following signs describes solid lesions?",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "أي علامة من دي بتوصف الآفات الصلبة (solid lesions)؟",
       "type": "mcq",
       "why": "Macules, papules and nodules are solid; vesicles and bullae are fluid filled.",
       "options": [
@@ -77,7 +77,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "During assessment, the nurse noted a yellowish discoloration of the conjunctiva. What does this sign indicate?",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "أثناء الفحص، الممرض لاحظ اصفرار في ملتحمة العين (conjunctiva). العلامة دي بتدل على إيه؟",
       "type": "mcq",
       "why": "Yellow discoloration of the sclera and conjunctiva is jaundice.",
       "options": [
@@ -110,7 +110,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "Which assessment finding is most useful to detect pallor in a dark-skinned patient?",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "أي نتيجة في الفحص بتساعد أكتر في اكتشاف الشحوب (pallor) عند مريض غامق البشرة؟",
       "type": "mcq",
       "why": "Pallor in dark-skinned patients is best seen in the palms, which are lighter than the rest of the skin.",
       "options": [
@@ -143,7 +143,7 @@
     {
       "group": "أ) اختار الإجابة الصحيحة — MCQ",
       "q_en": "Which part of the hand is suitable for assessing capillary refill?",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "أي جزء من الإيد مناسب لتقييم الـ capillary refill؟",
       "type": "mcq",
       "why": "Capillary refill is checked by pressing the nail tip for 3 seconds.",
       "options": [
@@ -176,56 +176,56 @@
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "Jaundice is best assessed in fluorescent light.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "الصفار (jaundice) بيتقيّم أحسن في نور الفلورسنت.",
       "type": "tf",
       "answer": "الإجابة: False"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "Skin that returns slowly over 30 seconds indicates poor skin turgor.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "الجلد اللي بيرجع لشكله ببطء خلال 30 ثانية معناه poor skin turgor.",
       "type": "tf",
       "answer": "الإجابة: True"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "Cool skin may indicate impaired peripheral circulation, shock, or hypothyroidism.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "الجلد البارد ممكن يدل على ضعف الدورة الطرفية أو صدمة أو قصور الغدة الدرقية.",
       "type": "tf",
       "answer": "الإجابة: True"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "Vesicles and bullae are examples of solid lesions.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "الـ vesicles والـ bullae أمثلة على آفات صلبة.",
       "type": "tf",
       "answer": "الإجابة: False"
     },
     {
       "group": "ب) صح أو غلط — True or False",
       "q_en": "Excessive hair growth may indicate a hormone imbalance such as Cushing's.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "نمو الشعر الزايد ممكن يدل على اختلال هرموني زي كوشينج.",
       "type": "tf",
       "answer": "الإجابة: True"
     },
     {
       "group": "ج) أسئلة مقالية قصيرة — Short answer",
       "q_en": "List the equipment used for integumentary assessment.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "اذكر الأدوات المستخدمة في تقييم الجلد.",
       "type": "short",
       "answer": "Answer: Ruler with centimeter and marking pen · tongue blade · pen light or flashlight · Wood's lamp · magnifying glass."
     },
     {
       "group": "ج) أسئلة مقالية قصيرة — Short answer",
       "q_en": "How do you assess skin turgor, and what does poor turgor indicate?",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "إزاي بنقيّم مرونة الجلد (skin turgor)، وإيه اللي بيدل عليه الـ poor turgor؟",
       "type": "short",
       "answer": "Answer: Squeeze the skin on the forearm or over the clavicle between thumb and forefinger · release · normal turgor returns quickly; slow return over 30 seconds is poor turgor · caused by dehydration, edema and aging."
     },
     {
       "group": "ج) أسئلة مقالية قصيرة — Short answer",
       "q_en": "Differentiate solid from fluid-filled lesions with examples.",
-      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "q_ar": "فرّق بين الآفات الصلبة والآفات اللي فيها سائل مع أمثلة.",
       "type": "short",
       "answer": "Answer: Solid: macules, papules, nodules, wheals, hives · fluid-filled: vesicles, bullae, pustules, cysts."
     },
