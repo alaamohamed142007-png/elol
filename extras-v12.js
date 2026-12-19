@@ -53,7 +53,7 @@
     if (!tools) return;
     button = document.createElement('button');
     button.type = 'button';
-    button.className = 'elol-sound-btn';
+    button.className = 'll-share-btn elol-sound-btn';
     button.textContent = 'شغّل الصوت';
     button.addEventListener('click', function () {
       var g = greetButton();
