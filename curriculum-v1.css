@@ -830,6 +830,10 @@ a.cy-slot:hover { border-color: #bcd5c8; }
 .cy-sec-len { font-size: 11.5px; font-weight: 700; color: var(--ds-ink-3); }
 
 /* زرار «شغّل الصوت» في الهيدر: بيظهر بس لو المتصفح منع التشغيل التلقائي */
+.ll-tools .elol-sound-btn {
+  grid-column: 1 / -1; justify-self: center;
+  width: auto; max-width: max-content;
+}
 .elol-sound-btn {
   display: inline-flex; align-items: center; gap: 5px; width: auto;
   padding: 7px 12px; border: 1px solid #bcd5c8; border-radius: 999px;
