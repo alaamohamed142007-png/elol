@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.elolnursing.twa",
+      "sha256_cert_fingerprints": [
+        "F5:EB:26:77:63:23:91:DC:3B:02:A4:E0:30:97:1A:7D:5B:4D:FF:A6:D8:FB:2D:7E:CB:01:5F:E1:67:94:F2:48"
+      ]
+    }
+  }
+]
