@@ -271,6 +271,7 @@ ${slotHtml}
 function bankBlock(c, ctx) {
   if (!c.bank || !c.bank.papers) return '';
   const cards = c.bank.papers.map((paper) => {
+    const readyCount = c.bank.paperSlots.filter((sl) => paper.files && paper.files[sl.k]).length;
     const rows = c.bank.paperSlots.map((sl) => {
       const has = paper.files && paper.files[sl.k];
       const href = has
@@ -287,7 +288,7 @@ function bankBlock(c, ctx) {
           <span class="cy-sec-t">
             <span class="cy-sec-ar">${esc(paper.name)}</span>
           </span>
-          <span class="cy-state">لسه</span>
+          <span class="cy-state${readyCount ? ' is-live' : ''}">${readyCount ? ar(readyCount) + ' من ' + ar(c.bank.paperSlots.length) : 'لسه'}</span>
         </div>
         <ul class="cy-slots cy-bank-slots">
 ${rows}
