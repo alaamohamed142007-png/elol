@@ -298,9 +298,25 @@ ${rows}
         </ul>
       </li>`;
   }).join('\n');
+  const fv = c.bank.fullVideo;
+  const fullCard = fv ? `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(fv.label)}</span>
+          </span>
+          <span class="cy-state is-live">جاهز</span>
+        </div>
+        <ul class="cy-slots cy-bank-slots">
+            <li><a class="cy-slot is-on" href="${esc(rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + fv.file)}">
+              <span class="cy-slot-k">${esc(fv.label)}</span>
+              <span class="cy-slot-s">افتح</span>
+            </a></li>
+        </ul>
+      </li>` : '';
   return `
     <h2 class="cy-sec-title">${esc(c.bank.title)} <small>${esc(c.bank.note)}</small></h2>
     <ul class="cy-sections">
+${fullCard}
 ${cards}
     </ul>`;
 }

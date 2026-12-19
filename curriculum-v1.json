@@ -489,7 +489,11 @@
             "name": "Important questions",
             "files": {}
           }
-        ]
+        ],
+        "fullVideo": {
+          "label": "فيديو حل البنك كامل — 7 أوراق (135 سؤال)",
+          "file": "solution-full.mp4"
+        }
       },
       "finalVote": {
         "question": "",
