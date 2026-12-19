@@ -247,6 +247,38 @@ ${slotHtml}
       </li>`;
 }
 
+function bankBlock(c, ctx) {
+  if (!c.bank || !c.bank.papers) return '';
+  const cards = c.bank.papers.map((paper) => {
+    const rows = c.bank.paperSlots.map((sl) => {
+      const has = paper.files && paper.files[sl.k];
+      const href = has
+        ? rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + paper.id + '/' + (paper.files[sl.k] === true ? sl.k : paper.files[sl.k])
+        : null;
+      const inner = `<span class="cy-slot-k">${esc(sl.name)}</span>
+            <span class="cy-slot-s">${href ? 'افتح' : 'لسه'}</span>`;
+      if (href) return `            <li><a class="cy-slot is-on" href="${esc(href)}">\n              ${inner}\n            </a></li>`;
+      return `            <li class="cy-slot">\n              ${inner}\n            </li>`;
+    }).join('\n');
+    return `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(paper.name)}</span>
+          </span>
+          <span class="cy-state">لسه</span>
+        </div>
+        <ul class="cy-slots cy-bank-slots">
+${rows}
+        </ul>
+      </li>`;
+  }).join('\n');
+  return `
+    <h2 class="cy-sec-title">${esc(c.bank.title)} <small>${esc(c.bank.note)}</small></h2>
+    <ul class="cy-sections">
+${cards}
+    </ul>`;
+}
+
 function haPage(c) {
   const depth = 3;
   const body = `    <p class="cy-kicker">أولى تخصصي</p>
@@ -277,6 +309,8 @@ ${c.finals.map((f) => `      <li class="cy-sec">
         </div>
       </li>`).join('\n')}
     </ul>
+
+${bankBlock(c, { depth, courseId: 'health-assessment-clinical' })}
 
     <a class="cy-back" href="${esc(rel(depth) + 'y/spec-1/')}">→ كل مواد أولى تخصصي</a>`;
   write(c.url + 'index.html', head({

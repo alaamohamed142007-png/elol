@@ -397,7 +397,72 @@
           "ar": "فحص الشرج والمستقيم",
           "en": "Examination of the Anus and Rectum"
         }
-      ]
+      ],
+      "bank": {
+        "title": "بنك الأسئلة",
+        "note": "كل ورقة لوحدها: ملفها PDF بالإجابات، فيديو حل، وامتحان على نفس الورقة. اختار الورقة اللي عايز تتمرن عليها.",
+        "paperSlots": [
+          {
+            "k": "pdf",
+            "name": "الورقة PDF"
+          },
+          {
+            "k": "video",
+            "name": "فيديو الحل"
+          },
+          {
+            "k": "selftest",
+            "name": "اختبر نفسك"
+          }
+        ],
+        "papers": [
+          {
+            "id": "quiz-1-2025",
+            "name": "Quiz 1 · 2025",
+            "files": {}
+          },
+          {
+            "id": "quiz-2-2025",
+            "name": "Quiz 2 · 2025",
+            "files": {}
+          },
+          {
+            "id": "quiz-2-2026",
+            "name": "Quiz 2 · 2026",
+            "files": {}
+          },
+          {
+            "id": "midterm-2024",
+            "name": "Midterm · 2024",
+            "files": {}
+          },
+          {
+            "id": "midterm-2025",
+            "name": "Midterm · 2025",
+            "files": {}
+          },
+          {
+            "id": "midterm-models",
+            "name": "Midterm Models · 1–3",
+            "files": {}
+          },
+          {
+            "id": "final-2024",
+            "name": "Final · 2024",
+            "files": {}
+          },
+          {
+            "id": "final-2025",
+            "name": "Final · 2025",
+            "files": {}
+          },
+          {
+            "id": "important-questions",
+            "name": "Important questions",
+            "files": {}
+          }
+        ]
+      }
     },
     "obgyn-practical": {
       "yearId": "spec-2",
