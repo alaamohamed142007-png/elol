@@ -198,6 +198,96 @@ ${rows.join('\n')}
 `;
 }
 
+
+function printPage(sec, questions, slug) {
+  const C2 = C;
+  let i = 0;
+  const rows = questions.map((q) => {
+    i++;
+    const ar = q.ar ? `<span class="qp-ar">${esc(q.ar)}</span>` : '';
+    if (q.kind === 'short') {
+      return `      <li class="qp-q">
+        <p class="qp-t" dir="ltr"><b>${i}</b> ${esc(q.q)}</p>${ar}
+        <p class="qp-ans"><b>الإجابة:</b> ${esc(q.why)}</p>
+      </li>`;
+    }
+    const opts = q.opts.map((o, k) => `<li class="qp-opt${k === q.ok ? ' is-right' : ''}" dir="ltr"><b>${'ABCD'[k] || k + 1}</b><span>${esc(o)}</span>${k === q.ok ? '<i aria-label="الإجابة الصحيحة">✓</i>' : ''}</li>`).join('\n          ');
+    return `      <li class="qp-q">
+        <p class="qp-t" dir="ltr"><b>${i}</b> ${esc(q.q)}</p>${ar}
+        <ul class="qp-opts">
+          ${opts}
+        </ul>
+      </li>`;
+  }).join('\n');
+
+  const mcq = questions.filter((q) => q.opts).length;
+  const short = questions.length - mcq;
+
+  return `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#f2ebdf" />
+<title>أسئلة ${esc(sec.ar)} — ${esc(C2.title)} | اللول ملخصات تمريض</title>
+<meta name="description" content="أسئلة ${esc(sec.ar)} من ${esc(C2.title)}: ${mcq} سؤال اختيار وصح وغلط والإجابة الصح معلّمة، و${short} أسئلة مقالية بإجابتها. ورقة للطباعة." />
+<meta name="robots" content="index, follow" />
+<link rel="stylesheet" href="../../../curriculum-v1.css" />
+<style>
+.qp-wrap{max-width:720px;margin:0 auto;padding:16px 16px calc(30px + env(safe-area-inset-bottom))}
+.qp-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 0;padding:12px 14px;border:1px solid var(--ds-hairline);border-radius:14px;background:var(--ds-raised)}
+.qp-print{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid #bcd5c8;border-radius:999px;background:var(--ll-teal-soft);color:var(--ll-teal-dark);font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.qp-meta{font-size:12px;color:var(--ds-ink-2)}
+.qp-list{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.qp-q{padding:13px 14px;border:1px solid var(--ds-hairline);border-radius:16px;background:var(--ds-raised);break-inside:avoid}
+.qp-t{margin:0;font-size:14.5px;font-weight:700;line-height:1.65}
+.qp-t b{display:inline-block;min-width:20px;color:var(--ll-teal-dark)}
+.qp-ar{display:block;margin-top:3px;font-size:12.5px;line-height:1.75;color:var(--ds-ink-2)}
+.qp-opts{display:grid;gap:5px;margin:9px 0 0;padding:0;list-style:none}
+.qp-opt{display:flex;align-items:flex-start;gap:8px;padding:6px 10px;border:1px solid #ece2d2;border-radius:9px;background:#fdf8f0;font-size:13px;line-height:1.6}
+.qp-opt b{flex:none;color:var(--ll-teal-dark)}
+.qp-opt.is-right{border-color:#9ecab6;background:#e9f2ec}
+.qp-opt.is-right i{flex:none;margin-inline-start:auto;color:#2f6a56;font-style:normal;font-weight:700}
+.qp-ans{margin:9px 0 0;padding:8px 10px;border-radius:9px;background:#f4ecdf;font-size:12.5px;line-height:1.75;color:var(--ds-ink-2)}
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  .qp-wrap{max-width:none;padding:0}
+  .cy-crumb,.cy-kicker,.qp-print,.cy-back,.cy-foot,.qp-head{display:none}
+  .cy-h1{font-size:16pt;margin:0 0 2pt}
+  .cy-lede{font-size:10.5pt;margin:0 0 8pt}
+  .qp-list{gap:6pt;margin-top:6pt}
+  .qp-q{border:0;border-bottom:1px solid #ddd;border-radius:0;background:#fff;padding:0 0 6pt}
+  .qp-opt{background:#fff;border:0;padding:0 0 0 2pt}
+  .qp-opt.is-right{background:#eef7f1}
+  .qp-ans{background:#f6f2ea}
+}
+</style>
+</head>
+<body>
+<div class="qp-wrap">
+  <p class="cy-crumb"><a href="../../../">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="../../">${esc(C2.title)}</a> <span aria-hidden="true">›</span> <span>أسئلة القسم</span></p>
+  <p class="cy-kicker">${esc(C2.title)} · قسم ${esc(sec.n)}</p>
+  <h1 class="cy-h1">أسئلة ${esc(sec.ar)}</h1>
+  <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Questions</p>
+  <p class="cy-lede">${mcq} سؤال اختيار وصح وغلط، والإجابة الصح معلّمة بأخضر، و${short} أسئلة مقالية بإجابتها. نفس أسئلة «اختبر نفسك» بالظبط، بس دي للطباعة.</p>
+
+  <div class="qp-head">
+    <span class="qp-meta">${mcq + short} سؤال · ${esc(C2.title)} · قسم ${esc(sec.n)}</span>
+    <button type="button" class="qp-print" onclick="window.print()">اطبع الورقة</button>
+  </div>
+
+  <ol class="qp-list">
+${rows}
+  </ol>
+
+  <a class="cy-back" href="../../">→ رجوع للمادة</a>
+  <p class="cy-foot">اللول ملخصات تمريض (ELOL Nursing). ورقة أسئلة من ملخص القسم، والإجابات الصح معلّمة.</p>
+</div>
+</body>
+</html>
+`;
+}
+
 let n = 0;
 for (const sec of C.sections) {
   const dir = path.join(ROOT, 'c', COURSE, sec.slug);
@@ -207,7 +297,8 @@ for (const sec of C.sections) {
   const list = (raw.questions || []).map(norm).filter(Boolean);
   const scored = list.filter((q) => q.opts).length;
   fs.writeFileSync(path.join(dir, 'quiz.html'), page(sec, list, sec.slug));
-  console.log('wrote', path.relative(ROOT, path.join(dir, 'quiz.html')), list.length + 'q', scored + ' scored');
+  fs.writeFileSync(path.join(dir, 'questions.html'), printPage(sec, list, sec.slug));
+  console.log('wrote', path.relative(ROOT, path.join(dir, 'quiz.html')), '+ questions.html', list.length + 'q', scored + ' scored');
   n++;
 }
 console.log(n + ' quiz pages');

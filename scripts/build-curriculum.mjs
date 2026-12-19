@@ -149,6 +149,31 @@ ${D.years.map((y) => yearCard(y, depth)).join('\n')}
   }));
 }
 
+function examBlock(y) {
+  if (!y.exams || !y.exams.rows || !y.exams.rows.length) return '';
+  const ARD = '٠١٢٣٤٥٦٧٨٩';
+  const ar = (n) => String(n).replace(/[0-9]/g, (d) => ARD[+d]);
+  const cards = y.exams.rows.map((r) => `      <article class="cy-exam-card">
+        <div class="cy-exam-top">
+          <div class="cy-exam-date-group">
+            <span class="cy-exam-w">${esc(r.w)}</span>
+            <span class="cy-exam-d">${esc(ar(r.date))}</span>
+          </div>
+          <span class="cy-exam-pill">${esc(r.dur)}</span>
+        </div>
+        <p class="cy-exam-subject">${esc(r.subject)}</p>
+        <p class="cy-exam-place"><b>المكان</b><span>${esc(r.place)}</span></p>
+      </article>`).join('\n');
+  return `
+    <section class="cy-exam">
+      <h2 class="cy-exam-title">${esc(y.exams.title)}</h2>
+      <div class="cy-exam-grid">
+${cards}
+      </div>
+      <p class="cy-note">${esc(y.exams.note)}</p>
+    </section>`;
+}
+
 /* ---------- 2) صفحة سنة ---------- */
 function yearPage(y) {
   const depth = 2;
@@ -168,6 +193,7 @@ ${live.length ? '' : `
       <p class="cy-empty-s">أول ما مادة تنزل هتلاقيها هنا، ومعاها محاضراتها وملفاتها.</p>
     </div>`}
 
+${examBlock(y)}
     <a class="cy-back" href="${esc(rel(depth) + 'y/')}">→ كل السنين</a>`;
   write(y.url + 'index.html', head({
     depth, path: y.url,
@@ -190,8 +216,13 @@ function slotHref(s, sl, ctx) {
 }
 
 function sectionCard(s, slots, ctx) {
-  const ready = slots.filter((sl) => s.files && s.files[sl.k]).length;
+  const live = slots.filter((sl) => !sl.na);
+  const ready = live.filter((sl) => s.files && s.files[sl.k]).length;
   const slotHtml = slots.map((sl) => {
+    if (sl.na) return `          <li class="cy-slot is-na">
+            <span class="cy-slot-k">${esc(sl.name)}</span>
+            <span class="cy-slot-s">${esc(sl.naNote || 'مش موجود في المصدر')}</span>
+          </li>`;
     const href = slotHref(s, sl, ctx);
     const inner = `<span class="cy-slot-k">${esc(sl.name)}</span>
             <span class="cy-slot-s">${href ? 'افتح' : 'لسه'}</span>`;
@@ -208,7 +239,7 @@ function sectionCard(s, slots, ctx) {
             <span class="cy-sec-ar">${esc(s.ar)}</span>
             <span class="cy-sec-en" dir="ltr">${esc(s.en)}</span>
           </span>
-          <span class="cy-state${ready ? ' is-live' : ''}">${ready ? ar(ready) + ' من ' + ar(slots.length) : 'لسه فاضي'}</span>
+          <span class="cy-state${ready ? ' is-live' : ''}">${ready ? ar(ready) + ' من ' + ar(live.length) : 'لسه فاضي'}</span>
         </div>
         <ul class="cy-slots">
 ${slotHtml}
@@ -228,7 +259,7 @@ function haPage(c) {
 ${c.slots.map((s) => `      <li>${esc(s.name)}</li>`).join('\n')}
     </ul>
 
-    <h2 class="cy-sec-title">الأقسام <small>${count(c.sections.length, 'قسم', 'أقسام')} · كل قسم فيه ${count(c.slots.length, 'خانة', 'خانات')}</small></h2>
+    <h2 class="cy-sec-title">الأقسام <small>${count(c.sections.length, 'قسم', 'أقسام')} · كل قسم فيه ${count(c.slots.filter((s) => !s.na).length, 'خانة', 'خانات')}</small></h2>
     <ul class="cy-sections">
 ${c.sections.map((s) => sectionCard(s, c.slots, { depth, courseId: 'health-assessment-clinical' })).join('\n')}
     </ul>

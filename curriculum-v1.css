@@ -684,3 +684,100 @@ a.cy-slot:hover { border-color: #bcd5c8; }
   text-decoration: none;
   color: var(--ll-teal-dark);
 }
+
+/* ---------- جدول الامتحانات (نفس شكل جدول التانية) ---------- */
+
+.cy-exam {
+  margin: 24px 0 0;
+  padding: 17px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 20px;
+  background: linear-gradient(180deg, #faf4ea, #f7f0e5);
+}
+
+.cy-exam-title {
+  margin: 0 0 14px;
+  font-family: var(--ds-font-display);
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--ds-ink);
+}
+
+.cy-exam-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+
+.cy-exam-card {
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 16px;
+  background: #fffaf3;
+  box-shadow: 0 4px 14px #33302b0a;
+}
+
+.cy-exam-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
+.cy-exam-date-group { display: flex; min-width: 0; flex-direction: column; gap: 2px; }
+
+.cy-exam-w { color: var(--ll-teal-dark); font-size: 13px; font-weight: 700; }
+
+.cy-exam-d {
+  color: var(--ds-ink);
+  font-family: var(--ds-font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.cy-exam-pill {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 10px;
+  border: 1px solid #c7d9ce;
+  border-radius: 999px;
+  background: #e9f2ec;
+  color: #2f6a56;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cy-exam-subject {
+  margin: 10px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.cy-exam-place {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 9px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--ds-hairline);
+  font-size: 11.5px;
+  color: var(--ds-ink-2);
+}
+
+.cy-exam-place b { color: var(--ds-ink-4); font-weight: 600; }
+
+.cy-slot.is-na {
+  border-style: dashed;
+  background: #f7f0e6;
+}
+
+.cy-slot.is-na .cy-slot-k { color: var(--ds-ink-4); }
+
+.cy-slot.is-na .cy-slot-s {
+  color: var(--ds-ink-4);
+  white-space: normal;
+  text-align: end;
+  font-weight: 600;
+}
+
+@media (min-width: 560px) {
+  .cy-exam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
