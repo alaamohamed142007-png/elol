@@ -177,6 +177,27 @@ ${cards}
 /* ---------- 2) صفحة سنة ---------- */
 function yearPage(y) {
   const depth = 2;
+  if (y.homeRedirect) {
+    const target = rel(depth) + y.homeRedirect;
+    write(y.url + 'index.html', `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>${esc(y.name)} | اللول ملخصات تمريض</title>
+<link rel="canonical" href="${esc(abs('') + y.homeRedirect)}" />
+<meta http-equiv="refresh" content="0; url=${esc(target)}" />
+<meta name="robots" content="noindex, follow" />
+</head>
+<body style="margin:0;padding:32px 20px;background:#f2ebdf;color:#33302b;font-family:'Cairo',Arial,sans-serif;text-align:center;line-height:1.9">
+<p>${esc(y.name)} بقت على الصفحة الرئيسية.</p>
+<p><a href="${esc(target)}" style="color:#2f6a56;font-weight:700">افتح صفحة ${esc(y.name)}</a></p>
+<script>location.replace(${JSON.stringify(target)});</script>
+</body>
+</html>
+`);
+    return;
+  }
   const live = y.courses.filter((c) => c.state === 'live');
   const body = `    <p class="cy-kicker">السنين</p>
     <h1 class="cy-h1">${esc(y.name)}</h1>

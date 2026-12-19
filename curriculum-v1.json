@@ -127,7 +127,8 @@
             "place": "2544"
           }
         ]
-      }
+      },
+      "homeRedirect": "?year=spec-1"
     },
     {
       "id": "spec-2",
