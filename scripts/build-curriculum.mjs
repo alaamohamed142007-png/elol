@@ -312,7 +312,7 @@ ${c.finals.map((f) => `      <li class="cy-sec">
 
 ${bankBlock(c, { depth, courseId: 'health-assessment-clinical' })}
 
-    <a class="cy-back" href="${esc(rel(depth) + 'y/spec-1/')}">→ كل مواد أولى تخصصي</a>`;
+    <a class="cy-back" href="${esc(rel(depth))}?year=spec-1">→ صفحة أولى تخصصي</a>`;
   write(c.url + 'index.html', head({
     depth, path: c.url,
     title: `${c.title} — ٦ أقسام | اللول ملخصات تمريض`,
