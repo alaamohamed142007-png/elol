@@ -240,10 +240,11 @@
         }
 
         a.addEventListener('click', function (ev) {
-          saveYear(y.id);
+          /* كل كارت بيفتح صفحة سنته هو، حتى لو هي السنة اللي إحنا فيها،
+             عشان الضغطة الأولى ما تفتحش صفحة سنة تانية. */
           ev.preventDefault();
-          if (y.current) enter();
-          else window.location.href = DATA.root + '?year=' + y.id;
+          saveYear(y.id);
+          window.location.href = DATA.root + '?year=' + y.id;
         });
         box.appendChild(a);
       })(DATA.years[i]);
@@ -417,6 +418,15 @@
     for (var i = 0; i < DATA.years.length; i++) if (DATA.years[i].id === m[1]) y = DATA.years[i];
     if (!y) return;
     if (!document.querySelector('.ll-subjects')) return; /* لسه الصفحة ما اتعملتش */
+
+    /* الصفحة الافتراضية هي سنة تانية زي ما هي: مفيش أي تحويل عليها */
+    var here = currentYear();
+    if (here && here.id === y.id) {
+      var sw0 = document.querySelector('.cy-switch b');
+      if (sw0 && sw0.textContent !== y.name) sw0.textContent = y.name;
+      document.documentElement.setAttribute('data-elol-year', y.id);
+      return;
+    }
 
     paintHeader(y);
     paintCourses(y);

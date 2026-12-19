@@ -1,0 +1,3610 @@
+{
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "count": 135,
+  "papers": [
+    {
+      "n": 1,
+      "title_en": "Quiz (1,2) 2024",
+      "title_ar": "كويز 1 و2 — 2024",
+      "slug": "quiz-1-2-2024",
+      "count": 25
+    },
+    {
+      "n": 2,
+      "title_en": "Quiz (1) 2025",
+      "title_ar": "كويز 1 — 2025",
+      "slug": "quiz-1-2025",
+      "count": 7
+    },
+    {
+      "n": 3,
+      "title_en": "Quiz (2) 2025",
+      "title_ar": "كويز 2 — 2025",
+      "slug": "quiz-2-2025",
+      "count": 6
+    },
+    {
+      "n": 4,
+      "title_en": "Quiz 2 2026",
+      "title_ar": "كويز 2 — 2026",
+      "slug": "quiz-2-2026",
+      "count": 10
+    },
+    {
+      "n": 5,
+      "title_en": "Final 2024",
+      "title_ar": "فاينل 2024",
+      "slug": "final-2024",
+      "count": 14
+    },
+    {
+      "n": 6,
+      "title_en": "Final 2025",
+      "title_ar": "فاينل 2025",
+      "slug": "final-2025",
+      "count": 35
+    },
+    {
+      "n": 7,
+      "title_en": "Important questions",
+      "title_ar": "الأسئلة المهمة",
+      "slug": "important-questions",
+      "count": 38
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 1,
+      "id": "q002",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is normally heard during chest percussion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Resonant sound"
+        },
+        {
+          "letter": "B",
+          "text": "Dullness sound"
+        },
+        {
+          "letter": "C",
+          "text": "Tympanic sound"
+        },
+        {
+          "letter": "D",
+          "text": "Hyperresonant sound"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 2,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 2,
+      "id": "q003",
+      "type": "mcq",
+      "q_en": "Which of the following heart sounds occurs during the closure of the aortic and pulmonic valves?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "S4"
+        },
+        {
+          "letter": "B",
+          "text": "S2"
+        },
+        {
+          "letter": "C",
+          "text": "S3"
+        },
+        {
+          "letter": "D",
+          "text": "S1"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 3,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 3,
+      "id": "q004",
+      "type": "mcq",
+      "q_en": "Before measuring the patient's blood pressure, which of the following instructions should the nurse teach him?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Avoid emptying the urinary bladder"
+        },
+        {
+          "letter": "B",
+          "text": "Do excessive exercise"
+        },
+        {
+          "letter": "C",
+          "text": "Wait for 1–2 hours after eating"
+        },
+        {
+          "letter": "D",
+          "text": "Stop smoking for 5 hours"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 4,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 4,
+      "id": "q005",
+      "type": "mcq",
+      "q_en": "Which of the following techniques is appropriate for assessing the patient's pulse?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Inspection"
+        },
+        {
+          "letter": "D",
+          "text": "Auscultation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 5,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 5,
+      "id": "q006",
+      "type": "mcq",
+      "q_en": "Which of the following types of inspection does the nurse stand at the end of the bed and assess patients' appearance, posture, and nutritional status?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Indirect inspection"
+        },
+        {
+          "letter": "B",
+          "text": "General inspection"
+        },
+        {
+          "letter": "C",
+          "text": "Specific inspection"
+        },
+        {
+          "letter": "D",
+          "text": "Direct inspection"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 6,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 6,
+      "id": "q007",
+      "type": "mcq",
+      "q_en": "In the mnemonic CRAMPS, what does the letter \"M\" stand for?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Movement"
+        },
+        {
+          "letter": "B",
+          "text": "Muscles"
+        },
+        {
+          "letter": "C",
+          "text": "Masses"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 7,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 7,
+      "id": "q008",
+      "type": "mcq",
+      "q_en": "Which type of fever is characterized by temperature not reaching the baseline with daily fluctuation less than 1°C?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Remittent fever"
+        },
+        {
+          "letter": "B",
+          "text": "Continuous fever"
+        },
+        {
+          "letter": "C",
+          "text": "Cyclic fever"
+        },
+        {
+          "letter": "D",
+          "text": "Intermittent fever"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 8,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 8,
+      "id": "q009",
+      "type": "mcq",
+      "q_en": "The nurse auscultated heart sounds for a 3-year-old girl and heard an S3. What does this sound refer to?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A probable sign of heart failure"
+        },
+        {
+          "letter": "B",
+          "text": "A possible sign of patent ductus arteriosus"
+        },
+        {
+          "letter": "C",
+          "text": "A possible sign of atrial septal defect"
+        },
+        {
+          "letter": "D",
+          "text": "A normal finding"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 9,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 9,
+      "id": "q010",
+      "type": "mcq",
+      "q_en": "What are the characteristics of Kussmaul's respiration?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rapid and shallow breathing pattern"
+        },
+        {
+          "letter": "B",
+          "text": "Rapid and deep breathing pattern"
+        },
+        {
+          "letter": "C",
+          "text": "Slow and shallow breathing pattern"
+        },
+        {
+          "letter": "D",
+          "text": "Slow and deep breathing pattern"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 10,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 10,
+      "id": "q011",
+      "type": "mcq",
+      "q_en": "During the physical examination, the nurse palpates the chest from one side to the 1 other and asks the patient to say \"99\". What does the nurse assess?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The shape of the chest"
+        },
+        {
+          "letter": "B",
+          "text": "Presence of tenderness"
+        },
+        {
+          "letter": "C",
+          "text": "Chest expansion"
+        },
+        {
+          "letter": "D",
+          "text": "tactile vocal fremitus"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 11,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 11,
+      "id": "q012",
+      "type": "mcq",
+      "q_en": "During performing cardiovascular assessment, which of the following techniques helps the nurse to locate the cardiac borders?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Auscultation"
+        },
+        {
+          "letter": "C",
+          "text": "Palpation"
+        },
+        {
+          "letter": "D",
+          "text": "Inspection"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 12,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 12,
+      "id": "q013",
+      "type": "mcq",
+      "q_en": "During examining Mr. Ali, the nurse finds that he purses his lips and flares his nostrils when breathing. What does this finding refer to?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chest wall asymmetry"
+        },
+        {
+          "letter": "B",
+          "text": "Abnormal respiratory pattern"
+        },
+        {
+          "letter": "C",
+          "text": "Accessory muscle use"
+        },
+        {
+          "letter": "D",
+          "text": "Paradoxical movement"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 13,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 13,
+      "id": "q014",
+      "type": "mcq",
+      "q_en": "Which of the following sites would the nurse assess the tricuspid area?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3rd intercostal space left to the sternum"
+        },
+        {
+          "letter": "B",
+          "text": "2nd intercostal space left to the sternum"
+        },
+        {
+          "letter": "C",
+          "text": "2nd intercostal space right to the sternum"
+        },
+        {
+          "letter": "D",
+          "text": "4th intercostal space left to the sternum"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 14,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 14,
+      "id": "q015",
+      "type": "mcq",
+      "q_en": "Which of the following chest shapes is characterized by depression of the lower sternum?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Barrel chest"
+        },
+        {
+          "letter": "B",
+          "text": "Funnel chest"
+        },
+        {
+          "letter": "C",
+          "text": "Pigeon chest"
+        },
+        {
+          "letter": "D",
+          "text": "Thoracic kyphosis"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 15,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 15,
+      "id": "q016",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is low-pitched and heard over the remainder of the lungs?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vesicular sound"
+        },
+        {
+          "letter": "B",
+          "text": "Bronchial sound"
+        },
+        {
+          "letter": "C",
+          "text": "Tracheal sound"
+        },
+        {
+          "letter": "D",
+          "text": "Broncho-vesicular sound"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 16,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 16,
+      "id": "q017",
+      "type": "mcq",
+      "q_en": "Which of the following signs does the nurse observe during the inspection of the patient's abdomen?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Liver span"
+        },
+        {
+          "letter": "B",
+          "text": "Tenderness area"
+        },
+        {
+          "letter": "C",
+          "text": "Bowel sound"
+        },
+        {
+          "letter": "D",
+          "text": "Abdominal symmetry"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 17,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 17,
+      "id": "q020",
+      "type": "mcq",
+      "q_en": "Which part of the hand should the nurse use to palpate the pericardium area?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fingertips"
+        },
+        {
+          "letter": "B",
+          "text": "Heel of hand"
+        },
+        {
+          "letter": "C",
+          "text": "Back of hand"
+        },
+        {
+          "letter": "D",
+          "text": "Palmar aspect of four fingers"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 18,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 18,
+      "id": "q021",
+      "type": "mcq",
+      "q_en": "Which of the following assessment techniques would the nurse use to assess tenderness in the kidney?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direct percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Blunt percussion"
+        },
+        {
+          "letter": "C",
+          "text": "Indirect palpation"
+        },
+        {
+          "letter": "D",
+          "text": "Indirect percussion"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 19,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 19,
+      "id": "q022",
+      "type": "mcq",
+      "q_en": "What is the normal liver span at the midsternal line?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6–12 cm"
+        },
+        {
+          "letter": "B",
+          "text": "2–6 cm"
+        },
+        {
+          "letter": "C",
+          "text": "4–8 cm"
+        },
+        {
+          "letter": "D",
+          "text": "8–14 cm"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 20,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 20,
+      "id": "q023",
+      "type": "mcq",
+      "q_en": "Which of the following mnemonic should the nurse use during inspection of the patients' chest?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "SAMPLE"
+        },
+        {
+          "letter": "B",
+          "text": "CSM"
+        },
+        {
+          "letter": "C",
+          "text": "CRAMPS"
+        },
+        {
+          "letter": "D",
+          "text": "PQRST"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 21,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 21,
+      "id": "q024",
+      "type": "mcq",
+      "q_en": "A 45-year-old hypertensive patient admitted to the hospital for annual checkup. Which of the following heart sound can be expected for this patient?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "S3"
+        },
+        {
+          "letter": "B",
+          "text": "S2"
+        },
+        {
+          "letter": "C",
+          "text": "S1"
+        },
+        {
+          "letter": "D",
+          "text": "S4"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 22,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 22,
+      "id": "q025",
+      "type": "mcq",
+      "q_en": "Which of the following pattern of fever is characterized by periods of fever and periods of afebrile?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Remittent fever"
+        },
+        {
+          "letter": "B",
+          "text": "Continuous fever"
+        },
+        {
+          "letter": "C",
+          "text": "Sustained fever"
+        },
+        {
+          "letter": "D",
+          "text": "Relapsing fever"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 23,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 23,
+      "id": "q026",
+      "type": "mcq",
+      "q_en": "Which of the following conditions does cause continuous fever?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Malaria"
+        },
+        {
+          "letter": "B",
+          "text": "Typhoid"
+        },
+        {
+          "letter": "C",
+          "text": "Systemic lupus erythematosus"
+        },
+        {
+          "letter": "D",
+          "text": "Urinary tract infection"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 24,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 24,
+      "id": "q027",
+      "type": "mcq",
+      "q_en": "Which of the following terms refers to strong outward thrusts of the chest wall that 2 occur during systole?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heaves"
+        },
+        {
+          "letter": "B",
+          "text": "Murmurs"
+        },
+        {
+          "letter": "C",
+          "text": "Bruits"
+        },
+        {
+          "letter": "D",
+          "text": "Thrills"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 25,
+      "paper": 1,
+      "paper_slug": "quiz-1-2-2024",
+      "qn": 25,
+      "id": "q028",
+      "type": "mcq",
+      "q_en": "To percuss the patient's bladder, which of the following regions does the nurse begin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Under umbilical region"
+        },
+        {
+          "letter": "B",
+          "text": "At the symphysis pubis"
+        },
+        {
+          "letter": "C",
+          "text": "Before the umbilical region"
+        },
+        {
+          "letter": "D",
+          "text": "At umbilical region"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 26,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 1,
+      "id": "q029",
+      "type": "mcq",
+      "q_en": "Which of the following types of palpation does the nurse make light tapping with one or two fingers against the body parts?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Light percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Light palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Deep palpation"
+        },
+        {
+          "letter": "D",
+          "text": "Bimanual percussion"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 27,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 2,
+      "id": "q030",
+      "type": "mcq",
+      "q_en": "While percussing the patient's chest, the nurse found a dull sound. What does this sound indicate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pleural effusion"
+        },
+        {
+          "letter": "B",
+          "text": "Emphysema"
+        },
+        {
+          "letter": "C",
+          "text": "Lobar pneumonia"
+        },
+        {
+          "letter": "D",
+          "text": "Pneumothorax"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 28,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 3,
+      "id": "q031",
+      "type": "mcq",
+      "q_en": "Which of the following respiratory patterns is characterized by the absence of breathing?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apnea"
+        },
+        {
+          "letter": "B",
+          "text": "Bradypnea"
+        },
+        {
+          "letter": "C",
+          "text": "Tachypnea"
+        },
+        {
+          "letter": "D",
+          "text": "Hyperpnea"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 29,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 4,
+      "id": "q034",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is medium in pitch and heard next to the sternum between scapulae?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bronchial sound"
+        },
+        {
+          "letter": "B",
+          "text": "Tracheal sound"
+        },
+        {
+          "letter": "C",
+          "text": "Broncho-vesicular sound"
+        },
+        {
+          "letter": "D",
+          "text": "Vesicular sound"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 30,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 5,
+      "id": "q035",
+      "type": "mcq",
+      "q_en": "Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Specific inspection"
+        },
+        {
+          "letter": "B",
+          "text": "General inspection"
+        },
+        {
+          "letter": "C",
+          "text": "Direct inspection"
+        },
+        {
+          "letter": "D",
+          "text": "Indirect inspection"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 31,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 6,
+      "id": "q036",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is produced when percussing the chest of a patient with a pneumothorax?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tympanic"
+        },
+        {
+          "letter": "B",
+          "text": "Resonant"
+        },
+        {
+          "letter": "C",
+          "text": "Hyperresonant"
+        },
+        {
+          "letter": "D",
+          "text": "Dull"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 32,
+      "paper": 2,
+      "paper_slug": "quiz-1-2025",
+      "qn": 7,
+      "id": "q038",
+      "type": "mcq",
+      "q_en": "Which part of the hand is suitable for assessing tactile vocal fremitus?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Back of hand"
+        },
+        {
+          "letter": "B",
+          "text": "Palm of hand"
+        },
+        {
+          "letter": "C",
+          "text": "Pads of fingertips"
+        },
+        {
+          "letter": "D",
+          "text": "Tip of finger"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 33,
+      "paper": 3,
+      "paper_slug": "quiz-2-2025",
+      "qn": 1,
+      "id": "q039",
+      "type": "mcq",
+      "q_en": "Which of the following respiratory patterns is characterized by the absence of breathing?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bradypnea"
+        },
+        {
+          "letter": "B",
+          "text": "Hyperpnea"
+        },
+        {
+          "letter": "C",
+          "text": "Apnea"
+        },
+        {
+          "letter": "D",
+          "text": "Tachypnea"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 34,
+      "paper": 3,
+      "paper_slug": "quiz-2-2025",
+      "qn": 2,
+      "id": "q040",
+      "type": "mcq",
+      "q_en": "While percussing the patient's chest, the nurse found a flat sound. What does this sound indicate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lobar pneumonia"
+        },
+        {
+          "letter": "B",
+          "text": "Pneumothorax"
+        },
+        {
+          "letter": "C",
+          "text": "Emphysema"
+        },
+        {
+          "letter": "D",
+          "text": "Pleural effusion"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 35,
+      "paper": 3,
+      "paper_slug": "quiz-2-2025",
+      "qn": 3,
+      "id": "q041",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is heard over the clavicles on each side of the sternum?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bronchial sound"
+        },
+        {
+          "letter": "B",
+          "text": "Tracheal sound"
+        },
+        {
+          "letter": "C",
+          "text": "Broncho-vesicular sound"
+        },
+        {
+          "letter": "D",
+          "text": "Vesicular sound"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 36,
+      "paper": 3,
+      "paper_slug": "quiz-2-2025",
+      "qn": 4,
+      "id": "q042",
+      "type": "tf",
+      "q_en": "When assessing posterior chest expansion, the examiner's thumbs are placed at the level of T9 or T10.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 37,
+      "paper": 3,
+      "paper_slug": "quiz-2-2025",
+      "qn": 5,
+      "id": "q043",
+      "type": "mcq",
+      "q_en": "Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direct inspection"
+        },
+        {
+          "letter": "B",
+          "text": "General inspection"
+        },
+        {
+          "letter": "C",
+          "text": "Specific inspection"
+        },
+        {
+          "letter": "D",
+          "text": "Indirect inspection"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 38,
+      "paper": 3,
+      "paper_slug": "quiz-2-2025",
+      "qn": 6,
+      "id": "q044",
+      "type": "mcq",
+      "q_en": "Which of the following assessment methods is used to evaluate superficial body tenderness?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Deep palpation"
+        },
+        {
+          "letter": "B",
+          "text": "Bimanual percussion"
+        },
+        {
+          "letter": "C",
+          "text": "Light palpation"
+        },
+        {
+          "letter": "D",
+          "text": "Light percussion"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 39,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 1,
+      "id": "q045",
+      "type": "tf",
+      "q_en": "During chest palpation, the nurse ask patient to say \"99\" in English or \"44\" in Arabic to assess tactile vocal fremitus",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 40,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 2,
+      "id": "q046",
+      "type": "mcq",
+      "q_en": "A nurse applying specific inspection, where should she stand?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "At the end of the bed"
+        },
+        {
+          "letter": "B",
+          "text": "At the head of the bed"
+        },
+        {
+          "letter": "C",
+          "text": "At the right side of the patient"
+        },
+        {
+          "letter": "D",
+          "text": "At the left side of the patient"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 41,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 3,
+      "id": "q047",
+      "type": "tf",
+      "q_en": "The nurse applying percussion of lung and tapping 2-3 times in a row",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 42,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 4,
+      "id": "q048",
+      "type": "tf",
+      "q_en": "Direct auscultation is the process of listening with a stethoscope",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 43,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 5,
+      "id": "q049",
+      "type": "tf",
+      "q_en": "Blunt percussion is usually used to percuss the kidney",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 44,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 6,
+      "id": "q050",
+      "type": "mcq",
+      "q_en": "When applying light palpation, which depth should be applying to assess any abnormalities?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1.5 – 2 inches"
+        },
+        {
+          "letter": "B",
+          "text": "0.5 – 3 inch"
+        },
+        {
+          "letter": "C",
+          "text": "0.5 – ¾ inch"
+        },
+        {
+          "letter": "D",
+          "text": "4 – 5 inches"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 45,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 7,
+      "id": "q051",
+      "type": "mcq",
+      "q_en": "Which breathing pattern is characterized by shallow breathing and increased rate of respiration?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyperpnea"
+        },
+        {
+          "letter": "B",
+          "text": "Apnea"
+        },
+        {
+          "letter": "C",
+          "text": "Bradypnea"
+        },
+        {
+          "letter": "D",
+          "text": "Tachypnea"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 46,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 8,
+      "id": "q052",
+      "type": "mcq",
+      "q_en": "Which of the following condition is expected when hearing more intense vibration on one side of chest than other?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pneumothorax"
+        },
+        {
+          "letter": "B",
+          "text": "Emphysema"
+        },
+        {
+          "letter": "C",
+          "text": "Tissue consolidation"
+        },
+        {
+          "letter": "D",
+          "text": "Bronchial obstruction"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 47,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 9,
+      "id": "q053",
+      "type": "tf",
+      "q_en": "During auscultation the breath sound intensity should not be equal on both sides",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 48,
+      "paper": 4,
+      "paper_slug": "quiz-2-2026",
+      "qn": 10,
+      "id": "q054",
+      "type": "mcq",
+      "q_en": "A nurse assessed the pulsations. Which part of the hand is used?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Finger pads"
+        },
+        {
+          "letter": "B",
+          "text": "Palmar surface"
+        },
+        {
+          "letter": "C",
+          "text": "Fingertips"
+        },
+        {
+          "letter": "D",
+          "text": "Dorsal surface"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 49,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 1,
+      "id": "q055",
+      "type": "mcq",
+      "q_en": "Which type of fever pattern does the temperature not reach the baseline with daily fluctuation of more than 1° C?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sustained Fever"
+        },
+        {
+          "letter": "B",
+          "text": "Remittent Fever"
+        },
+        {
+          "letter": "C",
+          "text": "Continuous Fever"
+        },
+        {
+          "letter": "D",
+          "text": "Cyclic Fever"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 50,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 2,
+      "id": "q056",
+      "type": "mcq",
+      "q_en": "Which of the following is the normal average of diastolic blood pressure?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "60 - 98 mmHg"
+        },
+        {
+          "letter": "B",
+          "text": "50 - 89 mmHg"
+        },
+        {
+          "letter": "C",
+          "text": "60 - 89 mmHg"
+        },
+        {
+          "letter": "D",
+          "text": "90 - 139 mmHg"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 51,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 3,
+      "id": "q057",
+      "type": "mcq",
+      "q_en": "In this picture, which of the following arteries does the nurse assess?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aortic"
+        },
+        {
+          "letter": "B",
+          "text": "Brachial"
+        },
+        {
+          "letter": "C",
+          "text": "Popliteal"
+        },
+        {
+          "letter": "D",
+          "text": "Carotid"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 52,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 4,
+      "id": "q058",
+      "type": "mcq",
+      "q_en": "Which of the following techniques represent the act of touching a patient in a therapeutic manner to elicit specific information?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inspection"
+        },
+        {
+          "letter": "B",
+          "text": "Palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Auscultation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 53,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 5,
+      "id": "q059",
+      "type": "mcq",
+      "q_en": "A 43-year-old man goes to the hospital for a routine health status check. Which sound is normally heard during percussing the liver and the spleen?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dull"
+        },
+        {
+          "letter": "B",
+          "text": "Flat"
+        },
+        {
+          "letter": "C",
+          "text": "Tympanic"
+        },
+        {
+          "letter": "D",
+          "text": "Resonant"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 54,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 6,
+      "id": "q060",
+      "type": "mcq",
+      "q_en": "In the mnemonic \"CRAMPS\", what does the letter \"P\" stand for?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pain"
+        },
+        {
+          "letter": "B",
+          "text": "Paradoxical chest movement"
+        },
+        {
+          "letter": "C",
+          "text": "Presence of any masses"
+        },
+        {
+          "letter": "D",
+          "text": "Position of the mediastinum"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 55,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 7,
+      "id": "q061",
+      "type": "mcq",
+      "q_en": "Which of the following heart sounds is produced at the end of the ventricular contraction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "S1"
+        },
+        {
+          "letter": "B",
+          "text": "S2"
+        },
+        {
+          "letter": "C",
+          "text": "S3"
+        },
+        {
+          "letter": "D",
+          "text": "S4"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 56,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 8,
+      "id": "q064",
+      "type": "mcq",
+      "q_en": "What does the nurse assess when asking the patient to say \"99\" in English?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Crepitus"
+        },
+        {
+          "letter": "B",
+          "text": "Tenderness"
+        },
+        {
+          "letter": "C",
+          "text": "Surface masses"
+        },
+        {
+          "letter": "D",
+          "text": "Tactile vocal fremitus"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 57,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 9,
+      "id": "q065",
+      "type": "mcq",
+      "q_en": "Which of the following techniques is used to locate cardiac borders?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inspection"
+        },
+        {
+          "letter": "B",
+          "text": "Palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Auscultation"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 58,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 10,
+      "id": "q066",
+      "type": "mcq",
+      "q_en": "What is the normal sound heard during percussion of the patient's bladder?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dull"
+        },
+        {
+          "letter": "B",
+          "text": "Tympany"
+        },
+        {
+          "letter": "C",
+          "text": "Resonance"
+        },
+        {
+          "letter": "D",
+          "text": "Hyper resonance"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 59,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 11,
+      "id": "q067",
+      "type": "tf",
+      "q_en": "Percussion is a method of tapping body parts to produce sound waves.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 60,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 12,
+      "id": "q068",
+      "type": "tf",
+      "q_en": "The nurse should gently palpate only one carotid artery at a time.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 61,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 13,
+      "id": "q069",
+      "type": "tf",
+      "q_en": "The characteristics of Kussmaul's respiration are rapid and deep breathing patterns.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 62,
+      "paper": 5,
+      "paper_slug": "final-2024",
+      "qn": 14,
+      "id": "q070",
+      "type": "tf",
+      "q_en": "An empty bladder is normally tender and not palpable.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 63,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 1,
+      "id": "q071",
+      "type": "mcq",
+      "q_en": "Which of the following sound is normally heard during percussion of the patient's bladder?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dull sound"
+        },
+        {
+          "letter": "B",
+          "text": "Tympany sound"
+        },
+        {
+          "letter": "C",
+          "text": "Resonance sound"
+        },
+        {
+          "letter": "D",
+          "text": "Hyper resonance sound"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 64,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 2,
+      "id": "q072",
+      "type": "mcq",
+      "q_en": "The nurse assesses the skin for erythema. Which of the following does the nurse notice?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The area for warmth"
+        },
+        {
+          "letter": "B",
+          "text": "The area for rashes"
+        },
+        {
+          "letter": "C",
+          "text": "The area for purple"
+        },
+        {
+          "letter": "D",
+          "text": "The area for vesicles"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 65,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 3,
+      "id": "q073",
+      "type": "mcq",
+      "q_en": "What does this picture refer to?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Palpation of the pericardium"
+        },
+        {
+          "letter": "B",
+          "text": "Palpation for tenderness"
+        },
+        {
+          "letter": "C",
+          "text": "Palpation of apical pulse"
+        },
+        {
+          "letter": "D",
+          "text": "Percussion of the heart"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 66,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 4,
+      "id": "q074",
+      "type": "mcq",
+      "q_en": "What is the purpose of this technique?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Assess spleen enlargement"
+        },
+        {
+          "letter": "B",
+          "text": "Assess spleen tenderness"
+        },
+        {
+          "letter": "C",
+          "text": "Assess kidney enlargement"
+        },
+        {
+          "letter": "D",
+          "text": "Assess kidney tenderness"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 67,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 5,
+      "id": "q075",
+      "type": "mcq",
+      "q_en": "Which of the following assessment techniques would the nurse perform during left kidney palpation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Place your right hand behind the patient's left flank."
+        },
+        {
+          "letter": "B",
+          "text": "Press down with your right hand over the area of the left kidney."
+        },
+        {
+          "letter": "C",
+          "text": "Begin at the symphysis pubis and move upward."
+        },
+        {
+          "letter": "D",
+          "text": "Press up with the left hand on the patient's abdomen."
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 68,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 6,
+      "id": "q076",
+      "type": "mcq",
+      "q_en": "Which of the following findings is considered normal during the abdominal examination?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Presence of bruit in the femoral area"
+        },
+        {
+          "letter": "B",
+          "text": "Hearing a dull sound over the spleen during percussion"
+        },
+        {
+          "letter": "C",
+          "text": "Hearing a resonant sound over the liver during percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Palpable spleen between the 9-11 ribs in the left mid-axillary line"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 69,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 7,
+      "id": "q077",
+      "type": "mcq",
+      "q_en": "Which of the following positions is recommended during palpation of the patient's kidney?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Supine position"
+        },
+        {
+          "letter": "B",
+          "text": "Sitting position"
+        },
+        {
+          "letter": "C",
+          "text": "Left lateral position"
+        },
+        {
+          "letter": "D",
+          "text": "Right lateral position"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 70,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 8,
+      "id": "q078",
+      "type": "mcq",
+      "q_en": "To assess the skin, hair, and nails, which of the following techniques does the nurse use?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inspection and percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Inspection and palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Palpation and auscultation"
+        },
+        {
+          "letter": "D",
+          "text": "Palpation only"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 71,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 9,
+      "id": "q079",
+      "type": "mcq",
+      "q_en": "Which of the following signs does the nurse observe during the inspection of the patient's abdomen?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Liver span"
+        },
+        {
+          "letter": "B",
+          "text": "Bowel sound"
+        },
+        {
+          "letter": "C",
+          "text": "Abdominal symmetry"
+        },
+        {
+          "letter": "D",
+          "text": "Tenderness and tense area"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 72,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 10,
+      "id": "q080",
+      "type": "mcq",
+      "q_en": "Which of the following parameters does the nurse assess during the patient's abdominal percussion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Liver span"
+        },
+        {
+          "letter": "B",
+          "text": "Bowel sound"
+        },
+        {
+          "letter": "C",
+          "text": "Abdominal symmetry"
+        },
+        {
+          "letter": "D",
+          "text": "Muscle resistance and tenderness"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 73,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 11,
+      "id": "q081",
+      "type": "mcq",
+      "q_en": "Which of the following should the nurse observe during a renal assessment?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Aortic pulsations"
+        },
+        {
+          "letter": "B",
+          "text": "shape of the abdomen"
+        },
+        {
+          "letter": "C",
+          "text": "contour of the abdomen"
+        },
+        {
+          "letter": "D",
+          "text": "Tongue and mucous membranes"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 74,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 12,
+      "id": "q082",
+      "type": "mcq",
+      "q_en": "Which of the following ribs should the nurse begin during kidney percussion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "9th ribs on the costovertebral angle"
+        },
+        {
+          "letter": "B",
+          "text": "10th ribs on a costovertebral angle"
+        },
+        {
+          "letter": "C",
+          "text": "11th ribs on a costovertebral angle"
+        },
+        {
+          "letter": "D",
+          "text": "12th ribs on a costovertebral angle"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 75,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 13,
+      "id": "q083",
+      "type": "mcq",
+      "q_en": "During auscultation for patients with renal artery stenosis. Which of the following sounds would be expected to be heard?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bruits sound"
+        },
+        {
+          "letter": "B",
+          "text": "Third heart sound"
+        },
+        {
+          "letter": "C",
+          "text": "Fourth heart sound"
+        },
+        {
+          "letter": "D",
+          "text": "First and second heart sound"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 76,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 14,
+      "id": "q084",
+      "type": "mcq",
+      "q_en": "While assessing the patient's skin, the nurse found rough and dry skin. Which of the following history does the nurse suspect?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hyperthyroidism"
+        },
+        {
+          "letter": "B",
+          "text": "Psoriasis"
+        },
+        {
+          "letter": "C",
+          "text": "Hypertension"
+        },
+        {
+          "letter": "D",
+          "text": "Cushing's syndrome"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 77,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 15,
+      "id": "q085",
+      "type": "mcq",
+      "q_en": "During percussion of the patient's bladder, the nurse heard a dull sound. What does this sound indicate?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dysuria"
+        },
+        {
+          "letter": "B",
+          "text": "Nocturia"
+        },
+        {
+          "letter": "C",
+          "text": "Retained urine"
+        },
+        {
+          "letter": "D",
+          "text": "Urinary incontinence"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 78,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 16,
+      "id": "q087",
+      "type": "mcq",
+      "q_en": "Select the proper sequence of abdominal examination.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A,B,C,D"
+        },
+        {
+          "letter": "B",
+          "text": "B,A,C,D"
+        },
+        {
+          "letter": "C",
+          "text": "D,C,A,B"
+        },
+        {
+          "letter": "D",
+          "text": "A,D,C,B"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 79,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 17,
+      "id": "q088",
+      "type": "mcq",
+      "q_en": "Which of the following is the proper sequence for assessing jugular vein distention?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "B,A,C,D"
+        },
+        {
+          "letter": "B",
+          "text": "A,B,C,D"
+        },
+        {
+          "letter": "C",
+          "text": "D,C,A,B"
+        },
+        {
+          "letter": "D",
+          "text": "D,B,A,C"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 80,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 18,
+      "id": "q089",
+      "type": "tf",
+      "q_en": "S1 is the first heart sound that is best heard at the base of the heart.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 81,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 19,
+      "id": "q090",
+      "type": "tf",
+      "q_en": "Inspection, percussion, auscultation, and palpation are the proper sequence of abdominal examination.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 82,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 20,
+      "id": "q091",
+      "type": "tf",
+      "q_en": "During spleen percussion, we begin posterior to the left mid-axillary line, moving upward from the 11th to the 9th rib.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 83,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 21,
+      "id": "q092",
+      "type": "tf",
+      "q_en": "Hyper-resonant sound during percussion over the lung may indicates pneumothorax.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 84,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 22,
+      "id": "q093",
+      "type": "tf",
+      "q_en": "When assessing jugular vein distention (JVD) in a patient in the upright position, the jugular vein should be distended.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 85,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 23,
+      "id": "q094",
+      "type": "tf",
+      "q_en": "Specific inspection involves systematic assessment from head to toe.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 86,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 24,
+      "id": "q095",
+      "type": "tf",
+      "q_en": "Poor skin turgor is indicated when the skin returns slowly over 30 seconds to its original position.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 87,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 25,
+      "id": "q096",
+      "type": "tf",
+      "q_en": "Macules and papules are examples of fluid-filled lesions.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 88,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 26,
+      "id": "q097",
+      "type": "tf",
+      "q_en": "Kussmaul's respiration is an abnormal respiratory pattern that is characterized by rapid and deep breathing.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 89,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 27,
+      "id": "q098",
+      "type": "tf",
+      "q_en": "The nurse should assess both carotid arteries at the same time.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 90,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 28,
+      "id": "q099",
+      "type": "tf",
+      "q_en": "Areas of excessive hair growth indicate a hormone Imbalance.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 91,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 29,
+      "id": "q100",
+      "type": "tf",
+      "q_en": "A tympany is the expected sound when percussing over the intestine.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 92,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 30,
+      "id": "q101",
+      "type": "tf",
+      "q_en": "The bell of the stethoscope is used to auscultate carotid arteries.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 93,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 31,
+      "id": "q102",
+      "type": "tf",
+      "q_en": "The second heart sound (S2) is heard at the time of closure of the Aortic and Pulmonic valves.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 94,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 32,
+      "id": "q103",
+      "type": "tf",
+      "q_en": "The appearance of the nails can be a critical indicator of systemic illness.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 95,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 33,
+      "id": "q104",
+      "type": "tf",
+      "q_en": "Warm skin indicates impaired circulation or shock, while cool skin indicates normal circulation.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 96,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 34,
+      "id": "q105",
+      "type": "tf",
+      "q_en": "The nurse can observe jaundice by inspecting the yellow color of sclera and hard palate in the natural lights.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 97,
+      "paper": 6,
+      "paper_slug": "final-2025",
+      "qn": 35,
+      "id": "q106",
+      "type": "tf",
+      "q_en": "During heart sound auscultation, both S1 and S4 may be considered normal.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True"
+        },
+        {
+          "letter": "B",
+          "text": "False"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 98,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 1,
+      "id": "q107",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is normally heard during chest percussion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dull"
+        },
+        {
+          "letter": "B",
+          "text": "Resonant"
+        },
+        {
+          "letter": "C",
+          "text": "Tympanic"
+        },
+        {
+          "letter": "D",
+          "text": "Hyper resonant"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 99,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 2,
+      "id": "q108",
+      "type": "mcq",
+      "q_en": "Which of the following technique is appropriate for assessing pulse",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inspection"
+        },
+        {
+          "letter": "B",
+          "text": "Palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Auscultation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 100,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 3,
+      "id": "q109",
+      "type": "mcq",
+      "q_en": "Which of the following types of inspection does the nurse stand a right side the bed",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direct"
+        },
+        {
+          "letter": "B",
+          "text": "specific"
+        },
+        {
+          "letter": "C",
+          "text": "General"
+        },
+        {
+          "letter": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 101,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 4,
+      "id": "q110",
+      "type": "mcq",
+      "q_en": "To assess capillary refill use ........",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tips of finger"
+        },
+        {
+          "letter": "B",
+          "text": "Finger pads"
+        },
+        {
+          "letter": "C",
+          "text": "Palmar"
+        },
+        {
+          "letter": "D",
+          "text": "Dorsal"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 102,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 5,
+      "id": "q111",
+      "type": "mcq",
+      "q_en": "To assess skin moisture use",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tips of finger"
+        },
+        {
+          "letter": "B",
+          "text": "Finger pads"
+        },
+        {
+          "letter": "C",
+          "text": "Palmar"
+        },
+        {
+          "letter": "D",
+          "text": "Dorsal"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 103,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 6,
+      "id": "q112",
+      "type": "mcq",
+      "q_en": "When do light palpation using.......",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tips of finger"
+        },
+        {
+          "letter": "B",
+          "text": "Finger pads"
+        },
+        {
+          "letter": "C",
+          "text": "Palmar"
+        },
+        {
+          "letter": "D",
+          "text": "Dorsal"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 104,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 7,
+      "id": "q113",
+      "type": "mcq",
+      "q_en": "When you percuss abdomen around umbilicus produce sound........",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dullness"
+        },
+        {
+          "letter": "B",
+          "text": "Resonant"
+        },
+        {
+          "letter": "C",
+          "text": "Tympanic"
+        },
+        {
+          "letter": "D",
+          "text": "A and C"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 105,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 8,
+      "id": "q114",
+      "type": "mcq",
+      "q_en": "A part of stethoscope more sensitive to low pitched sound",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Diaphragm"
+        },
+        {
+          "letter": "B",
+          "text": "Bell"
+        },
+        {
+          "letter": "C",
+          "text": "Stem"
+        },
+        {
+          "letter": "D",
+          "text": "Earpiece"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 106,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 9,
+      "id": "q115",
+      "type": "mcq",
+      "q_en": "When use the fist of the other hand to strike the back of the hand flat on the body surface that technique called ......",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Indirect percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Blunt percussion"
+        },
+        {
+          "letter": "C",
+          "text": "Indirect palpation"
+        },
+        {
+          "letter": "D",
+          "text": "Bimanual palpation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 107,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 10,
+      "id": "q116",
+      "type": "mcq",
+      "q_en": "What are characteristics of kussmaul's respiration?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Slow and deep breathing"
+        },
+        {
+          "letter": "B",
+          "text": "Slow and shallow breathing"
+        },
+        {
+          "letter": "C",
+          "text": "Rapid and deep breathing"
+        },
+        {
+          "letter": "D",
+          "text": "Rapid and shallow breathing"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 108,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 11,
+      "id": "q117",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is normally heard during chest percussion?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tympanic"
+        },
+        {
+          "letter": "B",
+          "text": "Dullness"
+        },
+        {
+          "letter": "C",
+          "text": "Resonant"
+        },
+        {
+          "letter": "D",
+          "text": "Hyper resonant"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 109,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 12,
+      "id": "q118",
+      "type": "mcq",
+      "q_en": "Which of the following respiratory patterns is characterized by the difficulty of breathing in lying positions?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apnea"
+        },
+        {
+          "letter": "B",
+          "text": "Orthopnea"
+        },
+        {
+          "letter": "C",
+          "text": "Tachypnea"
+        },
+        {
+          "letter": "D",
+          "text": "A and B"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 110,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 13,
+      "id": "q119",
+      "type": "mcq",
+      "q_en": "Which of the following sounds is low pitched and heard over remainder of the lung?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vesicular"
+        },
+        {
+          "letter": "B",
+          "text": "Bronchial"
+        },
+        {
+          "letter": "C",
+          "text": "Tracheal"
+        },
+        {
+          "letter": "D",
+          "text": "None of the above"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 111,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 14,
+      "id": "q120",
+      "type": "mcq",
+      "q_en": "Which of the following chest shape is characterized by depression of lower sternum?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Barrel chest"
+        },
+        {
+          "letter": "B",
+          "text": "Funnel chest"
+        },
+        {
+          "letter": "C",
+          "text": "Pigeon chest"
+        },
+        {
+          "letter": "D",
+          "text": "Thoracic chest"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 112,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 15,
+      "id": "q121",
+      "type": "mcq",
+      "q_en": "All of the following are types of fluid field lesion except",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vesicles"
+        },
+        {
+          "letter": "B",
+          "text": "Bullae"
+        },
+        {
+          "letter": "C",
+          "text": "Purpura"
+        },
+        {
+          "letter": "D",
+          "text": "Cyst"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 113,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 16,
+      "id": "q122",
+      "type": "mcq",
+      "q_en": "To assess integumentary system to patient you used...... technique?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "1"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 114,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 17,
+      "id": "q123",
+      "type": "mcq",
+      "q_en": "Inspect the area for warmth?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cyanosis"
+        },
+        {
+          "letter": "B",
+          "text": "Jaundice"
+        },
+        {
+          "letter": "C",
+          "text": "Pallor"
+        },
+        {
+          "letter": "D",
+          "text": "Erythema"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 115,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 18,
+      "id": "q124",
+      "type": "mcq",
+      "q_en": "Integumentary system used two technique?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inspection, palpation"
+        },
+        {
+          "letter": "B",
+          "text": "Inspection, percussion"
+        },
+        {
+          "letter": "C",
+          "text": "Palpation, percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Percussion, auscultation"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 116,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 19,
+      "id": "q125",
+      "type": "mcq",
+      "q_en": "Look for a yellow colour?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Raches"
+        },
+        {
+          "letter": "B",
+          "text": "Erythema"
+        },
+        {
+          "letter": "C",
+          "text": "Petechia"
+        },
+        {
+          "letter": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 117,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 20,
+      "id": "q126",
+      "type": "mcq",
+      "q_en": "Look for tiny purplish red dots ?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pallor"
+        },
+        {
+          "letter": "B",
+          "text": "Petechia"
+        },
+        {
+          "letter": "C",
+          "text": "Cyanosis"
+        },
+        {
+          "letter": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 118,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 21,
+      "id": "q127",
+      "type": "mcq",
+      "q_en": "All of the following are types of solid lesion except?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nodules"
+        },
+        {
+          "letter": "B",
+          "text": "Wheels"
+        },
+        {
+          "letter": "C",
+          "text": "Papule"
+        },
+        {
+          "letter": "D",
+          "text": "Pustule"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 119,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 22,
+      "id": "q128",
+      "type": "mcq",
+      "q_en": "Which of the following heart sounds occurs during closure of the aortic and pulmonic valves",
+      "options": [
+        {
+          "letter": "A",
+          "text": "S1"
+        },
+        {
+          "letter": "B",
+          "text": "S2"
+        },
+        {
+          "letter": "C",
+          "text": "S3"
+        },
+        {
+          "letter": "D",
+          "text": "S4"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 120,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 23,
+      "id": "q129",
+      "type": "mcq",
+      "q_en": "Which of the following heart sounds occurs during closure of the tricuspid and mitral valves",
+      "options": [
+        {
+          "letter": "A",
+          "text": "S1"
+        },
+        {
+          "letter": "B",
+          "text": "S2"
+        },
+        {
+          "letter": "C",
+          "text": "S3"
+        },
+        {
+          "letter": "D",
+          "text": "S4"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 121,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 24,
+      "id": "q130",
+      "type": "mcq",
+      "q_en": "The nurse auscultated heart sounds for a 3-years old girl and heard S3. What does this sound refer to",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sign of heart failure"
+        },
+        {
+          "letter": "B",
+          "text": "Sign of hypertensive"
+        },
+        {
+          "letter": "C",
+          "text": "A normal finding"
+        },
+        {
+          "letter": "D",
+          "text": "A,c"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 122,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 25,
+      "id": "q131",
+      "type": "mcq",
+      "q_en": "During performing cardiovascular assessment, which of the following technique helps nurse to locate the cardiac borders",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Inspection"
+        },
+        {
+          "letter": "B",
+          "text": "Palpation"
+        },
+        {
+          "letter": "C",
+          "text": "Percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Auscultation"
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "n": 123,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 26,
+      "id": "q132",
+      "type": "mcq",
+      "q_en": "Which of the following sites would the nurse assess the tricuspid area",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3 intercostal space"
+        },
+        {
+          "letter": "B",
+          "text": "4 intercostal space"
+        },
+        {
+          "letter": "C",
+          "text": "2 intercostal space"
+        },
+        {
+          "letter": "D",
+          "text": "5 intercostal space"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 124,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 27,
+      "id": "q133",
+      "type": "mcq",
+      "q_en": "Which of the following sites would the nurse assess the mitral area",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3 intercostal space"
+        },
+        {
+          "letter": "B",
+          "text": "4 intercostal space"
+        },
+        {
+          "letter": "C",
+          "text": "2 intercostal space"
+        },
+        {
+          "letter": "D",
+          "text": "5 intercostal space"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 125,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 28,
+      "id": "q134",
+      "type": "mcq",
+      "q_en": "Which part of the hand the nurse use to palpate the pericardium area",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fingertips"
+        },
+        {
+          "letter": "B",
+          "text": "Heel of hand"
+        },
+        {
+          "letter": "C",
+          "text": "Palmar aspect of three finger"
+        },
+        {
+          "letter": "D",
+          "text": "Palmar aspect of four finger"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 126,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 29,
+      "id": "q135",
+      "type": "mcq",
+      "q_en": "A 45 years old hypertensive patient admitted for hospital for annual check up, which of the following sound can be expected",
+      "options": [
+        {
+          "letter": "A",
+          "text": "S1"
+        },
+        {
+          "letter": "B",
+          "text": "S2"
+        },
+        {
+          "letter": "C",
+          "text": "S3"
+        },
+        {
+          "letter": "D",
+          "text": "S4"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 127,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 30,
+      "id": "q136",
+      "type": "mcq",
+      "q_en": "Which of the following terms refers to strong outward thrusts of the chest wall occur during systole?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thrills"
+        },
+        {
+          "letter": "B",
+          "text": "Bruits"
+        },
+        {
+          "letter": "C",
+          "text": "Murmurs"
+        },
+        {
+          "letter": "D",
+          "text": "Heaves"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 128,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 31,
+      "id": "q137",
+      "type": "mcq",
+      "q_en": "When assess cardiovascular to patient in stage percussion sound changes from......to.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dull, resonant"
+        },
+        {
+          "letter": "B",
+          "text": "Tympanic, dullness"
+        },
+        {
+          "letter": "C",
+          "text": "Tympanic, resonant"
+        },
+        {
+          "letter": "D",
+          "text": "Resonant, dullness"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 129,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 32,
+      "id": "q139",
+      "type": "mcq",
+      "q_en": "Which of the following signs does the nurse observe during the inspection of the patient's abdomen?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Liver span"
+        },
+        {
+          "letter": "B",
+          "text": "Tenderness"
+        },
+        {
+          "letter": "C",
+          "text": "Bowel sound"
+        },
+        {
+          "letter": "D",
+          "text": "Abdominal symmetry"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 130,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 33,
+      "id": "q140",
+      "type": "mcq",
+      "q_en": "When Auscultating a patient's bowel sound, how long nurse listen before determining that bowel sound is absent?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 seconds"
+        },
+        {
+          "letter": "B",
+          "text": "60 seconds"
+        },
+        {
+          "letter": "C",
+          "text": "5 seconds"
+        },
+        {
+          "letter": "D",
+          "text": "5 minutes"
+        }
+      ],
+      "answer": "D"
+    },
+    {
+      "n": 131,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 34,
+      "id": "q141",
+      "type": "mcq",
+      "q_en": "Which of the following assessment techniques would the nurse use to assess tenderness in the kidney?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Direct percussion"
+        },
+        {
+          "letter": "B",
+          "text": "Blunt percussion"
+        },
+        {
+          "letter": "C",
+          "text": "Indirect percussion"
+        },
+        {
+          "letter": "D",
+          "text": "Indirect palpation"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 132,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 35,
+      "id": "q142",
+      "type": "mcq",
+      "q_en": "What is the normal liver span at the midsternal line?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6:12 cm"
+        },
+        {
+          "letter": "B",
+          "text": "4:8 cm"
+        },
+        {
+          "letter": "C",
+          "text": "4:6 cm"
+        },
+        {
+          "letter": "D",
+          "text": "8:12 cm"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 133,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 36,
+      "id": "q143",
+      "type": "mcq",
+      "q_en": "What is the normal liver span at the misclavicular line?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6:12 cm"
+        },
+        {
+          "letter": "B",
+          "text": "6:12 inches"
+        },
+        {
+          "letter": "C",
+          "text": "4:8 cm"
+        },
+        {
+          "letter": "D",
+          "text": "4:12 cm"
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "n": 134,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 37,
+      "id": "q144",
+      "type": "mcq",
+      "q_en": "The percuss the patient's bladder, which of the following region does the nurse begin?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Under umbilicus region"
+        },
+        {
+          "letter": "B",
+          "text": "At the symphysis pubis"
+        },
+        {
+          "letter": "C",
+          "text": "Before umbilicus region"
+        },
+        {
+          "letter": "D",
+          "text": "B and C"
+        }
+      ],
+      "answer": "B"
+    },
+    {
+      "n": 135,
+      "paper": 7,
+      "paper_slug": "important-questions",
+      "qn": 38,
+      "id": "q145",
+      "type": "mcq",
+      "q_en": "In GIT assessment deep palpation is used to?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Identify muscle resistance"
+        },
+        {
+          "letter": "B",
+          "text": "Identify tenderness"
+        },
+        {
+          "letter": "C",
+          "text": "Identify superficial organs"
+        },
+        {
+          "letter": "D",
+          "text": "None"
+        }
+      ],
+      "answer": "D"
+    }
+  ]
+}
