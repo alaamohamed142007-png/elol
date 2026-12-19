@@ -437,8 +437,8 @@
             "name": "كويز 1 و2 · 2024",
             "files": {
               "pdf": "paper.pdf",
-              "video": "video.mp4",
-              "selftest": "quiz.html"
+              "selftest": "quiz.html",
+              "video": "video.mp4"
             },
             "labels": {
               "video": "فيديو حل الأسئلة — كويز 1 و2 2024"
@@ -446,53 +446,84 @@
           },
           {
             "id": "quiz-1-2025",
-            "name": "Quiz 1 · 2025",
-            "files": {}
+            "name": "كويز 1 · 2025",
+            "files": {
+              "pdf": "paper.pdf",
+              "selftest": "quiz.html",
+              "video": "bank/solution-full.mp4"
+            },
+            "labels": {
+              "video": "فيديو الحل — البنك كامل"
+            }
           },
           {
             "id": "quiz-2-2025",
-            "name": "Quiz 2 · 2025",
-            "files": {}
+            "name": "كويز 2 · 2025",
+            "files": {
+              "pdf": "paper.pdf",
+              "selftest": "quiz.html",
+              "video": "bank/solution-full.mp4"
+            },
+            "labels": {
+              "video": "فيديو الحل — البنك كامل"
+            }
           },
           {
             "id": "quiz-2-2026",
-            "name": "Quiz 2 · 2026",
-            "files": {}
-          },
-          {
-            "id": "midterm-2024",
-            "name": "Midterm · 2024",
-            "files": {}
-          },
-          {
-            "id": "midterm-2025",
-            "name": "Midterm · 2025",
-            "files": {}
-          },
-          {
-            "id": "midterm-models",
-            "name": "Midterm Models · 1–3",
-            "files": {}
+            "name": "كويز 2 · 2026",
+            "files": {
+              "pdf": "paper.pdf",
+              "selftest": "quiz.html",
+              "video": "bank/solution-full.mp4"
+            },
+            "labels": {
+              "video": "فيديو الحل — البنك كامل"
+            }
           },
           {
             "id": "final-2024",
-            "name": "Final · 2024",
-            "files": {}
+            "name": "فاينل · 2024",
+            "files": {
+              "pdf": "paper.pdf",
+              "selftest": "quiz.html",
+              "video": "bank/solution-full.mp4"
+            },
+            "labels": {
+              "video": "فيديو الحل — البنك كامل"
+            }
           },
           {
             "id": "final-2025",
-            "name": "Final · 2025",
-            "files": {}
+            "name": "فاينل · 2025",
+            "files": {
+              "pdf": "paper.pdf",
+              "selftest": "quiz.html",
+              "video": "bank/solution-full.mp4"
+            },
+            "labels": {
+              "video": "فيديو الحل — البنك كامل"
+            }
           },
           {
             "id": "important-questions",
-            "name": "Important questions",
-            "files": {}
+            "name": "الأسئلة المهمة",
+            "files": {
+              "pdf": "paper.pdf",
+              "selftest": "quiz.html",
+              "video": "bank/solution-full.mp4"
+            },
+            "labels": {
+              "video": "فيديو الحل — البنك كامل"
+            }
           }
         ],
         "fullVideo": {
           "label": "فيديو حل البنك كامل — 7 أوراق (135 سؤال)",
           "file": "solution-full.mp4"
+        },
+        "fullAudio": {
+          "label": "تسجيل صوتي — حل البنك كامل",
+          "file": "solution-full.mp3"
         }
       },
       "finalVote": {

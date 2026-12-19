@@ -1,0 +1,155 @@
+{
+ "paper": {
+  "n": 3,
+  "title_en": "Quiz (2) 2025",
+  "title_ar": "كويز 2 — 2025",
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "slug": "quiz-2-2025",
+  "count": 6
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": 3,
+   "type": "mcq",
+   "q_en": "Which of the following respiratory patterns is characterized by the absence of breathing?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bradypnea"
+    },
+    {
+     "letter": "B",
+     "text": "Hyperpnea"
+    },
+    {
+     "letter": "C",
+     "text": "Apnea"
+    },
+    {
+     "letter": "D",
+     "text": "Tachypnea"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 2,
+   "paper": 3,
+   "type": "mcq",
+   "q_en": "While percussing the patient's chest, the nurse found a flat sound. What does this sound indicate?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Lobar pneumonia"
+    },
+    {
+     "letter": "B",
+     "text": "Pneumothorax"
+    },
+    {
+     "letter": "C",
+     "text": "Emphysema"
+    },
+    {
+     "letter": "D",
+     "text": "Pleural effusion"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 3,
+   "paper": 3,
+   "type": "mcq",
+   "q_en": "Which of the following sounds is heard over the clavicles on each side of the sternum?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bronchial sound"
+    },
+    {
+     "letter": "B",
+     "text": "Tracheal sound"
+    },
+    {
+     "letter": "C",
+     "text": "Broncho-vesicular sound"
+    },
+    {
+     "letter": "D",
+     "text": "Vesicular sound"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 4,
+   "paper": 3,
+   "type": "tf",
+   "q_en": "When assessing posterior chest expansion, the examiner's thumbs are placed at the level of T9 or T10.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 5,
+   "paper": 3,
+   "type": "mcq",
+   "q_en": "Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Direct inspection"
+    },
+    {
+     "letter": "B",
+     "text": "General inspection"
+    },
+    {
+     "letter": "C",
+     "text": "Specific inspection"
+    },
+    {
+     "letter": "D",
+     "text": "Indirect inspection"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 6,
+   "paper": 3,
+   "type": "mcq",
+   "q_en": "Which of the following assessment methods is used to evaluate superficial body tenderness?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Deep palpation"
+    },
+    {
+     "letter": "B",
+     "text": "Bimanual percussion"
+    },
+    {
+     "letter": "C",
+     "text": "Light palpation"
+    },
+    {
+     "letter": "D",
+     "text": "Light percussion"
+    }
+   ],
+   "answer": "C"
+  }
+ ]
+}

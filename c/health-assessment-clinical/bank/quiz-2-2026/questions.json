@@ -1,0 +1,223 @@
+{
+ "paper": {
+  "n": 4,
+  "title_en": "Quiz 2 2026",
+  "title_ar": "كويز 2 — 2026",
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "slug": "quiz-2-2026",
+  "count": 10
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": 4,
+   "type": "tf",
+   "q_en": "During chest palpation, the nurse ask patient to say \"99\" in English or \"44\" in Arabic to assess tactile vocal fremitus",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 2,
+   "paper": 4,
+   "type": "mcq",
+   "q_en": "A nurse applying specific inspection, where should she stand?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "At the end of the bed"
+    },
+    {
+     "letter": "B",
+     "text": "At the head of the bed"
+    },
+    {
+     "letter": "C",
+     "text": "At the right side of the patient"
+    },
+    {
+     "letter": "D",
+     "text": "At the left side of the patient"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 3,
+   "paper": 4,
+   "type": "tf",
+   "q_en": "The nurse applying percussion of lung and tapping 2-3 times in a row",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 4,
+   "paper": 4,
+   "type": "tf",
+   "q_en": "Direct auscultation is the process of listening with a stethoscope",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 5,
+   "paper": 4,
+   "type": "tf",
+   "q_en": "Blunt percussion is usually used to percuss the kidney",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 6,
+   "paper": 4,
+   "type": "mcq",
+   "q_en": "When applying light palpation, which depth should be applying to assess any abnormalities?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "1.5 – 2 inches"
+    },
+    {
+     "letter": "B",
+     "text": "0.5 – 3 inch"
+    },
+    {
+     "letter": "C",
+     "text": "0.5 – ¾ inch"
+    },
+    {
+     "letter": "D",
+     "text": "4 – 5 inches"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 7,
+   "paper": 4,
+   "type": "mcq",
+   "q_en": "Which breathing pattern is characterized by shallow breathing and increased rate of respiration?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperpnea"
+    },
+    {
+     "letter": "B",
+     "text": "Apnea"
+    },
+    {
+     "letter": "C",
+     "text": "Bradypnea"
+    },
+    {
+     "letter": "D",
+     "text": "Tachypnea"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 8,
+   "paper": 4,
+   "type": "mcq",
+   "q_en": "Which of the following condition is expected when hearing more intense vibration on one side of chest than other?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pneumothorax"
+    },
+    {
+     "letter": "B",
+     "text": "Emphysema"
+    },
+    {
+     "letter": "C",
+     "text": "Tissue consolidation"
+    },
+    {
+     "letter": "D",
+     "text": "Bronchial obstruction"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 9,
+   "paper": 4,
+   "type": "tf",
+   "q_en": "During auscultation the breath sound intensity should not be equal on both sides",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 10,
+   "paper": 4,
+   "type": "mcq",
+   "q_en": "A nurse assessed the pulsations. Which part of the hand is used?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Finger pads"
+    },
+    {
+     "letter": "B",
+     "text": "Palmar surface"
+    },
+    {
+     "letter": "C",
+     "text": "Fingertips"
+    },
+    {
+     "letter": "D",
+     "text": "Dorsal surface"
+    }
+   ],
+   "answer": "A"
+  }
+ ]
+}

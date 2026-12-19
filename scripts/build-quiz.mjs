@@ -21,11 +21,26 @@ function norm(q) {
     const en = q.options.map((o) => String(o.en || o.text || '').trim());
     const ar = q.options.map((o) => String(o.ar || '').trim());
     let ok = q.options.findIndex((o) => o.correct === true);
+    if (ok < 0 && q.answer) {
+      /* بعض الأوراق بتحط الإجابة حرف (A/B/C/D) مش علامة على الاختيار */
+      const letter = String(q.answer).trim().toUpperCase();
+      ok = q.options.findIndex((o) => String(o.letter || '').trim().toUpperCase() === letter);
+    }
     if (ok < 0 || en.length < 2) return null;
     return { kind: 'mcq', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts: en, optsAr: ar, ok, why: '' };
   }
   if (q.type === 'tf') {
     const a = String(q.answer || '');
+    if (/^[A-D]$/i.test(a.trim()) && Array.isArray(q.options) && q.options.length === 2) {
+      const idx = q.options.findIndex((o) => String(o.letter || '').trim().toUpperCase() === a.trim().toUpperCase());
+      if (idx >= 0) {
+        return {
+          kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
+          opts: ['True', 'False'], optsAr: ['صح', 'غلط'], ok: idx,
+          why: ''
+        };
+      }
+    }
     const isTrue = /\(True\)/.test(a) ? true : /\(False\)/.test(a) ? false : /صح/.test(a);
     return {
       kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',

@@ -276,9 +276,10 @@ function bankBlock(c, ctx) {
       const has = paper.files && paper.files[sl.k];
       const BANK_FILES = { pdf: 'paper.pdf', video: 'video.mp4', selftest: 'quiz.html' };
       const fileName = paper.files && paper.files[sl.k];
+      const name2 = fileName === true ? BANK_FILES[sl.k] || sl.file : fileName;
       const href = has
-        ? rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + paper.id + '/' +
-          (fileName === true ? BANK_FILES[sl.k] || sl.file : fileName)
+        ? rel(ctx.depth) + 'c/' + ctx.courseId + '/' +
+          (String(name2).indexOf('/') >= 0 ? name2 : 'bank/' + paper.id + '/' + name2)
         : null;
       const label = (paper.labels && paper.labels[sl.k]) || sl.name;
       const inner = `<span class="cy-slot-k">${esc(label)}</span>
@@ -313,10 +314,26 @@ ${rows}
             </a></li>
         </ul>
       </li>` : '';
+  const fa = c.bank.fullAudio;
+  const audioCard = fa ? `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(fa.label)}</span>
+          </span>
+          <span class="cy-state is-live">جاهز</span>
+        </div>
+        <ul class="cy-slots cy-bank-slots">
+            <li><a class="cy-slot is-on" href="${esc(rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + fa.file)}">
+              <span class="cy-slot-k">${esc(fa.label)}</span>
+              <span class="cy-slot-s">افتح</span>
+            </a></li>
+        </ul>
+      </li>` : '';
   return `
     <h2 class="cy-sec-title">${esc(c.bank.title)} <small>${esc(c.bank.note)}</small></h2>
     <ul class="cy-sections">
 ${fullCard}
+${audioCard}
 ${cards}
     </ul>`;
 }

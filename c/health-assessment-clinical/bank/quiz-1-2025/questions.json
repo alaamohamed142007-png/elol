@@ -1,0 +1,188 @@
+{
+ "paper": {
+  "n": 2,
+  "title_en": "Quiz (1) 2025",
+  "title_ar": "كويز 1 — 2025",
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "slug": "quiz-1-2025",
+  "count": 7
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "Which of the following types of palpation does the nurse make light tapping with one or two fingers against the body parts?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Light percussion"
+    },
+    {
+     "letter": "B",
+     "text": "Light palpation"
+    },
+    {
+     "letter": "C",
+     "text": "Deep palpation"
+    },
+    {
+     "letter": "D",
+     "text": "Bimanual percussion"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 2,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "While percussing the patient's chest, the nurse found a dull sound. What does this sound indicate?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pleural effusion"
+    },
+    {
+     "letter": "B",
+     "text": "Emphysema"
+    },
+    {
+     "letter": "C",
+     "text": "Lobar pneumonia"
+    },
+    {
+     "letter": "D",
+     "text": "Pneumothorax"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 3,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "Which of the following respiratory patterns is characterized by the absence of breathing?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Apnea"
+    },
+    {
+     "letter": "B",
+     "text": "Bradypnea"
+    },
+    {
+     "letter": "C",
+     "text": "Tachypnea"
+    },
+    {
+     "letter": "D",
+     "text": "Hyperpnea"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 4,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "Which of the following sounds is medium in pitch and heard next to the sternum between scapulae?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bronchial sound"
+    },
+    {
+     "letter": "B",
+     "text": "Tracheal sound"
+    },
+    {
+     "letter": "C",
+     "text": "Broncho-vesicular sound"
+    },
+    {
+     "letter": "D",
+     "text": "Vesicular sound"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 5,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Specific inspection"
+    },
+    {
+     "letter": "B",
+     "text": "General inspection"
+    },
+    {
+     "letter": "C",
+     "text": "Direct inspection"
+    },
+    {
+     "letter": "D",
+     "text": "Indirect inspection"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 6,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "Which of the following sounds is produced when percussing the chest of a patient with a pneumothorax?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Tympanic"
+    },
+    {
+     "letter": "B",
+     "text": "Resonant"
+    },
+    {
+     "letter": "C",
+     "text": "Hyperresonant"
+    },
+    {
+     "letter": "D",
+     "text": "Dull"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 7,
+   "paper": 2,
+   "type": "mcq",
+   "q_en": "Which part of the hand is suitable for assessing tactile vocal fremitus?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Back of hand"
+    },
+    {
+     "letter": "B",
+     "text": "Palm of hand"
+    },
+    {
+     "letter": "C",
+     "text": "Pads of fingertips"
+    },
+    {
+     "letter": "D",
+     "text": "Tip of finger"
+    }
+   ],
+   "answer": "B"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "paper": {
+  "n": 5,
+  "title_en": "Final 2024",
+  "title_ar": "فاينل 2024",
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "slug": "final-2024",
+  "count": 14
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "Which type of fever pattern does the temperature not reach the baseline with daily fluctuation of more than 1° C?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Sustained Fever"
+    },
+    {
+     "letter": "B",
+     "text": "Remittent Fever"
+    },
+    {
+     "letter": "C",
+     "text": "Continuous Fever"
+    },
+    {
+     "letter": "D",
+     "text": "Cyclic Fever"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 2,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "Which of the following is the normal average of diastolic blood pressure?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "60 - 98 mmHg"
+    },
+    {
+     "letter": "B",
+     "text": "50 - 89 mmHg"
+    },
+    {
+     "letter": "C",
+     "text": "60 - 89 mmHg"
+    },
+    {
+     "letter": "D",
+     "text": "90 - 139 mmHg"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 3,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "In this picture, which of the following arteries does the nurse assess?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Aortic"
+    },
+    {
+     "letter": "B",
+     "text": "Brachial"
+    },
+    {
+     "letter": "C",
+     "text": "Popliteal"
+    },
+    {
+     "letter": "D",
+     "text": "Carotid"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 4,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "Which of the following techniques represent the act of touching a patient in a therapeutic manner to elicit specific information?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Inspection"
+    },
+    {
+     "letter": "B",
+     "text": "Palpation"
+    },
+    {
+     "letter": "C",
+     "text": "Percussion"
+    },
+    {
+     "letter": "D",
+     "text": "Auscultation"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 5,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "A 43-year-old man goes to the hospital for a routine health status check. Which sound is normally heard during percussing the liver and the spleen?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dull"
+    },
+    {
+     "letter": "B",
+     "text": "Flat"
+    },
+    {
+     "letter": "C",
+     "text": "Tympanic"
+    },
+    {
+     "letter": "D",
+     "text": "Resonant"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 6,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "In the mnemonic \"CRAMPS\", what does the letter \"P\" stand for?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pain"
+    },
+    {
+     "letter": "B",
+     "text": "Paradoxical chest movement"
+    },
+    {
+     "letter": "C",
+     "text": "Presence of any masses"
+    },
+    {
+     "letter": "D",
+     "text": "Position of the mediastinum"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 7,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "Which of the following heart sounds is produced at the end of the ventricular contraction?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "S1"
+    },
+    {
+     "letter": "B",
+     "text": "S2"
+    },
+    {
+     "letter": "C",
+     "text": "S3"
+    },
+    {
+     "letter": "D",
+     "text": "S4"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 8,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "What does the nurse assess when asking the patient to say \"99\" in English?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Crepitus"
+    },
+    {
+     "letter": "B",
+     "text": "Tenderness"
+    },
+    {
+     "letter": "C",
+     "text": "Surface masses"
+    },
+    {
+     "letter": "D",
+     "text": "Tactile vocal fremitus"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 9,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "Which of the following techniques is used to locate cardiac borders?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Inspection"
+    },
+    {
+     "letter": "B",
+     "text": "Palpation"
+    },
+    {
+     "letter": "C",
+     "text": "Percussion"
+    },
+    {
+     "letter": "D",
+     "text": "Auscultation"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 10,
+   "paper": 5,
+   "type": "mcq",
+   "q_en": "What is the normal sound heard during percussion of the patient's bladder?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dull"
+    },
+    {
+     "letter": "B",
+     "text": "Tympany"
+    },
+    {
+     "letter": "C",
+     "text": "Resonance"
+    },
+    {
+     "letter": "D",
+     "text": "Hyper resonance"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 11,
+   "paper": 5,
+   "type": "tf",
+   "q_en": "Percussion is a method of tapping body parts to produce sound waves.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 12,
+   "paper": 5,
+   "type": "tf",
+   "q_en": "The nurse should gently palpate only one carotid artery at a time.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 13,
+   "paper": 5,
+   "type": "tf",
+   "q_en": "The characteristics of Kussmaul's respiration are rapid and deep breathing patterns.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 14,
+   "paper": 5,
+   "type": "tf",
+   "q_en": "An empty bladder is normally tender and not palpable.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  }
+ ]
+}

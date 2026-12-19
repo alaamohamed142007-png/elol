@@ -1,0 +1,744 @@
+{
+ "paper": {
+  "n": 6,
+  "title_en": "Final 2025",
+  "title_ar": "فاينل 2025",
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "slug": "final-2025",
+  "count": 35
+ },
+ "questions": [
+  {
+   "n": 1,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following sound is normally heard during percussion of the patient's bladder?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dull sound"
+    },
+    {
+     "letter": "B",
+     "text": "Tympany sound"
+    },
+    {
+     "letter": "C",
+     "text": "Resonance sound"
+    },
+    {
+     "letter": "D",
+     "text": "Hyper resonance sound"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 2,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "The nurse assesses the skin for erythema. Which of the following does the nurse notice?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The area for warmth"
+    },
+    {
+     "letter": "B",
+     "text": "The area for rashes"
+    },
+    {
+     "letter": "C",
+     "text": "The area for purple"
+    },
+    {
+     "letter": "D",
+     "text": "The area for vesicles"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 3,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "What does this picture refer to?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Palpation of the pericardium"
+    },
+    {
+     "letter": "B",
+     "text": "Palpation for tenderness"
+    },
+    {
+     "letter": "C",
+     "text": "Palpation of apical pulse"
+    },
+    {
+     "letter": "D",
+     "text": "Percussion of the heart"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 4,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "What is the purpose of this technique?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Assess spleen enlargement"
+    },
+    {
+     "letter": "B",
+     "text": "Assess spleen tenderness"
+    },
+    {
+     "letter": "C",
+     "text": "Assess kidney enlargement"
+    },
+    {
+     "letter": "D",
+     "text": "Assess kidney tenderness"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 5,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following assessment techniques would the nurse perform during left kidney palpation?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Place your right hand behind the patient's left flank."
+    },
+    {
+     "letter": "B",
+     "text": "Press down with your right hand over the area of the left kidney."
+    },
+    {
+     "letter": "C",
+     "text": "Begin at the symphysis pubis and move upward."
+    },
+    {
+     "letter": "D",
+     "text": "Press up with the left hand on the patient's abdomen."
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 6,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following findings is considered normal during the abdominal examination?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Presence of bruit in the femoral area"
+    },
+    {
+     "letter": "B",
+     "text": "Hearing a dull sound over the spleen during percussion"
+    },
+    {
+     "letter": "C",
+     "text": "Hearing a resonant sound over the liver during percussion"
+    },
+    {
+     "letter": "D",
+     "text": "Palpable spleen between the 9-11 ribs in the left mid-axillary line"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 7,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following positions is recommended during palpation of the patient's kidney?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Supine position"
+    },
+    {
+     "letter": "B",
+     "text": "Sitting position"
+    },
+    {
+     "letter": "C",
+     "text": "Left lateral position"
+    },
+    {
+     "letter": "D",
+     "text": "Right lateral position"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 8,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "To assess the skin, hair, and nails, which of the following techniques does the nurse use?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Inspection and percussion"
+    },
+    {
+     "letter": "B",
+     "text": "Inspection and palpation"
+    },
+    {
+     "letter": "C",
+     "text": "Palpation and auscultation"
+    },
+    {
+     "letter": "D",
+     "text": "Palpation only"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 9,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following signs does the nurse observe during the inspection of the patient's abdomen?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Liver span"
+    },
+    {
+     "letter": "B",
+     "text": "Bowel sound"
+    },
+    {
+     "letter": "C",
+     "text": "Abdominal symmetry"
+    },
+    {
+     "letter": "D",
+     "text": "Tenderness and tense area"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 10,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following parameters does the nurse assess during the patient's abdominal percussion?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Liver span"
+    },
+    {
+     "letter": "B",
+     "text": "Bowel sound"
+    },
+    {
+     "letter": "C",
+     "text": "Abdominal symmetry"
+    },
+    {
+     "letter": "D",
+     "text": "Muscle resistance and tenderness"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 11,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following should the nurse observe during a renal assessment?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Aortic pulsations"
+    },
+    {
+     "letter": "B",
+     "text": "shape of the abdomen"
+    },
+    {
+     "letter": "C",
+     "text": "contour of the abdomen"
+    },
+    {
+     "letter": "D",
+     "text": "Tongue and mucous membranes"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 12,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following ribs should the nurse begin during kidney percussion?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "9th ribs on the costovertebral angle"
+    },
+    {
+     "letter": "B",
+     "text": "10th ribs on a costovertebral angle"
+    },
+    {
+     "letter": "C",
+     "text": "11th ribs on a costovertebral angle"
+    },
+    {
+     "letter": "D",
+     "text": "12th ribs on a costovertebral angle"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 13,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "During auscultation for patients with renal artery stenosis. Which of the following sounds would be expected to be heard?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bruits sound"
+    },
+    {
+     "letter": "B",
+     "text": "Third heart sound"
+    },
+    {
+     "letter": "C",
+     "text": "Fourth heart sound"
+    },
+    {
+     "letter": "D",
+     "text": "First and second heart sound"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 14,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "While assessing the patient's skin, the nurse found rough and dry skin. Which of the following history does the nurse suspect?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hyperthyroidism"
+    },
+    {
+     "letter": "B",
+     "text": "Psoriasis"
+    },
+    {
+     "letter": "C",
+     "text": "Hypertension"
+    },
+    {
+     "letter": "D",
+     "text": "Cushing's syndrome"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 15,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "During percussion of the patient's bladder, the nurse heard a dull sound. What does this sound indicate?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dysuria"
+    },
+    {
+     "letter": "B",
+     "text": "Nocturia"
+    },
+    {
+     "letter": "C",
+     "text": "Retained urine"
+    },
+    {
+     "letter": "D",
+     "text": "Urinary incontinence"
+    }
+   ],
+   "answer": "C"
+  },
+  {
+   "n": 16,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Select the proper sequence of abdominal examination.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A,B,C,D"
+    },
+    {
+     "letter": "B",
+     "text": "B,A,C,D"
+    },
+    {
+     "letter": "C",
+     "text": "D,C,A,B"
+    },
+    {
+     "letter": "D",
+     "text": "A,D,C,B"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 17,
+   "paper": 6,
+   "type": "mcq",
+   "q_en": "Which of the following is the proper sequence for assessing jugular vein distention?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "B,A,C,D"
+    },
+    {
+     "letter": "B",
+     "text": "A,B,C,D"
+    },
+    {
+     "letter": "C",
+     "text": "D,C,A,B"
+    },
+    {
+     "letter": "D",
+     "text": "D,B,A,C"
+    }
+   ],
+   "answer": "D"
+  },
+  {
+   "n": 18,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "S1 is the first heart sound that is best heard at the base of the heart.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 19,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Inspection, percussion, auscultation, and palpation are the proper sequence of abdominal examination.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 20,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "During spleen percussion, we begin posterior to the left mid-axillary line, moving upward from the 11th to the 9th rib.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 21,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Hyper-resonant sound during percussion over the lung may indicates pneumothorax.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 22,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "When assessing jugular vein distention (JVD) in a patient in the upright position, the jugular vein should be distended.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 23,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Specific inspection involves systematic assessment from head to toe.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 24,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Poor skin turgor is indicated when the skin returns slowly over 30 seconds to its original position.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 25,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Macules and papules are examples of fluid-filled lesions.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 26,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Kussmaul's respiration is an abnormal respiratory pattern that is characterized by rapid and deep breathing.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 27,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "The nurse should assess both carotid arteries at the same time.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 28,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Areas of excessive hair growth indicate a hormone Imbalance.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 29,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "A tympany is the expected sound when percussing over the intestine.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 30,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "The bell of the stethoscope is used to auscultate carotid arteries.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 31,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "The second heart sound (S2) is heard at the time of closure of the Aortic and Pulmonic valves.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 32,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "The appearance of the nails can be a critical indicator of systemic illness.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 33,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "Warm skin indicates impaired circulation or shock, while cool skin indicates normal circulation.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  },
+  {
+   "n": 34,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "The nurse can observe jaundice by inspecting the yellow color of sclera and hard palate in the natural lights.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "A"
+  },
+  {
+   "n": 35,
+   "paper": 6,
+   "type": "tf",
+   "q_en": "During heart sound auscultation, both S1 and S4 may be considered normal.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "True"
+    },
+    {
+     "letter": "B",
+     "text": "False"
+    }
+   ],
+   "answer": "B"
+  }
+ ]
+}
