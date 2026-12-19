@@ -324,16 +324,25 @@ ${c.sections.map((s) => sectionCard(s, c.slots, { depth, courseId: 'health-asses
 
     <h2 class="cy-sec-title">آخر المادة <small>ملاحظات وبنك أسئلة وتصويت</small></h2>
     <ul class="cy-sections">
-${c.finals.map((f) => `      <li class="cy-sec">
+${c.finals.map((f) => {
+      const href = f.file ? rel(depth) + 'c/health-assessment-clinical/' + (f.dir || 'finals') + '/' + f.file : null;
+      return `      <li class="cy-sec">
         <div class="cy-sec-head">
           <span class="cy-sec-n" aria-hidden="true">${esc(f.n)}</span>
           <span class="cy-sec-t">
             <span class="cy-sec-ar">${esc(f.ar)}</span>
             <span class="cy-sec-en" dir="ltr">${esc(f.en)}</span>
           </span>
-          <span class="cy-state">لسه</span>
-        </div>
-      </li>`).join('\n')}
+          <span class="cy-state${href ? ' is-live' : ''}">${href ? 'جاهز' : 'لسه'}</span>
+        </div>${href ? `
+        <ul class="cy-slots">
+          <li><a class="cy-slot is-on" href="${esc(href)}">
+            <span class="cy-slot-k">${esc(f.label || f.ar)}</span>
+            <span class="cy-slot-s">افتح</span>
+          </a></li>
+        </ul>` : ''}
+      </li>`;
+    }).join('\n')}
     </ul>
 
 ${bankBlock(c, { depth, courseId: 'health-assessment-clinical' })}

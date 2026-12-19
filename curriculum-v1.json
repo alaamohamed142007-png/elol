@@ -345,7 +345,10 @@
         {
           "n": "٢",
           "ar": "بنك الأسئلة النهائي",
-          "en": "Final Bank"
+          "en": "Final Bank",
+          "file": "final-bank.pdf",
+          "dir": "finals",
+          "label": "بنك أسئلة Health Assessment كامل — 7 أوراق"
         },
         {
           "n": "٣",
