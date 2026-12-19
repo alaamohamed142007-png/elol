@@ -5,7 +5,6 @@
   'use strict';
 
   var APK = 'https://github.com/alaamohamed142007-png/elol/releases/download/android-1.0.0/elol-nursing-1.0.0.apk';
-  var done = false;
 
   function style() {
     if (document.getElementById('elol-apk-style')) return;
@@ -58,7 +57,7 @@
   }
 
   function place() {
-    if (done || document.querySelector('.elol-apk')) return;
+    if (document.querySelector('.elol-apk')) return;
     /* تحت هيدر الصفحة على طول: بعد اللوجو والاسم، قبل أول كارت */
     var brand = document.querySelector('.ll-brand');
     var card = document.querySelector('.ll-open .shim-card');
@@ -66,20 +65,16 @@
     if (!anchor || !anchor.parentNode) return;
     style();
     anchor.parentNode.insertBefore(build(), anchor.nextSibling);
-    done = true;
   }
 
-  /* المحتوى بيتبني على مراحل، فبنحاول كذا مرة وبعد كده نراقب التغييرات */
-  var tries = 0;
-  var timer = setInterval(function () {
-    tries++;
-    place();
-    if (done || tries > 60) clearInterval(timer);
-  }, 400);
-
+  /* المحتوى بيتبني على مراحل وبيعيد رسم نفسه (مثلاً لما الصفحة تحوّل
+     من /elol/ لـ ?year=)، فأي مدخل بنحطه ممكن يتمسح في إعادة الرسم.
+     فبدل ما نسيبها مرة واحدة، بنراجع باستمرار ونرجّعه في مكانه لو اختفى. */
+  place();
+  setInterval(place, 500);
   if (window.MutationObserver) {
     try {
-      new MutationObserver(function () { place(); }).observe(document.body, { childList: true, subtree: true });
+      new MutationObserver(place).observe(document.body, { childList: true, subtree: true });
     } catch (e) {}
   }
 })();
