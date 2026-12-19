@@ -257,4 +257,222 @@
       .ll-fallback .ll-tag{color:var(--ds-ink-2,#6f675d)}
       .ll-intro-field input{box-sizing:border-box}
       .ll-gate-about{margin:5px 0 0;color:#fffdf7;font-size:13px;line-height:1.45;text-shadow:0 1px 8px #000}
+      .ll-gate-about strong{display:block;font-size:15px;font-weight:700}
+      .ll-h1-desc{font-size:.62em;font-weight:600;color:var(--ds-ink-2,#6f675d);white-space:nowrap}
+      .ll-fallback .ll-seo-list li{background:var(--ds-raised,#faf4ea);border-color:var(--ds-hairline,#e2d7c6)}
+      .ll-fallback .ll-seo-list b{color:var(--ll-teal-dark,#2f6a56)}
+      .ll-fallback .ll-seo-list span{color:var(--ds-ink-2,#6f675d)}
+      .ll-seo-list a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+      .ll-seo-list a small{font-size:.83em;display:inline-block;margin-inline-start:.28em}
+      .ll-fallback .ll-static-en{font-size:11.5px;letter-spacing:.02em;color:var(--ds-ink-4,#9a9186);text-align:start}
+      .ll-static-contact a{color:var(--ll-teal-dark,#2f6a56);font-weight:700;text-decoration:underline;text-underline-offset:.2em}
 
+      /* --- offline support + video download (2026-12-17) --- */
+      .elol-net-chip{position:fixed;inset-inline-start:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:80;display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid var(--ds-hairline,#e2d7c6);border-radius:999px;background:var(--ds-raised,#faf4ea);color:var(--ds-ink-2,#6f675d);font-family:var(--ds-font-text,"Cairo",-apple-system,Arial,sans-serif);font-size:12px;font-weight:600;line-height:1.4;box-shadow:0 2px 10px #33302b14;pointer-events:none}
+      .elol-net-chip[hidden]{display:none}
+      .elol-net-dot{width:7px;height:7px;border-radius:50%;background:var(--ll-rose,#b06a80);flex:none}
+      .elol-net-toast{position:fixed;inset-inline:14px;bottom:calc(58px + env(safe-area-inset-bottom));z-index:90;margin:0 auto;max-width:420px;padding:11px 14px;border:1px solid #e2d7c8;border-radius:14px;background:#fbf1e7;color:#8f5f45;font-family:var(--ds-font-text,"Cairo",-apple-system,Arial,sans-serif);font-size:13px;font-weight:600;line-height:1.7;text-align:center;box-shadow:0 8px 24px #33302b24}
+      .elol-net-toast[hidden]{display:none}
+      video.ll-video,video.ll-big-video{-webkit-touch-callout:none}
+      .elol-lecture-page{display:inline-flex;align-items:center;gap:5px;margin-block:8px 0;padding:6px 12px;border:1px solid var(--ds-hairline,#e2d7c6);border-radius:999px;background:#faf4ea;color:var(--ll-teal-dark,#2f6a56);font-family:var(--ds-font-text,"Cairo",Arial,sans-serif);font-size:12.5px;font-weight:700;line-height:1.4;text-decoration:none}
+      .elol-lecture-page:active{background:#e9f2ec}
+    </style>
+    <script>
+      /* امسح إعداد وضع المذاكرة القديم، فهو لم يعد مستخدمًا. */
+      try { localStorage.removeItem('elol-study-v1'); } catch (e) {}
+      try { localStorage.removeItem('ll-visitor-v1'); } catch (e) {}
+      window.addEventListener('pageshow', function (event) { if (event.persisted) window.location.reload(); });
+      document.documentElement.classList.remove('ll-big', 'll-night');
+    </script>
+    <style id="elol-logo">
+      /* لوجو إلول: علامة نبض بالقلب تحت الاسم، وبس. */
+      .ll-name-wrap{margin:0;font:inherit;font-weight:inherit}
+      .ll-name-wrap .ll-tag{display:block}
+      .ll-heart{display:none}
+      .ll-name,.ll-intro-name{display:inline-block}
+      .ll-name::after,.ll-intro-name::after{
+        content:"";display:block;width:calc(100% - .3em);height:.46em;margin-top:.14em;
+        background-repeat:no-repeat;background-position:center;background-size:100% 100%;
+        background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 20' preserveAspectRatio='none'%3E%3Cpath d='M150 12h-34l-7-9-9 17-8-12-5 4h-62' fill='none' stroke='%23b06a80' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 21c-7.2-5-10-8.4-10-12.2C2 5.9 4.3 3.6 7.3 3.6c1.9 0 3.6 1.1 4.7 2.9 1.1-1.8 2.8-2.9 4.7-2.9 3 0 5.3 2.3 5.3 5.2 0 3.8-2.8 7.2-10 12.2z' fill='%23b06a80' transform='translate(2,0) scale(0.86)'/%3E%3C/svg%3E");
+      }
+      .ll-intro-name::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 20' preserveAspectRatio='none'%3E%3Cpath d='M150 12h-34l-7-9-9 17-8-12-5 4h-62' fill='none' stroke='%23edb3c6' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 21c-7.2-5-10-8.4-10-12.2C2 5.9 4.3 3.6 7.3 3.6c1.9 0 3.6 1.1 4.7 2.9 1.1-1.8 2.8-2.9 4.7-2.9 3 0 5.3 2.3 5.3 5.2 0 3.8-2.8 7.2-10 12.2z' fill='%23edb3c6' transform='translate(2,0) scale(0.86)'/%3E%3C/svg%3E")}
+    </style>
+  </head>
+  <body>
+    <noscript><p style="padding:20px;text-align:center">شغّل جافاسكريبت في المتصفح عشان تقدر تدخل باسمك.</p></noscript>
+    <div id="root">
+      <div class="ll-fallback">
+        <div class="ll-brand">
+          <img class="ll-avatar" src="./assets/avatar-4-6e710b3a.jpg" alt="اللول ملخصات تمريض" width="104" height="104" />
+          <div class="ll-who">
+            <h1 class="ll-name" aria-label="اللول ملخصات تمريض | ELOL Nursing">اللول ملخصات تمريض <span class="ll-heart" aria-hidden="true">♥</span><span class="ll-h1-desc"> | ELOL Nursing</span></h1>
+          </div>
+        </div>
+        <h2>أولى تخصص وتانية تخصص بملفات PDF وفيديوهات</h2>
+        <p>الموقع فيه سنتين: أولى تخصصي وثانية تخصصي. لكل مادة ملفات مذاكرة PDF وفيديوهات وأسئلة و«اختبر نفسك»، والصفحة بتشتغل على الموبايل، وبتحفظ آخر حاجة وقفت عندها. مجاني، والدخول بالاسم بس. السنين هنا: <a href="./y/">أولى تخصصي وثانية تخصصي</a>.</p>
+        <p>وفي ثانية تخصصي، محاضرات التمريض العملي كلها في التوليد والنساء ورعاية المولود: تقييم ما قبل الولادة، تقييم الوذمة، تحليل البول، البارتوجرام، سلفات الماغنسيوم، الأوكسيتوسين، العناية بالعجان، العناية بالثدي، المنعكسات الوترية، رعاية المولود الفورية، تدليك الرحم، والراوندات العملية الخمسة.</p>
+        <p>وكل محاضرة ليها صفحة لوحدها فيها الخلاصة وخطوات المحاضرة بالترتيب وامتحان سريع، غير ملف الـ PDF وفيديو الشرح. اختار المحاضرة من الفهرس اللي تحت.</p>
+        <p>اللول ملخصات تمريض (ELOL Nursing). ولو بتدور على ايلول، ده نفس الموقع.</p>
+        <p class="ll-static-contact">للتواصل مع صاحب الموقع على واتساب: <a href="https://wa.me/201551217310?s=t" rel="noopener">كلمني على واتساب</a></p>
+        <h2>فهرس محاضرات ثانية تخصصي</h2>
+        <ul class="ll-seo-list">
+        <li>
+          <b><a href="./l/01-antenatal-assessment/">01 · تقييم ما قبل الولادة</a></b>
+          <span>التاريخ المرضي، الفحص البدني والفحص البطني، وسماع نبض قلب الجنين.</span>
+          <span class="ll-static-en" dir="ltr">Antenatal Assessment · 14:32 · <a href="./pdf/01.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/02-pitting-edema/">02 · تقييم الوذمة</a></b>
+          <span>الفرق بين الوذمة الانطباعية وغير الانطباعية، الأسباب، خطوات التقييم، والدرجات من +1 لـ +4.</span>
+          <span class="ll-static-en" dir="ltr">Pitting Edema · 7:38 · <a href="./pdf/02.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/03-urine-analysis/">03 · تحليل البول</a></b>
+          <span>دواعي تحليل البول، طريقة الشريط، الخطوات، وتفسير النتيجة.</span>
+          <span class="ll-static-en" dir="ltr">Urine Analysis · 9:38 · <a href="./pdf/03.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/04-partograph/">04 · البارتوجرام</a></b>
+          <span>التعريف والأهداف والأجزاء الخمسة، خطوط التنبيه والعمل، وإدارة الولادة.</span>
+          <span class="ll-static-en" dir="ltr">Partograph · 18:43 · <a href="./pdf/04.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/05-magnesium-sulfate/">05 · سلفات الماغنسيوم</a></b>
+          <span>الاستخدامات، طريقة العمل، موانع الاستخدام، خطوات الإعطاء، والمراقبة وعلامات التسمم.</span>
+          <span class="ll-static-en" dir="ltr">Magnesium Sulfate · 16:24 · <a href="./pdf/05.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/06-oxytocin/">06 · الأوكسيتوسين</a></b>
+          <span>الدواعي والموانع، التحضير، خطوات التسريب، وفرط تحفيز الرحم.</span>
+          <span class="ll-static-en" dir="ltr">Oxytocin · 12:36 · <a href="./pdf/06.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/07-perineal-care/">07 · العناية بالعجان</a></b>
+          <span>التعريف والأهداف والدواعي والأدوات وخطوات العناية، وأنواع النفاس.</span>
+          <span class="ll-static-en" dir="ltr">Perineal Care · 12:12 · <a href="./pdf/07.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/08-breast-care/">08 · العناية بالثدي</a></b>
+          <span>التشريح، الأهداف، الأدوات، التحضير، خطوات العناية، والاحتقان.</span>
+          <span class="ll-static-en" dir="ltr">Breast Care · 11:06 · <a href="./pdf/08.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/09-deep-tendon-reflexes/">09 · المنعكسات الوترية</a></b>
+          <span>التعريف والأنواع والأدوات، طريقة القياس، الدرجات من 0 لـ 4+، والكلونس.</span>
+          <span class="ll-static-en" dir="ltr">Deep Tendon Reflexes (DTR) · 10:49 · <a href="./pdf/09.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/10-immediate-care-of-the-newborn/">10 · رعاية المولود الفورية</a></b>
+          <span>الأهداف الستة، الأدوات، التحضير، وخطوات رعاية المولود بعد الولادة مباشرة.</span>
+          <span class="ll-static-en" dir="ltr">Immediate Care of the Newborn · 14:24 · <a href="./pdf/10.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/11-uterine-massage/">11 · تدليك الرحم</a></b>
+          <span>التعريف والأهداف والانطمار الرحمي والأدوات والتحضير وخطوات التدليك.</span>
+          <span class="ll-static-en" dir="ltr">Uterine Massage · 11:26 · <a href="./pdf/11.pdf">PDF</a></span>
+        </li>
+        <li>
+          <b><a href="./l/12-practical-rounds/">12 · الراوندات العملية الخمسة</a></b>
+          <span>راوند ما قبل الولادة، بعد الولادة، عالي الخطورة، تنظيم الأسرة، والولادة.</span>
+          <span class="ll-static-en" dir="ltr">The Five Practical Rounds · 27:15 · <a href="./pdf/12.pdf">PDF</a></span>
+        </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="./extras-v2.js" defer></script>
+    <script src="./curriculum-v1.js" defer></script>
+    <script src="./mistakes-v1.js" defer></script>
+    <script src="./lecture-pages-v1.js" defer></script>
+    <script src="./quran.js" defer></script>
+    <script src="./extras-v5-review-v2.js" defer></script>
+    <script src="./extras-v6.js" defer></script>
+    <script src="./extras-v8.js" defer></script>
+    <script src="./extras-v9.js" defer></script>
+    <script src="./extras-v10.js" defer></script>
+    <script>
+      /* offline support + video download (added 2026-12-17) */
+      (function () {
+        'use strict';
+
+        function isOnline() {
+          return !('onLine' in navigator) || navigator.onLine !== false;
+        }
+
+        /* --- service worker: shell precached, PDFs cached as they are opened --- */
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker
+              .register('./sw.js', { scope: './', updateViaCache: 'none' })
+              .then(function (reg) { try { reg.update(); } catch (e) {} })
+              .catch(function () {});
+          });
+        }
+
+        /* --- small offline chip + video toast --- */
+        var chip = null, toast = null, toastTimer = 0;
+        function buildUI() {
+          if (chip || !document.body) return;
+          chip = document.createElement('div');
+          chip.className = 'elol-net-chip';
+          chip.setAttribute('role', 'status');
+          var dot = document.createElement('span');
+          dot.className = 'elol-net-dot';
+          dot.setAttribute('aria-hidden', 'true');
+          var txt = document.createElement('span');
+          txt.textContent = 'أوفلاين · الملخصات شغالة، الفيديوهات لأ';
+          chip.appendChild(dot);
+          chip.appendChild(txt);
+          document.body.appendChild(chip);
+
+          toast = document.createElement('div');
+          toast.className = 'elol-net-toast';
+          toast.setAttribute('role', 'status');
+          toast.setAttribute('aria-live', 'polite');
+          toast.hidden = true;
+          document.body.appendChild(toast);
+          paint();
+        }
+        function paint() { if (chip) chip.hidden = isOnline(); }
+        function say(msg) {
+          buildUI();
+          if (!toast) return;
+          toast.textContent = msg;
+          toast.hidden = false;
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () { toast.hidden = true; }, 4500);
+        }
+        var VIDEO_MSG = 'الفيديو محتاج نت. الملخصات والامتحانات شغالة عادي أوفلاين.';
+
+        /* --- video tapped with no connection --- */
+        var HARD = 'video';
+        var SOFT = '.ll-poster, .ll-play, .ll-expand';
+        document.addEventListener('click', function (e) {
+          var t = e.target;
+          if (!t || t.nodeType !== 1 || isOnline()) return;
+          var hard = t.closest ? t.closest(HARD) : null;
+          if (hard) {
+            e.preventDefault();
+            e.stopPropagation();
+            say(VIDEO_MSG);
+            return;
+          }
+          if (t.closest && t.closest(SOFT)) say(VIDEO_MSG);
+        }, true);
+        document.addEventListener('error', function (e) {
+          var t = e.target;
+          if (t && t.tagName === 'VIDEO' && !isOnline()) say(VIDEO_MSG);
+        }, true);
+        window.addEventListener('online', paint);
+        window.addEventListener('offline', function () { buildUI(); paint(); });
+
+        function boot() { buildUI(); }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', boot);
+        } else {
+          boot();
+        }
+      })();
+    </script>
+  </body>
+</html>
