@@ -273,7 +273,13 @@
             "تصويت"
           ],
           "slug": "03-cardiovascular-system",
-          "files": {}
+          "files": {
+            "summary": true,
+            "video": true,
+            "questions": true,
+            "selftest": true,
+            "audio": true
+          }
         },
         {
           "n": "٤",
@@ -284,7 +290,11 @@
             "تصويت"
           ],
           "slug": "04-git-assessment",
-          "files": {}
+          "files": {
+            "summary": true,
+            "video": true,
+            "audio": true
+          }
         },
         {
           "n": "٥",
@@ -296,7 +306,11 @@
             "تصويت"
           ],
           "slug": "05-renal-system",
-          "files": {}
+          "files": {
+            "summary": true,
+            "video": true,
+            "audio": true
+          }
         },
         {
           "n": "٦",
@@ -308,7 +322,11 @@
             "تصويت"
           ],
           "slug": "06-integumentary-system",
-          "files": {}
+          "files": {
+            "summary": true,
+            "video": true,
+            "audio": true
+          }
         }
       ],
       "finals": [
