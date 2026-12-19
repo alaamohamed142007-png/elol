@@ -78,6 +78,15 @@
   color: #33302b;
 }
 
+.ll-a2hs-dl {
+  display: inline-block;
+  margin-block-start: 3px;
+  color: #2f6a56;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px dotted #b06a80;
+}
+
 .ll-a2hs-go {
   flex: none;
   min-height: 34px;

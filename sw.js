@@ -2,7 +2,7 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v42';
+const VERSION = 'v43';
 const SHELL = 'elol-shell-' + VERSION;
 // Keep existing offline downloads; only the shell changed.
 const RUNTIME = 'elol-runtime-v14';

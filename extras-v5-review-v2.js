@@ -8,6 +8,7 @@
   var SHORT_LABEL = 'is.gd/elolnursing';
   var FIRST_LINE = '١٢ محاضرة تمريض عملي · مجاني · الدخول بالاسم بس';
   var A2HS_KEY = 'll-a2hs-v1';
+  var APK_URL = 'https://github.com/alaamohamed142007-png/elol/releases/download/android-1.0.0/elol-nursing-1.0.0.apk';
   var A2HS_SHOWN = 'll-a2hs-shown-v1';
 
   /* ---------- 1) السطر الواضح في أول شاشة ---------- */
@@ -145,6 +146,15 @@
       : 'يفتح بضغطة واحدة زي أي تطبيق، من غير ما تدور على اللينك.';
     tx.appendChild(b);
     tx.appendChild(s);
+
+    /* ملف التطبيق لمستخدمي أندرويد: نفس الشريط، وواضح إنه أندرويد بس */
+    var dl = document.createElement('a');
+    dl.className = 'll-a2hs-dl';
+    dl.href = APK_URL;
+    dl.setAttribute('download', 'elol-nursing-1.0.0.apk');
+    dl.setAttribute('rel', 'noopener');
+    dl.textContent = 'نزّل التطبيق · أندرويد';
+    tx.appendChild(dl);
 
     var go = document.createElement('button');
     go.type = 'button';
