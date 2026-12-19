@@ -278,23 +278,11 @@ ${c.finals.map((f) => `      <li class="cy-sec">
       </li>`).join('\n')}
     </ul>
 
-    <h2 class="cy-sec-title">محطات الامتحان العملي <small>${count(c.stations.length, 'محطة', 'محطات')}</small></h2>
-    <ul class="cy-stations">
-${c.stations.map((s) => `      <li class="cy-station">
-        <span class="cy-station-n" aria-hidden="true">${esc(s.n)}</span>
-        <span class="cy-station-t">
-          <span class="cy-station-ar">${esc(s.ar)}</span>
-          <span class="cy-station-en" dir="ltr">${esc(s.en)}</span>
-        </span>
-        <span class="cy-state">لسه</span>
-      </li>`).join('\n')}
-    </ul>
-
     <a class="cy-back" href="${esc(rel(depth) + 'y/spec-1/')}">→ كل مواد أولى تخصصي</a>`;
   write(c.url + 'index.html', head({
     depth, path: c.url,
-    title: `${c.title} — ٦ أقسام و١٠ محطات | اللول ملخصات تمريض`,
-    desc: `${c.title} (${c.en}): ٦ أقسام — ${c.sections.map((s) => s.en).join('، ')} — و١٠ محطات للامتحان العملي. الصفحة جاهزة وخانات المحتوى بتتفتح أول ما ينزل.`,
+    title: `${c.title} — ٦ أقسام | اللول ملخصات تمريض`,
+    desc: `${c.title} (${c.en}): ٦ أقسام — ${c.sections.map((s) => s.en).join('، ')}. لكل قسم ملخص وفيديو وأسئلة واختبر نفسك وتسجيل صوتي.`,
     crumb: [
       { name: 'السنين', url: rel(depth) + 'y/' },
       { name: 'أولى تخصصي', url: rel(depth) + 'y/spec-1/' },
