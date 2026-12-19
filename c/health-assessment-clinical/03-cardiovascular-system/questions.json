@@ -1,240 +1,240 @@
 {
- "section": {
-  "year": "أولى تخصصي",
-  "course": "Health Assessment (Clinical)",
-  "n": 3,
-  "slug": "03-cardiovascular-system",
-  "title_ar": "تقييم القلب والأوعية",
-  "title_en": "Cardiovascular System"
- },
- "questions": [
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "The nurse auscultates the heart of a hypertensive patient. Which sound would the nurse expect to hear?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "S4 is common in hypertension and aortic stenosis.",
-   "options": [
+  "section": {
+    "year": "أولى تخصصي",
+    "course": "Health Assessment (Clinical)",
+    "n": 3,
+    "slug": "03-cardiovascular-system",
+    "title_ar": "تقييم القلب والأوعية",
+    "title_en": "Cardiovascular System"
+  },
+  "questions": [
     {
-     "letter": "A",
-     "en": "First heart sound",
-     "ar": "الصوت الأول",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "The nurse auscultates the heart of a hypertensive patient. Which sound would the nurse expect to hear?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "mcq",
+      "why": "S4 is common in hypertension and aortic stenosis.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "First heart sound",
+          "ar": "الصوت الأول",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Second heart sound",
+          "ar": "الصوت التاني",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Third heart sound",
+          "ar": "الصوت التالت",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Fourth heart sound",
+          "ar": "الصوت الرابع",
+          "correct": true
+        }
+      ]
     },
     {
-     "letter": "B",
-     "en": "Second heart sound",
-     "ar": "الصوت التاني",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which position is recommended to assess the patient's jugular vein?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "mcq",
+      "why": "Jugular vein distention is assessed with the head of the bed at 30 to 45 degrees, which is semi-Fowler.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Sitting position",
+          "ar": "جالس",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Semi-fowler's position",
+          "ar": "نصف جالس",
+          "correct": true
+        },
+        {
+          "letter": "C",
+          "en": "Supine position",
+          "ar": "نايم على ضهره",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Recumbent position",
+          "ar": "مستلقي",
+          "correct": false
+        }
+      ]
     },
     {
-     "letter": "C",
-     "en": "Third heart sound",
-     "ar": "الصوت التالت",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which cardiac valve is located at the second intercostal space right to the sternum?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "mcq",
+      "why": "The aortic area is the second intercostal space right to the sternum.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Aortic area",
+          "ar": "المنطقة الأبهري",
+          "correct": true
+        },
+        {
+          "letter": "B",
+          "en": "Tricuspid area",
+          "ar": "المنطقة الثلاثي الشرف",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Mitral area",
+          "ar": "المنطقة المترالي",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Pulmonic area",
+          "ar": "المنطقة الرئوي",
+          "correct": false
+        }
+      ]
     },
     {
-     "letter": "D",
-     "en": "Fourth heart sound",
-     "ar": "الصوت الرابع",
-     "correct": true
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which of the following sites indicates the aortic area?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "mcq",
+      "why": "Same site: second intercostal space right to the sternum.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Second intercostal space left to the sternum",
+          "ar": "",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Fourth intercostal space left to the sternum",
+          "ar": "",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Second intercostal space right to the sternum",
+          "ar": "",
+          "correct": true
+        },
+        {
+          "letter": "D",
+          "en": "Fourth intercostal space right to the sternum",
+          "ar": "",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which of the following signs indicates that the patient has a cardiac problem?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "mcq",
+      "why": "A third heart sound is pathological in heart failure, so it points to a cardiac problem.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Warmth of the skin",
+          "ar": "دفء الجلد",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Using of accessory muscles",
+          "ar": "استخدام العضلات المساعدة",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Hearing third heart sound",
+          "ar": "سماع الصوت التالت",
+          "correct": true
+        },
+        {
+          "letter": "D",
+          "en": "Yellowish coloration of the skin",
+          "ar": "اصفرار الجلد",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "The apical impulse should occupy only one intercostal space.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "tf",
+      "answer": "الإجابة: صح (True)"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Both carotid arteries can be palpated at the same time.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "tf",
+      "answer": "الإجابة: غلط (False)"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "S1 is louder than S2 at the apex.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "tf",
+      "answer": "الإجابة: صح (True)"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "The jugular venous pressure is measured with the patient lying flat without elevating the head of the bed.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "tf",
+      "answer": "الإجابة: غلط (False)"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Percussion of the heart is used to locate the cardiac borders.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "tf",
+      "answer": "الإجابة: صح (True)"
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "List the equipment needed for cardiovascular assessment.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "short",
+      "answer": "Answer: Light source · skin-marking pencil · stethoscope with bell and diaphragm · centimeter ruler."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "Write the four areas of heart auscultation and where each one is.",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "short",
+      "answer": "Answer: Aortic: 2nd ICS right to the sternum · Pulmonic: 2nd ICS left to the sternum · Tricuspid: 4th ICS left to the sternum · Mitral: 5th ICS on the midclavicular line."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "How do you evaluate jugular vein distention?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "short",
+      "answer": "Answer: Elevate the head of the bed 30 to 45 degrees · locate the angle of Louis · find the internal jugular vein in the sternocleidomastoid · shine a light across the neck · find the highest point of pulsation · measure it from the sternal notch with a ruler · record the finding with the angle."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "What are the three positions used for heart auscultation?",
+      "q_ar": "إيه الأوضاع التلاتة اللي بنسمّع بيها القلب؟",
+      "type": "short",
+      "answer": "Answer: Supine with the head of the bed at 30 to 45 degrees · left lateral recumbent with the bell over the apex · sitting and leaning forward with the diaphragm then the bell."
     }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which position is recommended to assess the patient's jugular vein?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Jugular vein distention is assessed with the head of the bed at 30 to 45 degrees, which is semi-Fowler.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Sitting position",
-     "ar": "جالس",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Semi-fowler's position",
-     "ar": "نصف جالس",
-     "correct": true
-    },
-    {
-     "letter": "C",
-     "en": "Supine position",
-     "ar": "نايم على ضهره",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "Recumbent position",
-     "ar": "مستلقي",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which cardiac valve is located at the second intercostal space right to the sternum?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "The aortic area is the second intercostal space right to the sternum.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Aortic area",
-     "ar": "المنطقة الأبهري",
-     "correct": true
-    },
-    {
-     "letter": "B",
-     "en": "Tricuspid area",
-     "ar": "المنطقة الثلاثي الشرف",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Mitral area",
-     "ar": "المنطقة المترالي",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "Pulmonic area",
-     "ar": "المنطقة الرئوي",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which of the following sites indicates the aortic area?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Same site: second intercostal space right to the sternum.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Second intercostal space left to the sternum",
-     "ar": "",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Fourth intercostal space left to the sternum",
-     "ar": "",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Second intercostal space right to the sternum",
-     "ar": "",
-     "correct": true
-    },
-    {
-     "letter": "D",
-     "en": "Fourth intercostal space right to the sternum",
-     "ar": "",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which of the following signs indicates that the patient has a cardiac problem?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "A third heart sound is pathological in heart failure, so it points to a cardiac problem.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Warmth of the skin",
-     "ar": "دفء الجلد",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Using of accessory muscles",
-     "ar": "استخدام العضلات المساعدة",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Hearing third heart sound",
-     "ar": "سماع الصوت التالت",
-     "correct": true
-    },
-    {
-     "letter": "D",
-     "en": "Yellowish coloration of the skin",
-     "ar": "اصفرار الجلد",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "The apical impulse should occupy only one intercostal space.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: صح (True)"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Both carotid arteries can be palpated at the same time.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: غلط (False)"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "S1 is louder than S2 at the apex.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: صح (True)"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "The jugular venous pressure is measured with the patient lying flat without elevating the head of the bed.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: غلط (False)"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Percussion of the heart is used to locate the cardiac borders.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: صح (True)"
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "List the equipment needed for cardiovascular assessment.",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Light source · skin-marking pencil · stethoscope with bell and diaphragm · centimeter ruler."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "Write the four areas of heart auscultation and where each one is.",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Aortic: 2nd ICS right to the sternum · Pulmonic: 2nd ICS left to the sternum · Tricuspid: 4th ICS left to the sternum · Mitral: 5th ICS on the midclavicular line."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "How do you evaluate jugular vein distention?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Elevate the head of the bed 30 to 45 degrees · locate the angle of Louis · find the internal jugular vein in the sternocleidomastoid · shine a light across the neck · find the highest point of pulsation · measure it from the sternal notch with a ruler · record the finding with the angle."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "What are the three positions used for heart auscultation?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Supine with the head of the bed at 30 to 45 degrees · left lateral recumbent with the bell over the apex · sitting and leaning forward with the diaphragm then the bell."
-  }
- ]
+  ]
 }

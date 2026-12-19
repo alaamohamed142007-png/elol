@@ -1,240 +1,240 @@
 {
- "section": {
-  "year": "أولى تخصصي",
-  "course": "Health Assessment (Clinical)",
-  "n": 6,
-  "slug": "06-integumentary-system",
-  "title_ar": "تقييم الجلد",
-  "title_en": "Integumentary system Assessment"
- },
- "questions": [
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "After palpating the patient's skin temperature, the nurse found a localized area of warmth. Which of the following causes this finding?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Localized warmth comes from infection, inflammation or a burn; generalized warmth comes with fever or hyperthyroidism.",
-   "options": [
+  "section": {
+    "year": "أولى تخصصي",
+    "course": "Health Assessment (Clinical)",
+    "n": 6,
+    "slug": "06-integumentary-system",
+    "title_ar": "تقييم الجلد",
+    "title_en": "Integumentary system Assessment"
+  },
+  "questions": [
     {
-     "letter": "A",
-     "en": "Burn or hyperthyroidism",
-     "ar": "حرق أو فرط نشاط الغدة",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "After palpating the patient's skin temperature, the nurse found a localized area of warmth. Which of the following causes this finding?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "mcq",
+      "why": "Localized warmth comes from infection, inflammation or a burn; generalized warmth comes with fever or hyperthyroidism.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Burn or hyperthyroidism",
+          "ar": "حرق أو فرط نشاط الغدة",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Severe burn in the entire body",
+          "ar": "حرق شديد في الجسم كله",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Systemic disease or infection",
+          "ar": "مرض جهازي أو عدوى",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Infection, inflammation, or burn",
+          "ar": "عدوى أو التهاب أو حرق",
+          "correct": true
+        }
+      ]
     },
     {
-     "letter": "B",
-     "en": "Severe burn in the entire body",
-     "ar": "حرق شديد في الجسم كله",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which of the following signs describes solid lesions?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "mcq",
+      "why": "Macules, papules and nodules are solid; vesicles and bullae are fluid filled.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Vesicles, bullae, nodules",
+          "ar": "",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Macules, papules, nodules",
+          "ar": "",
+          "correct": true
+        },
+        {
+          "letter": "C",
+          "en": "Vesicles, bullae, pustules",
+          "ar": "",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Macules, papules, vesicles",
+          "ar": "",
+          "correct": false
+        }
+      ]
     },
     {
-     "letter": "C",
-     "en": "Systemic disease or infection",
-     "ar": "مرض جهازي أو عدوى",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "During assessment, the nurse noted a yellowish discoloration of the conjunctiva. What does this sign indicate?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "mcq",
+      "why": "Yellow discoloration of the sclera and conjunctiva is jaundice.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Pallor",
+          "ar": "شحوب",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Erythema",
+          "ar": "احمرار",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Cyanosis",
+          "ar": "ازرقاق",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Jaundice",
+          "ar": "صفار",
+          "correct": true
+        }
+      ]
     },
     {
-     "letter": "D",
-     "en": "Infection, inflammation, or burn",
-     "ar": "عدوى أو التهاب أو حرق",
-     "correct": true
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which assessment finding is most useful to detect pallor in a dark-skinned patient?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "mcq",
+      "why": "Pallor in dark-skinned patients is best seen in the palms, which are lighter than the rest of the skin.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Conjunctivae",
+          "ar": "الملتحمة",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Earlobes",
+          "ar": "شحمة الودن",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Palms of the hands",
+          "ar": "كفوف الإيدين",
+          "correct": true
+        },
+        {
+          "letter": "D",
+          "en": "Skin in the antecubital space",
+          "ar": "جلد داخل الكوع",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which part of the hand is suitable for assessing capillary refill?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "mcq",
+      "why": "Capillary refill is checked by pressing the nail tip for 3 seconds.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Pads of fingertips",
+          "ar": "أطراف الصوابع",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Palm of hand",
+          "ar": "راحة الإيد",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Back of hand",
+          "ar": "ضهر الإيد",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Tip of finger (nail bed)",
+          "ar": "طرف الصباع / سرير الظفر",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Jaundice is best assessed in fluorescent light.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "tf",
+      "answer": "الإجابة: False"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Skin that returns slowly over 30 seconds indicates poor skin turgor.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "tf",
+      "answer": "الإجابة: True"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Cool skin may indicate impaired peripheral circulation, shock, or hypothyroidism.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "tf",
+      "answer": "الإجابة: True"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Vesicles and bullae are examples of solid lesions.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "tf",
+      "answer": "الإجابة: False"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Excessive hair growth may indicate a hormone imbalance such as Cushing's.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "tf",
+      "answer": "الإجابة: True"
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "List the equipment used for integumentary assessment.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "short",
+      "answer": "Answer: Ruler with centimeter and marking pen · tongue blade · pen light or flashlight · Wood's lamp · magnifying glass."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "How do you assess skin turgor, and what does poor turgor indicate?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "short",
+      "answer": "Answer: Squeeze the skin on the forearm or over the clavicle between thumb and forefinger · release · normal turgor returns quickly; slow return over 30 seconds is poor turgor · caused by dehydration, edema and aging."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "Differentiate solid from fluid-filled lesions with examples.",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "short",
+      "answer": "Answer: Solid: macules, papules, nodules, wheals, hives · fluid-filled: vesicles, bullae, pustules, cysts."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "How is capillary refill assessed, and why are the nails important?",
+      "q_ar": "إزاي بنقيّم الـ capillary refill، وليه الأظافر مهمة؟",
+      "type": "short",
+      "answer": "Answer: Press the nail tip briefly for 3 seconds and look for color change and return · nails matter because their appearance can indicate systemic illness and their condition shows the patient's grooming and self-care ability."
     }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which of the following signs describes solid lesions?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Macules, papules and nodules are solid; vesicles and bullae are fluid filled.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Vesicles, bullae, nodules",
-     "ar": "",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Macules, papules, nodules",
-     "ar": "",
-     "correct": true
-    },
-    {
-     "letter": "C",
-     "en": "Vesicles, bullae, pustules",
-     "ar": "",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "Macules, papules, vesicles",
-     "ar": "",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "During assessment, the nurse noted a yellowish discoloration of the conjunctiva. What does this sign indicate?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Yellow discoloration of the sclera and conjunctiva is jaundice.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Pallor",
-     "ar": "شحوب",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Erythema",
-     "ar": "احمرار",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Cyanosis",
-     "ar": "ازرقاق",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "Jaundice",
-     "ar": "صفار",
-     "correct": true
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which assessment finding is most useful to detect pallor in a dark-skinned patient?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Pallor in dark-skinned patients is best seen in the palms, which are lighter than the rest of the skin.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Conjunctivae",
-     "ar": "الملتحمة",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Earlobes",
-     "ar": "شحمة الودن",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Palms of the hands",
-     "ar": "كفوف الإيدين",
-     "correct": true
-    },
-    {
-     "letter": "D",
-     "en": "Skin in the antecubital space",
-     "ar": "جلد داخل الكوع",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which part of the hand is suitable for assessing capillary refill?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Capillary refill is checked by pressing the nail tip for 3 seconds.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Pads of fingertips",
-     "ar": "أطراف الصوابع",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Palm of hand",
-     "ar": "راحة الإيد",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Back of hand",
-     "ar": "ضهر الإيد",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "Tip of finger (nail bed)",
-     "ar": "طرف الصباع / سرير الظفر",
-     "correct": true
-    }
-   ]
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Jaundice is best assessed in fluorescent light.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: False"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Skin that returns slowly over 30 seconds indicates poor skin turgor.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: True"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Cool skin may indicate impaired peripheral circulation, shock, or hypothyroidism.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: True"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Vesicles and bullae are examples of solid lesions.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: False"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Excessive hair growth may indicate a hormone imbalance such as Cushing's.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: True"
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "List the equipment used for integumentary assessment.",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Ruler with centimeter and marking pen · tongue blade · pen light or flashlight · Wood's lamp · magnifying glass."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "How do you assess skin turgor, and what does poor turgor indicate?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Squeeze the skin on the forearm or over the clavicle between thumb and forefinger · release · normal turgor returns quickly; slow return over 30 seconds is poor turgor · caused by dehydration, edema and aging."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "Differentiate solid from fluid-filled lesions with examples.",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Solid: macules, papules, nodules, wheals, hives · fluid-filled: vesicles, bullae, pustules, cysts."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "How is capillary refill assessed, and why are the nails important?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Press the nail tip briefly for 3 seconds and look for color change and return · nails matter because their appearance can indicate systemic illness and their condition shows the patient's grooming and self-care ability."
-  }
- ]
+  ]
 }

@@ -1,240 +1,240 @@
 {
- "section": {
-  "year": "أولى تخصصي",
-  "course": "Health Assessment (Clinical)",
-  "n": 4,
-  "slug": "04-git-assessment",
-  "title_ar": "تقييم الجهاز الهضمي",
-  "title_en": "GIT Assessment"
- },
- "questions": [
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "When auscultating the patient's bowel sounds, how long should the nurse listen before concluding that bowel sounds are absent?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Bowel sounds are absent only after listening for at least 5 minutes.",
-   "options": [
+  "section": {
+    "year": "أولى تخصصي",
+    "course": "Health Assessment (Clinical)",
+    "n": 4,
+    "slug": "04-git-assessment",
+    "title_ar": "تقييم الجهاز الهضمي",
+    "title_en": "GIT Assessment"
+  },
+  "questions": [
     {
-     "letter": "A",
-     "en": "1 minute",
-     "ar": "دقيقة",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "When auscultating the patient's bowel sounds, how long should the nurse listen before concluding that bowel sounds are absent?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "mcq",
+      "why": "Bowel sounds are absent only after listening for at least 5 minutes.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "1 minute",
+          "ar": "دقيقة",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "2 minutes",
+          "ar": "دقيقتين",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "3 minutes",
+          "ar": "3 دقايق",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "5 minutes",
+          "ar": "5 دقايق",
+          "correct": true
+        }
+      ]
     },
     {
-     "letter": "B",
-     "en": "2 minutes",
-     "ar": "دقيقتين",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "The nurse percussed the patient's liver at the midsternal line. What is the normal liver span at this line?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "mcq",
+      "why": "The liver span is 4 to 8 cm at the midsternal line; 6 to 12 cm belongs to the right midclavicular line.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "2",
+          "ar": "6 cm",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "4",
+          "ar": "8 cm",
+          "correct": true
+        },
+        {
+          "letter": "C",
+          "en": "8",
+          "ar": "14 cm",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "6",
+          "ar": "12 cm — ده حجم الكبد عند الـ right midclavicular line",
+          "correct": false
+        }
+      ]
     },
     {
-     "letter": "C",
-     "en": "3 minutes",
-     "ar": "3 دقايق",
-     "correct": false
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which of the following statements best describes the spleen?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "mcq",
+      "why": "The spleen is not palpable normally; a rigid border and enlargement are abnormal findings.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "It is visible",
+          "ar": "بيبان بالنظر",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "It is not palpable",
+          "ar": "مش بيتلمس في الطبيعي",
+          "correct": true
+        },
+        {
+          "letter": "C",
+          "en": "It has a rigid border",
+          "ar": "ليه حد متصلّب",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "It is enlarged",
+          "ar": "متضخم",
+          "correct": false
+        }
+      ]
     },
     {
-     "letter": "D",
-     "en": "5 minutes",
-     "ar": "5 دقايق",
-     "correct": true
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "While assessing the patient's abdomen, the nurse notices that it is rigid. What should the nurse do next?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "mcq",
+      "why": "A rigid abdomen may mean peritoneal inflammation, and palpation can cause pain or rupture.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Palpate the abdomen",
+          "ar": "يلمس البطن",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Percuss the abdomen",
+          "ar": "يطرق البطن",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Don't palpate the abdomen",
+          "ar": "مفيش لمس خالص",
+          "correct": true
+        },
+        {
+          "letter": "D",
+          "en": "Palpate and percuss the abdomen",
+          "ar": "يلمس ويطرق",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "group": "أ) اختار الإجابة الصحيحة — MCQ",
+      "q_en": "Which method is used to evaluate superficial tenderness?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "mcq",
+      "why": "Superficial tenderness is assessed by light palpation.",
+      "options": [
+        {
+          "letter": "A",
+          "en": "Light percussion",
+          "ar": "طرق خفيف",
+          "correct": false
+        },
+        {
+          "letter": "B",
+          "en": "Deep palpation",
+          "ar": "لمس عميق",
+          "correct": false
+        },
+        {
+          "letter": "C",
+          "en": "Bimanual percussion",
+          "ar": "طرق بإيدين",
+          "correct": false
+        },
+        {
+          "letter": "D",
+          "en": "Light palpation",
+          "ar": "لمس خفيف",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "The order of abdominal assessment is inspection, auscultation, percussion, then palpation.",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "tf",
+      "answer": "الإجابة: True"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "Bowel sounds are normally absent in the right lower quadrant.",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "tf",
+      "answer": "الإجابة: False"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "The normal liver span at the right midclavicular line is 6 to 12 cm.",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "tf",
+      "answer": "الإجابة: True"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "An enlarged spleen should be palpated firmly and repeatedly to confirm its size.",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "tf",
+      "answer": "الإجابة: False"
+    },
+    {
+      "group": "ب) صح أو غلط — True or False",
+      "q_en": "A bruit heard throughout both systole and diastole raises suspicion of pathological stenosis.",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "tf",
+      "answer": "الإجابة: True"
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "Why does auscultation come before percussion and palpation in the abdomen?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "short",
+      "answer": "Answer: Because percussion and palpation can alter the patient's pattern of bowel sounds, so the sounds must be heard first."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "Describe the normal bowel sounds (rate and quality).",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "short",
+      "answer": "Answer: High-pitched, gurgling sounds occurring irregularly, anywhere from 5 to 30 times per minute."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "How do you measure the liver span?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "short",
+      "answer": "Answer: Percuss up from below the umbilicus on the right midclavicular line until tympany changes to dullness (lower border) · mark it · percuss down from above the nipple until lung resonance changes to dullness (upper border) · mark it · measure the distance between the two marks."
+    },
+    {
+      "group": "ج) أسئلة مقالية قصيرة — Short answer",
+      "q_en": "What are the steps of light palpation of the abdomen?",
+      "q_ar": "إيه خطوات اللمس الخفيف للبطن؟",
+      "type": "short",
+      "answer": "Answer: Fingers of one hand close together · start in a nontender quadrant · depress the skin about 1/2 inch (1.5 cm) with gentle rotating movements · lift the fingers gently and move to the next area."
     }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "The nurse percussed the patient's liver at the midsternal line. What is the normal liver span at this line?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "The liver span is 4 to 8 cm at the midsternal line; 6 to 12 cm belongs to the right midclavicular line.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "2",
-     "ar": "6 cm",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "4",
-     "ar": "8 cm",
-     "correct": true
-    },
-    {
-     "letter": "C",
-     "en": "8",
-     "ar": "14 cm",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "6",
-     "ar": "12 cm — ده حجم الكبد عند الـ right midclavicular line",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which of the following statements best describes the spleen?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "The spleen is not palpable normally; a rigid border and enlargement are abnormal findings.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "It is visible",
-     "ar": "بيبان بالنظر",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "It is not palpable",
-     "ar": "مش بيتلمس في الطبيعي",
-     "correct": true
-    },
-    {
-     "letter": "C",
-     "en": "It has a rigid border",
-     "ar": "ليه حد متصلّب",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "It is enlarged",
-     "ar": "متضخم",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "While assessing the patient's abdomen, the nurse notices that it is rigid. What should the nurse do next?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "A rigid abdomen may mean peritoneal inflammation, and palpation can cause pain or rupture.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Palpate the abdomen",
-     "ar": "يلمس البطن",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Percuss the abdomen",
-     "ar": "يطرق البطن",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Don't palpate the abdomen",
-     "ar": "مفيش لمس خالص",
-     "correct": true
-    },
-    {
-     "letter": "D",
-     "en": "Palpate and percuss the abdomen",
-     "ar": "يلمس ويطرق",
-     "correct": false
-    }
-   ]
-  },
-  {
-   "group": "أ) اختار الإجابة الصحيحة — MCQ",
-   "q_en": "Which method is used to evaluate superficial tenderness?",
-   "q_ar": "",
-   "type": "mcq",
-   "why": "Superficial tenderness is assessed by light palpation.",
-   "options": [
-    {
-     "letter": "A",
-     "en": "Light percussion",
-     "ar": "طرق خفيف",
-     "correct": false
-    },
-    {
-     "letter": "B",
-     "en": "Deep palpation",
-     "ar": "لمس عميق",
-     "correct": false
-    },
-    {
-     "letter": "C",
-     "en": "Bimanual percussion",
-     "ar": "طرق بإيدين",
-     "correct": false
-    },
-    {
-     "letter": "D",
-     "en": "Light palpation",
-     "ar": "لمس خفيف",
-     "correct": true
-    }
-   ]
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "The order of abdominal assessment is inspection, auscultation, percussion, then palpation.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: True"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "Bowel sounds are normally absent in the right lower quadrant.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: False"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "The normal liver span at the right midclavicular line is 6 to 12 cm.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: True"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "An enlarged spleen should be palpated firmly and repeatedly to confirm its size.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: False"
-  },
-  {
-   "group": "ب) صح أو غلط — True or False",
-   "q_en": "A bruit heard throughout both systole and diastole raises suspicion of pathological stenosis.",
-   "q_ar": "",
-   "type": "tf",
-   "answer": "الإجابة: True"
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "Why does auscultation come before percussion and palpation in the abdomen?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Because percussion and palpation can alter the patient's pattern of bowel sounds, so the sounds must be heard first."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "Describe the normal bowel sounds (rate and quality).",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: High-pitched, gurgling sounds occurring irregularly, anywhere from 5 to 30 times per minute."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "How do you measure the liver span?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Percuss up from below the umbilicus on the right midclavicular line until tympany changes to dullness (lower border) · mark it · percuss down from above the nipple until lung resonance changes to dullness (upper border) · mark it · measure the distance between the two marks."
-  },
-  {
-   "group": "ج) أسئلة مقالية قصيرة — Short answer",
-   "q_en": "What are the steps of light palpation of the abdomen?",
-   "q_ar": "",
-   "type": "short",
-   "answer": "Answer: Fingers of one hand close together · start in a nontender quadrant · depress the skin about 1/2 inch (1.5 cm) with gentle rotating movements · lift the fingers gently and move to the next area."
-  }
- ]
+  ]
 }
