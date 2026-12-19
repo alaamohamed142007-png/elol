@@ -41,7 +41,7 @@ function norm(q) {
         return {
           kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
           opts: ['True', 'False'], optsAr: ['صح', 'غلط'], ok: idx,
-          why: ''
+          why: idx === 0 ? 'True' : 'False'
         };
       }
     }
@@ -49,7 +49,7 @@ function norm(q) {
     return {
       kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
       opts: ['True', 'False'], optsAr: ['صح', 'غلط'], ok: isTrue ? 0 : 1,
-      why: a.replace(/^الإجابة:\s*/, '').trim()
+      why: isTrue ? 'True' : 'False'
     };
   }
   return { kind: 'short', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts: null, ok: -1, why: String(q.answer || '').replace(/^الإجابة:\s*/, '').trim() };
@@ -62,13 +62,15 @@ function upPath(sec) {
 
 function page(sec, questions, slug) {
   const scored = questions.filter((q) => q.opts);
-  const short = questions.filter((q) => !q.opts);
+  const short = [];
   const lecNum = (String(slug).match(/^(\d+)/) || [])[1] || sec.n;
-  const data = { course: COURSE, lec: lecNum, lecName: sec.ar, scored, short };
+  /* صفحة «اختبر نفسك» إنجليزي بالكامل: مش بنحط أي نص عربي في الداتا */
+  const scoredEn = scored.map((q) => ({ kind: q.kind, q: q.q, opts: q.opts, ok: q.ok, why: q.why }));
+  const data = { course: COURSE, lec: lecNum, lecName: sec.ar, scored: scoredEn, short: [] };
 
   const rows = [];
   let i = 0;
-  for (const q of questions) {
+  for (const q of scored) {
     i++;
     const qq = esc(q.q);
     const ar = '';
@@ -127,7 +129,7 @@ function page(sec, questions, slug) {
   <p class="cy-kicker">${esc(C.title)} · قسم ${esc(sec.n)}</p>
   <h1 class="cy-h1">${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Self test</p>
-  <p class="cy-lede">${arn(questions.length)} سؤال في القسم، ${arn(scored.length)} منهم اختيار وصح وغلط بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.</p>
+  <p class="cy-lede">${arn(scored.length)} سؤال اختيار وصح وغلط بالإنجليزي، بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.${questions.length > scored.length ? ` والأسئلة الـ${arn(questions.length)} كاملة — إنجليزي وعربي — في <a href="questions.html">ورقة الطباعة</a>.` : ''}</p>
 
   <div class="qz-bar" role="status" aria-live="polite">
     <span>صح <b class="qz-ok">٠</b></span>

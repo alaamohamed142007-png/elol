@@ -35,7 +35,7 @@
   <p class="cy-kicker">تقييم صحي — عملي · قسم ٠</p>
   <h1 class="cy-h1">كويز 2 · 2025</h1>
   <p class="cy-en-title" dir="ltr">كويز 2 · 2025 · Self test</p>
-  <p class="cy-lede">٦ سؤال في القسم، ٦ منهم اختيار وصح وغلط بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.</p>
+  <p class="cy-lede">٦ سؤال اختيار وصح وغلط بالإنجليزي، بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.</p>
 
   <div class="qz-bar" role="status" aria-live="polite">
     <span>صح <b class="qz-ok">٠</b></span>
@@ -80,7 +80,7 @@
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden></p>
+        <p class="qz-why" hidden>False</p>
       </li>
       <li class="qz-q" data-kind="mcq" data-ok="1">
         <p class="qz-t" dir="ltr"><b>5</b> Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?</p>
@@ -111,7 +111,7 @@
 <script>
 (function () {
   'use strict';
-  var DATA = {"course":"health-assessment-clinical","lec":"٠","lecName":"كويز 2 · 2025","scored":[{"kind":"mcq","q":"Which of the following respiratory patterns is characterized by the absence of breathing?","ar":"","opts":["Bradypnea","Hyperpnea","Apnea","Tachypnea"],"optsAr":["","","",""],"ok":2,"why":""},{"kind":"mcq","q":"While percussing the patient's chest, the nurse found a flat sound. What does this sound indicate?","ar":"","opts":["Lobar pneumonia","Pneumothorax","Emphysema","Pleural effusion"],"optsAr":["","","",""],"ok":3,"why":""},{"kind":"mcq","q":"Which of the following sounds is heard over the clavicles on each side of the sternum?","ar":"","opts":["Bronchial sound","Tracheal sound","Broncho-vesicular sound","Vesicular sound"],"optsAr":["","","",""],"ok":0,"why":""},{"kind":"tf","q":"When assessing posterior chest expansion, the examiner's thumbs are placed at the level of T9 or T10.","ar":"","opts":["True","False"],"optsAr":["صح","غلط"],"ok":1,"why":""},{"kind":"mcq","q":"Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?","ar":"","opts":["Direct inspection","General inspection","Specific inspection","Indirect inspection"],"optsAr":["","","",""],"ok":1,"why":""},{"kind":"mcq","q":"Which of the following assessment methods is used to evaluate superficial body tenderness?","ar":"","opts":["Deep palpation","Bimanual percussion","Light palpation","Light percussion"],"optsAr":["","","",""],"ok":2,"why":""}],"short":[]};
+  var DATA = {"course":"health-assessment-clinical","lec":"٠","lecName":"كويز 2 · 2025","scored":[{"kind":"mcq","q":"Which of the following respiratory patterns is characterized by the absence of breathing?","opts":["Bradypnea","Hyperpnea","Apnea","Tachypnea"],"ok":2,"why":""},{"kind":"mcq","q":"While percussing the patient's chest, the nurse found a flat sound. What does this sound indicate?","opts":["Lobar pneumonia","Pneumothorax","Emphysema","Pleural effusion"],"ok":3,"why":""},{"kind":"mcq","q":"Which of the following sounds is heard over the clavicles on each side of the sternum?","opts":["Bronchial sound","Tracheal sound","Broncho-vesicular sound","Vesicular sound"],"ok":0,"why":""},{"kind":"tf","q":"When assessing posterior chest expansion, the examiner's thumbs are placed at the level of T9 or T10.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"mcq","q":"Which of the following types of inspection does the nurse perform at the end of the bed to assess patients' appearance, posture, and nutritional status?","opts":["Direct inspection","General inspection","Specific inspection","Indirect inspection"],"ok":1,"why":""},{"kind":"mcq","q":"Which of the following assessment methods is used to evaluate superficial body tenderness?","opts":["Deep palpation","Bimanual percussion","Light palpation","Light percussion"],"ok":2,"why":""}],"short":[]};
   var KEY = 'elol:c:' + DATA.course + ':mistakes-v1';
   var total = DATA.scored.length;
   var okCount = 0, noCount = 0;
