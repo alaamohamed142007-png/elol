@@ -6,7 +6,9 @@
 
   var SHORT = 'https://is.gd/elolnursing';
   var SHORT_LABEL = 'is.gd/elolnursing';
-  var FIRST_LINE = '١٢ محاضرة تمريض عملي · مجاني · الدخول بالاسم بس';
+  var ABOUT_LINE = 'أولى تخصص وتانية تخصص بملفات PDF وفيديوهات. كمان اللول / ELOL Nursing.';
+  var ABOUT_OLD = '12 محاضرة تمريض عملي بملفات PDF وفيديوهات.';
+  var FIRST_LINE = 'أولى تخصص وتانية تخصص بملفات PDF وفيديوهات';
   var A2HS_KEY = 'll-a2hs-v1';
   var APK_URL = 'https://github.com/alaamohamed142007-png/elol/releases/download/android-1.0.0/elol-nursing-1.0.0.apk';
   var A2HS_SHOWN = 'll-a2hs-shown-v1';
@@ -25,6 +27,17 @@
     } else {
       gate.insertBefore(p, gate.firstChild);
     }
+  }
+
+  /* سطر التعريف جوه بوابة الاسم لسه بيقول ١٢ محاضرة — الموقع بقى سنتين */
+  function fixGateAbout() {
+    var p = document.querySelector('.ll-gate-about');
+    if (!p || p.getAttribute('data-cy-about') === '1') return;
+    var strong = p.querySelector('strong');
+    p.textContent = '';
+    if (strong) p.appendChild(strong);
+    p.appendChild(document.createTextNode(ABOUT_LINE));
+    p.setAttribute('data-cy-about', '1');
   }
 
   /* ---------- 2) اللينك القصير في المشاركة ---------- */
@@ -224,6 +237,7 @@
   var opened = false;
   function run() {
     addFirstLine();
+    fixGateAbout();
     shortShares();
     addShortLabel();
     if (opened || !document.querySelector('.ll-open')) return;

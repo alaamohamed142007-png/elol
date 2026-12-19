@@ -1,7 +1,7 @@
 {
   "name": "ELOL Nursing 🤎",
   "short_name": "ELOL Nursing 🤎",
-  "description": "12 محاضرة تمريض عملي: ملف مذاكرة PDF وفيديو شرح لكل محاضرة، وخلاصة وخطوات وامتحان سريع.",
+  "description": "اللول ملخصات تمريض. أولى تخصص وتانية تخصص بملفات PDF وفيديوهات. كمان اللول / ELOL Nursing.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
@@ -10,9 +10,21 @@
   "orientation": "portrait",
   "background_color": "#f2ebdf",
   "theme_color": "#f2ebdf",
-  "categories": ["education"],
+  "categories": [
+    "education"
+  ],
   "icons": [
-    { "src": "./icon-elol-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icon-elol-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    {
+      "src": "./icon-elol-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-elol-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
