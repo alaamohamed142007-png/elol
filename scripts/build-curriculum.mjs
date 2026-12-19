@@ -276,7 +276,8 @@ function bankBlock(c, ctx) {
       const href = has
         ? rel(ctx.depth) + 'c/' + ctx.courseId + '/bank/' + paper.id + '/' + (paper.files[sl.k] === true ? sl.k : paper.files[sl.k])
         : null;
-      const inner = `<span class="cy-slot-k">${esc(sl.name)}</span>
+      const label = (paper.labels && paper.labels[sl.k]) || sl.name;
+      const inner = `<span class="cy-slot-k">${esc(label)}</span>
             <span class="cy-slot-s">${href ? 'افتح' : 'لسه'}</span>`;
       if (href) return `            <li><a class="cy-slot is-on" href="${esc(href)}">\n              ${inner}\n            </a></li>`;
       return `            <li class="cy-slot">\n              ${inner}\n            </li>`;
