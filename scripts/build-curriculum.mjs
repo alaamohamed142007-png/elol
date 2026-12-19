@@ -96,8 +96,8 @@ const count = (n, one, many) => `${ar(n)} ${n === 1 ? one : many}`;
 function yearCard(y, depth) {
   const live = y.courses.filter((c) => c.state === 'live').length;
   const meta = y.courses.length
-    ? `${count(y.courses.length, 'مادة', 'مواد')} · ${live ? count(live, 'مادة جاهزة', 'مواد جاهزة') : 'لسه مفيش حاجة جاهزة'}`
-    : 'لسه مفيش مواد';
+    ? `${count(y.courses.length, 'مادة', 'مواد')} · ${live ? count(live, 'مادة جاهزة', 'مواد جاهزة') : 'المحتوى بينزل أول بأول'}`
+    : 'المواد بتنزل أول بأول';
   return `      <a class="cy-year${y.current ? ' is-here' : ''}" href="${esc(rel(depth) + y.url)}">
         <span class="cy-year-n" aria-hidden="true">${esc(y.nAr)}</span>
         <span class="cy-year-body">
@@ -115,7 +115,7 @@ function courseCard(c, depth) {
           <span class="cy-course-en" dir="ltr">${esc(c.en)}</span>
           ${c.meta ? `<span class="cy-course-meta">${esc(c.meta)}</span>` : ''}
         </span>
-        <span class="cy-state${c.state === 'live' ? ' is-live' : ''}">${c.state === 'live' ? 'جاهزة' : 'لسه'}</span>`;
+        <span class="cy-state${c.state === 'live' ? ' is-live' : ''}">${c.state === 'live' ? 'جاهزة' : 'قريبًا'}</span>`;
   if (c.state === 'live' && c.url) {
     return `      <li><a class="cy-course is-live" href="${esc(rel(depth) + c.url)}">\n${inner}\n      </a></li>`;
   }
@@ -134,7 +134,7 @@ function yearsPage() {
 ${D.years.map((y) => yearCard(y, depth)).join('\n')}
     </div>
 
-    <p class="cy-note">المحتوى بينزل مادة مادة. اللي مكتوب عليه «جاهزة» بيفتح دلوقتي، واللي عليه «لسه» بيتفتح أول ما محتواه ينزل.</p>`;
+    <p class="cy-note">المحتوى بينزل مادة مادة. اللي مكتوب عليه «جاهزة» بيفتح دلوقتي، وأي مادة جديدة بتتفتح أول ما محتواها ينزل.</p>`;
   write('y/index.html', head({
     depth, path: 'y/',
     title: 'سنين الكلية — أولى تخصصي وثانية تخصصي | اللول ملخصات تمريض',
@@ -210,7 +210,7 @@ ${y.courses.map((c) => courseCard(c, depth)).join('\n')}
     </ul>
 ${live.length ? '' : `
     <div class="cy-empty">
-      <p class="cy-empty-t">لسه مفيش محتوى في السنة دي</p>
+      <p class="cy-empty-t">محتوى السنة دي بينزل أول بأول</p>
       <p class="cy-empty-s">أول ما مادة تنزل هتلاقيها هنا، ومعاها محاضراتها وملفاتها.</p>
     </div>`}
 
@@ -246,7 +246,7 @@ function sectionCard(s, slots, ctx) {
           </li>`;
     const href = slotHref(s, sl, ctx);
     const inner = `<span class="cy-slot-k">${esc(sl.name)}</span>
-            <span class="cy-slot-s">${href ? 'افتح' : 'لسه'}</span>`;
+            <span class="cy-slot-s">${href ? 'افتح' : 'قريبًا'}</span>`;
     if (href) return `          <li><a class="cy-slot is-on" href="${esc(href)}">\n            ${inner}\n          </a></li>`;
     return `          <li class="cy-slot">\n            ${inner}\n          </li>`;
   }).join('\n');
@@ -283,7 +283,7 @@ function bankBlock(c, ctx) {
         : null;
       const label = (paper.labels && paper.labels[sl.k]) || sl.name;
       const inner = `<span class="cy-slot-k">${esc(label)}</span>
-            <span class="cy-slot-s">${href ? 'افتح' : 'لسه'}</span>`;
+            <span class="cy-slot-s">${href ? 'افتح' : 'قريبًا'}</span>`;
       if (href) return `            <li><a class="cy-slot is-on" href="${esc(href)}">\n              ${inner}\n            </a></li>`;
       return `            <li class="cy-slot">\n              ${inner}\n            </li>`;
     }).join('\n');

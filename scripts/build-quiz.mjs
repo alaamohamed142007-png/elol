@@ -55,6 +55,11 @@ function norm(q) {
   return { kind: 'short', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts: null, ok: -1, why: String(q.answer || '').replace(/^الإجابة:\s*/, '').trim() };
 }
 
+/* صفحات أوراق البنك أعمق بمستوى: c/<course>/bank/<paper>/ */
+function upPath(sec) {
+  return sec && String(sec.slug || '').indexOf('bank/') === 0 ? '../../../../' : '../../../';
+}
+
 function page(sec, questions, slug) {
   const scored = questions.filter((q) => q.opts);
   const short = questions.filter((q) => !q.opts);
@@ -94,7 +99,7 @@ function page(sec, questions, slug) {
 <title>اختبر نفسك · ${esc(sec.ar)} | ${esc(C.title)}</title>
 <meta name="description" content="اختبر نفسك في ${esc(sec.ar)} — ${esc(C.title)}: ${questions.length} سؤال، ${scored.length} منهم بيتصحّحوا على طول، وأي سؤال تغلط فيه بيتسجل في غلطاتي." />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="../../../curriculum-v1.css" />
+<link rel="stylesheet" href="${upPath(sec)}curriculum-v1.css" />
 <style>
 .qz-wrap{max-width:720px;margin:0 auto;padding:16px 16px calc(34px + env(safe-area-inset-bottom))}
 .qz-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;margin:14px 0 4px;padding:9px 12px;border:1px solid var(--ds-hairline);border-radius:13px;background:var(--ds-raised);font-size:12.5px;font-weight:700;color:var(--ds-ink-2)}
@@ -118,7 +123,7 @@ function page(sec, questions, slug) {
 </head>
 <body>
 <div class="qz-wrap">
-  <p class="cy-crumb"><a href="../../../">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="../../">${esc(C.title)}</a> <span aria-hidden="true">›</span> <span>اختبر نفسك</span></p>
+  <p class="cy-crumb"><a href="${upPath(sec)}">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/health-assessment-clinical/">${esc(C.title)}</a> <span aria-hidden="true">›</span> <span>اختبر نفسك</span></p>
   <p class="cy-kicker">${esc(C.title)} · قسم ${esc(sec.n)}</p>
   <h1 class="cy-h1">${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Self test</p>
@@ -255,7 +260,7 @@ function printPage(sec, questions, slug) {
 <title>أسئلة ${esc(sec.ar)} — ${esc(C2.title)} | اللول ملخصات تمريض</title>
 <meta name="description" content="أسئلة ${esc(sec.ar)} من ${esc(C2.title)}: ${arn(questions.length)} سؤال، والإجابة الصح معلّمة. ورقة للطباعة." />
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="../../../curriculum-v1.css" />
+<link rel="stylesheet" href="${upPath(sec)}curriculum-v1.css" />
 <style>
 .qp-wrap{max-width:720px;margin:0 auto;padding:16px 16px calc(30px + env(safe-area-inset-bottom))}
 .qp-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 0;padding:12px 14px;border:1px solid var(--ds-hairline);border-radius:14px;background:var(--ds-raised)}
@@ -289,7 +294,7 @@ function printPage(sec, questions, slug) {
 </head>
 <body>
 <div class="qp-wrap">
-  <p class="cy-crumb"><a href="../../../">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="../../">${esc(C2.title)}</a> <span aria-hidden="true">›</span> <span>أسئلة القسم</span></p>
+  <p class="cy-crumb"><a href="${upPath(sec)}">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/health-assessment-clinical/">${esc(C2.title)}</a> <span aria-hidden="true">›</span> <span>أسئلة القسم</span></p>
   <p class="cy-kicker">${esc(C2.title)} · قسم ${esc(sec.n)}</p>
   <h1 class="cy-h1">أسئلة ${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Questions</p>

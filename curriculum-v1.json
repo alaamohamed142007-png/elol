@@ -233,11 +233,6 @@
           "n": "١",
           "ar": "المفهوم الأساسي",
           "en": "Basic concept",
-          "extras": [
-            "تلخيص تاني",
-            "تلخيص الفريق",
-            "تصويت"
-          ],
           "slug": "01-basic-concept",
           "files": {
             "summary": true,
@@ -251,11 +246,6 @@
           "n": "٢",
           "ar": "تقييم الجهاز التنفسي",
           "en": "Respiratory System Assessment",
-          "extras": [
-            "ملاحظات",
-            "تلخيص الفريق",
-            "تصويت"
-          ],
           "slug": "02-respiratory-system",
           "files": {
             "summary": true,
@@ -269,10 +259,6 @@
           "n": "٣",
           "ar": "تقييم القلب والأوعية",
           "en": "Cardiovascular System",
-          "extras": [
-            "تلخيص الفريق",
-            "تصويت"
-          ],
           "slug": "03-cardiovascular-system",
           "files": {
             "summary": true,
@@ -286,10 +272,6 @@
           "n": "٤",
           "ar": "تقييم الجهاز الهضمي",
           "en": "GIT Assessment",
-          "extras": [
-            "تلخيص الفريق",
-            "تصويت"
-          ],
           "slug": "04-git-assessment",
           "files": {
             "summary": true,
@@ -303,11 +285,6 @@
           "n": "٥",
           "ar": "تقييم الجهاز الكلوي",
           "en": "Renal System Assessment",
-          "extras": [
-            "ملخص تاني",
-            "تلخيص الفريق",
-            "تصويت"
-          ],
           "slug": "05-renal-system",
           "files": {
             "summary": true,
@@ -321,11 +298,6 @@
           "n": "٦",
           "ar": "تقييم الجلد",
           "en": "Integumentary system Assessment",
-          "extras": [
-            "ملخص وورد",
-            "تلخيص الفريق",
-            "تصويت"
-          ],
           "slug": "06-integumentary-system",
           "files": {
             "summary": true,
@@ -644,23 +616,7 @@
           "slug": "12-practical-rounds"
         }
       ],
-      "finals": [
-        {
-          "n": "١",
-          "ar": "ملاحظات نهائية",
-          "en": "Final Notes"
-        },
-        {
-          "n": "٢",
-          "ar": "بنك الأسئلة النهائي",
-          "en": "Final Bank"
-        },
-        {
-          "n": "٣",
-          "ar": "تصويت نهائي",
-          "en": "Final Vote"
-        }
-      ],
+      "finals": [],
       "lectureSlots": [
         {
           "k": "pdf",
