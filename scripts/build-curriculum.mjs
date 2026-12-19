@@ -377,6 +377,51 @@ ${btns}
       </li>`;
 }
 
+function notesPage(c, dir, data, depth) {
+  const groups = data.groups;
+  const points = groups.reduce((n, g) => n + g.points.length, 0);
+  const body = `    <p class="cy-kicker">${esc(c.title)} · أولى تخصصي</p>
+    <h1 class="cy-h1">${esc(data.title)}</h1>
+    <p class="cy-en-title" dir="ltr">${esc(data.en)}</p>
+    <p class="cy-lede">${esc(data.sub)} — ${esc(String(groups.length))} مجموعات و${esc(String(points))} نقطة، كلها من أسئلة البنك.</p>
+
+    <div class="fn-head">
+      <span class="fn-meta">${esc(String(groups.length))} مجموعات · ${esc(String(points))} نقطة</span>
+      <span class="fn-acts">
+        <a class="fn-btn" href="notes.pdf" target="_blank" rel="noopener">نسخة PDF للطباعة</a>
+        <button type="button" class="fn-btn" onclick="window.print()">اطبع الصفحة</button>
+      </span>
+    </div>
+
+${groups.map((g, i) => `    <section class="fn-g">
+      <h2 class="fn-h"><span class="fn-n" aria-hidden="true">${esc(String(i + 1))}</span> ${esc(g.ar)} <span class="fn-h-en" dir="ltr">${esc(g.en)}</span></h2>
+      <ul class="fn-pts">
+${g.points.map((pt) => `        <li><p class="fn-ar">${esc(pt.ar)}</p><p class="fn-en" dir="ltr">${esc(pt.en)}</p></li>`).join('\n')}
+      </ul>
+    </section>`).join('\n')}
+
+    <p class="cy-foot">بالتوفيق والنجاح يا دكتور ♥</p>
+
+    <a class="cy-back" href="${esc(rel(depth))}y/spec-1/health-assessment-clinical/">→ صفحة تقييم صحي — عملي</a>`;
+  write(dir + 'index.html', head({
+    depth, path: dir,
+    title: `${data.title} — ${c.title} | اللول ملخصات تمريض`,
+    desc: `${data.title} لمادة ${c.title}: ${groups.length} مجموعات و${points} نقطة من أسئلة البنك، ومعاها نسخة PDF للطباعة.`,
+    crumb: [
+      { name: 'السنين', url: rel(depth) + 'y/' },
+      { name: 'أولى تخصصي', url: rel(depth) + 'y/spec-1/' },
+      { name: c.title, url: rel(depth) + 'y/spec-1/health-assessment-clinical/' },
+      { name: data.title }
+    ],
+    ld: {
+      '@context': 'https://schema.org', '@type': 'LearningResource',
+      name: data.title, alternateName: data.en, inLanguage: 'ar',
+      url: abs(dir), isPartOf: { '@type': 'Course', name: c.title, alternateName: c.en }
+    },
+    body
+  }));
+}
+
 function haPage(c) {
   const depth = 3;
   const body = `    <p class="cy-kicker">أولى تخصصي</p>
@@ -525,7 +570,14 @@ function runtimeJs() {
 /* ---------- تشغيل ---------- */
 yearsPage();
 for (const y of D.years) yearPage(y);
-haPage(D.courses['health-assessment-clinical']);
+const HA = D.courses['health-assessment-clinical'];
+haPage(HA);
+if (HA.notes) {
+  const ndir = 'c/health-assessment-clinical/' + HA.notes.dir + '/';
+  const ndata = JSON.parse(fs.readFileSync(ndir + HA.notes.json, 'utf8'));
+  notesPage(HA, ndir, ndata, 3);
+  console.log('notes page', ndir, ndata.groups.length, 'groups', ndata.groups.reduce((n, g) => n + g.points.length, 0), 'points');
+}
 obgynPage(D.courses['obgyn-practical']);
 runtimeJs();
 

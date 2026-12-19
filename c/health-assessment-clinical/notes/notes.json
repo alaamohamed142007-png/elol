@@ -1,0 +1,289 @@
+{
+  "title": "ملاحظات نهائية",
+  "en": "Final Notes",
+  "sub": "أهم النقط اللي بتتكرر في الـ135 سؤال",
+  "groups": [
+    {
+      "ar": "أصوات الطرق ومكان كل واحد",
+      "en": "Percussion sounds and where",
+      "points": [
+        {
+          "ar": "رنين — الرئة السليمة، وده الطبيعي على معظم الصدر.",
+          "en": "Resonant — normal lung, the expected sound over most of the chest."
+        },
+        {
+          "ar": "رنين زايد — هوا زايد: pneumothorax أو emphysema.",
+          "en": "Hyperresonant — extra air: pneumothorax or emphysema."
+        },
+        {
+          "ar": "غليظ — عضو صلب أو نسيج كثيف: الكبد، الطحال، lobar pneumonia.",
+          "en": "Dull — solid organ or dense tissue: liver, spleen, lobar pneumonia."
+        },
+        {
+          "ar": "مسطّح — سائل: pleural effusion، وهو أغمق من الغليظ.",
+          "en": "Flat — fluid: pleural effusion, duller than dullness."
+        },
+        {
+          "ar": "طبلي — هوا في تجويف: المثانة، الأمعاء، وحوالين السرة.",
+          "en": "Tympanic — air in a cavity: bladder, intestines, around the umbilicus."
+        },
+        {
+          "ar": "الطرق بيتغيّر من رنين لغليظ عند حدود القلب، والتغيّر ده هو الحد.",
+          "en": "Over the heart the note changes from resonant to dull, and that change is the border."
+        },
+        {
+          "ar": "الطرق بيتكرر مرتين أو تلاتة في نفس المكان قبل ما تحكم على الصوت.",
+          "en": "Tap two or three times in the same spot before judging the sound."
+        }
+      ]
+    },
+    {
+      "ar": "أماكن أصوات التنفس",
+      "en": "Breath sounds and their sites",
+      "points": [
+        {
+          "ar": "tracheal — على القصبة الهوائية في الرقبة.",
+          "en": "Tracheal — over the trachea in the neck."
+        },
+        {
+          "ar": "bronchial — فوق عظمة الترقوة على جنبي القص.",
+          "en": "Bronchial — over the clavicles on each side of the sternum."
+        },
+        {
+          "ar": "broncho-vesicular — جنب القص بين لوحي الكتف، متوسط التردد.",
+          "en": "Broncho-vesicular — next to the sternum between the scapulae, medium pitch."
+        },
+        {
+          "ar": "vesicular — على باقي الرئة، منخفض وهادي، والشهيق أطول من الزفير.",
+          "en": "Vesicular — over the rest of the lung, low and soft, inspiration longer than expiration."
+        },
+        {
+          "ar": "الاهتزاز الصوتي اللمسي: بيزيد في التكثّف، وبيقل في الهوا والارتشاح والانسداد.",
+          "en": "Tactile vocal fremitus: increased over consolidation, decreased with air, effusion or obstruction."
+        }
+      ]
+    },
+    {
+      "ar": "حدود الكبد والطحال",
+      "en": "Liver and spleen borders",
+      "points": [
+        {
+          "ar": "الكبد عند الـ midsternal line: من 4 لـ 8 سم.",
+          "en": "Liver at the midsternal line: 4 to 8 cm."
+        },
+        {
+          "ar": "الكبد عند الـ right midclavicular line: من 6 لـ 12 سم.",
+          "en": "Liver at the right midclavicular line: 6 to 12 cm."
+        },
+        {
+          "ar": "الفرق بين الرقمين بيتسأل عليه دايمًا، فمتخلطهمش.",
+          "en": "The difference between the two numbers is asked often, so keep them apart."
+        },
+        {
+          "ar": "الطحال: طرق من ورا خط الإبط الأوسط الشمال، ومن الضلع 9 لـ 11، والاتجاه من فوق لتحت.",
+          "en": "Spleen: percuss posterior to the left mid-axillary line, from the 9th to the 11th rib, moving downward."
+        },
+        {
+          "ar": "الطحال مش بيتلمس طبيعي، وصوت الغليظ فوقه طبيعي.",
+          "en": "The spleen is not palpable normally, and a dull note over it is normal."
+        }
+      ]
+    },
+    {
+      "ar": "ترتيب فحص البطن",
+      "en": "Sequence of the abdominal exam",
+      "points": [
+        {
+          "ar": "نظر، ثم سماع، ثم طرق، ثم لمس. اللمس آخر حاجة دايمًا.",
+          "en": "Inspection, then auscultation, then percussion, then palpation. Palpation always comes last."
+        },
+        {
+          "ar": "السماع قبل الطرق واللمس عشان ميغيّروش أصوات الأمعاء.",
+          "en": "Auscultate before percussing and palpating so you do not change the bowel sounds."
+        },
+        {
+          "ar": "أصوات الأمعاء: اسمع 5 دقايق قبل ما تقول غايبة.",
+          "en": "Bowel sounds: listen for 5 minutes before calling them absent."
+        },
+        {
+          "ar": "النظر بيديك التماثل والشكل والجلد والسرة.",
+          "en": "Inspection gives you symmetry, contour, skin and umbilicus."
+        },
+        {
+          "ar": "الطرق بيقيس حجم الكبد والطحال.",
+          "en": "Percussion measures liver span and spleen size."
+        },
+        {
+          "ar": "اللمس الخفيف للألم السطحي ومقاومة العضلات، والعميق للأعضاء والكتل.",
+          "en": "Light palpation for superficial tenderness and muscle resistance, deep palpation for organs and masses."
+        }
+      ]
+    },
+    {
+      "ar": "أصوات القلب والصمامات",
+      "en": "Heart sounds and valve areas",
+      "points": [
+        {
+          "ar": "S1 — قفل التاجي والتلاتي، أول الانقباض، وبيتسمع أوضح عند القمة.",
+          "en": "S1 — closure of mitral and tricuspid, start of systole, best heard at the apex."
+        },
+        {
+          "ar": "S2 — قفل الأورطي والبولموني، آخر الانقباض، وبيتسمع أوضح عند القاعدة.",
+          "en": "S2 — closure of aortic and pulmonic, end of systole, best heard at the base."
+        },
+        {
+          "ar": "S3 — طبيعي في الأطفال والشباب، ومرضي في كبار السن.",
+          "en": "S3 — normal in children and young adults, abnormal in older adults."
+        },
+        {
+          "ar": "S4 — غير طبيعي دايمًا، وشائع في ارتفاع الضغط وضيق الصمام الأورطي.",
+          "en": "S4 — always abnormal, common in hypertension and aortic stenosis."
+        },
+        {
+          "ar": "الأورطي: المسافة التانية يمين. البولموني: التانية شمال.",
+          "en": "Aortic: 2nd intercostal space, right. Pulmonic: 2nd space, left."
+        },
+        {
+          "ar": "التلاتي: الرابعة شمال. التاجي (القمة): الخامسة على خط منتصف الترقوة.",
+          "en": "Tricuspid: 4th space, left. Mitral (apex): 5th space at the midclavicular line."
+        },
+        {
+          "ar": "heave اندفاع بيتحس، thrill اهتزاز بيتحس، murmur لغط بيتسمع، bruit صوت على شريان.",
+          "en": "Heave is a thrust you feel, thrill a vibration you feel, murmur a sound you hear, bruit a sound over an artery."
+        }
+      ]
+    },
+    {
+      "ar": "أرقام لازم تحفظها",
+      "en": "Numbers to remember",
+      "points": [
+        {
+          "ar": "الضغط الطبيعي: انقباضي 90–139، وانبساطي 60–89 ملم زئبق.",
+          "en": "Normal BP: systolic 90–139, diastolic 60–89 mmHg."
+        },
+        {
+          "ar": "اللمس الخفيف: من 0.5 لـ ¾ بوصة تحت الجلد.",
+          "en": "Light palpation: 0.5 to ¾ inch below the skin."
+        },
+        {
+          "ar": "حجم الكبد: 4–8 سم وسط القص، و6–12 سم على خط منتصف الترقوة.",
+          "en": "Liver span: 4–8 cm midsternal, 6–12 cm right midclavicular."
+        },
+        {
+          "ar": "أصوات الأمعاء: 5 دقايق استماع قبل الحكم إنها غايبة.",
+          "en": "Bowel sounds: listen 5 minutes before deciding they are absent."
+        },
+        {
+          "ar": "قبل قياس الضغط: المريض يستنى ساعة أو ساعتين بعد الأكل، مثانته فاضية، ومن غير مجهود.",
+          "en": "Before taking BP: wait 1–2 hours after eating, empty bladder, no exercise."
+        },
+        {
+          "ar": "النبض والسباتي: شريان واحد في المرة، والاتنين مع بعض بيقللوا الدم للمخ.",
+          "en": "Pulse and carotid: one artery at a time; pressing both reduces blood flow to the brain."
+        },
+        {
+          "ar": "قبل الطرق: ابدأ طرق المثانة عند عظمة العانة، والكلية عند الضلع 12.",
+          "en": "Before percussing: start the bladder at the symphysis pubis, the kidney at the 12th rib."
+        }
+      ]
+    },
+    {
+      "ar": "علامات بتتسأل كتير",
+      "en": "Signs that come up often",
+      "points": [
+        {
+          "ar": "احمرار erythema: المنطقة سخنة.",
+          "en": "Erythema: the area is warm."
+        },
+        {
+          "ar": "يرقان jaundice: لون أصفر في الـ sclera والـ hard palate في النور الطبيعي.",
+          "en": "Jaundice: yellow sclera and hard palate in natural light."
+        },
+        {
+          "ar": "petechiae: نقط صغيرة بنفسجية محمرّة مش بتبهت بالضغط.",
+          "en": "Petechiae: tiny purplish-red dots that do not blanch on pressure."
+        },
+        {
+          "ar": "turgor: الجلد بيرجع ببطء، وده معناه جفاف.",
+          "en": "Poor turgor: the skin returns slowly, which means dehydration."
+        },
+        {
+          "ar": "جلد دافي طبيعي، والبارد معناه ضعف دورة أو صدمة.",
+          "en": "Warm skin is normal; cool skin means poor circulation or shock."
+        },
+        {
+          "ar": "macules و papules آفات صلبة، وvesicles و bullae فيها سائل، وpustules فيها صديد.",
+          "en": "Macules and papules are solid; vesicles and bullae contain fluid; pustules contain pus."
+        },
+        {
+          "ar": "CRAMPS في فحص الصدر: تشوه، حركة متناقضة، ألم، كتل، نبض الأورطي، حجم.",
+          "en": "CRAMPS for chest inspection: chest deformity, paradoxical movement, aches, masses, aortic pulsation, size."
+        }
+      ]
+    },
+    {
+      "ar": "أجزاء الإيد والوضع الصح",
+      "en": "Parts of the hand and the right position",
+      "points": [
+        {
+          "ar": "بطانة الصوابع finger pads: اللمس الخفيف، رطوبة الجلد، والنبض.",
+          "en": "Finger pads: light palpation, skin moisture, pulse."
+        },
+        {
+          "ar": "أطراف الصوابع fingertips: capillary refill.",
+          "en": "Fingertips: capillary refill."
+        },
+        {
+          "ar": "راحة الإيد palm: الاهتزاز الصوتي اللمسي.",
+          "en": "Palm: tactile vocal fremitus."
+        },
+        {
+          "ar": "بطانة أربع صوابع: لمس منطقة القلب.",
+          "en": "Palmar aspect of four fingers: palpating the heart area."
+        },
+        {
+          "ar": "ضهر الإيد: الحرارة.",
+          "en": "Dorsal surface: temperature."
+        },
+        {
+          "ar": "الفحص العام: من آخر السرير. الفحص الخاص: على يمين المريض.",
+          "en": "General inspection: at the end of the bed. Specific inspection: at the patient's right side."
+        },
+        {
+          "ar": "لمس الكلية: المريض نايم على ضهره، والإيد اليمين بتضغط لتحت.",
+          "en": "Kidney palpation: patient supine, the right hand presses down."
+        }
+      ]
+    },
+    {
+      "ar": "أنماط التنفس والحمى",
+      "en": "Breathing and fever patterns",
+      "points": [
+        {
+          "ar": "apnea غياب التنفس، bradypnea بطء المعدل، tachypnea سرعة مع تنفس سطحي.",
+          "en": "Apnea is absent breathing, bradypnea a slow rate, tachypnea a fast shallow rate."
+        },
+        {
+          "ar": "Kussmaul: سريع وعميق، وبيحصل في الحماض الأيضي زي الحماض السكري.",
+          "en": "Kussmaul: rapid and deep, seen in metabolic acidosis such as diabetic ketoacidosis."
+        },
+        {
+          "ar": "orthopnea: صعوبة التنفس بالاستلقاء، والمريض بيحتاج يقعد.",
+          "en": "Orthopnea: difficulty breathing lying flat, so the patient sits up."
+        },
+        {
+          "ar": "حمى مستمرة: مابتوصلش للطبيعي والتغيّر اليومي أقل من درجة.",
+          "en": "Continuous fever: never reaches baseline, daily variation under 1°C."
+        },
+        {
+          "ar": "حمى نازلة: مابتوصلش للطبيعي والتغيّر اليومي أكتر من درجة.",
+          "en": "Remittent fever: never reaches baseline, daily variation over 1°C."
+        },
+        {
+          "ar": "حمى راجعة: نوبات حمى بينها فترات بدون حرارة.",
+          "en": "Relapsing fever: febrile episodes separated by afebrile periods."
+        }
+      ]
+    }
+  ]
+}

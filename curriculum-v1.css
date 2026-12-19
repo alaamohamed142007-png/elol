@@ -800,3 +800,28 @@ a.cy-slot:hover { border-color: #bcd5c8; }
 .cy-vote-bar i { display: block; height: 100%; background: var(--ll-teal); border-radius: 999px; }
 .cy-vote-n { flex: none; font-size: 11.5px; color: var(--ds-ink-4); }
 .cy-vote-note { margin: 9px 0 0; font-size: 11.5px; color: var(--ds-ink-4); }
+
+/* ---------- ملاحظات نهائية ---------- */
+
+.fn-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 14px 0 0; padding: 12px 14px; border: 1px solid var(--ds-hairline); border-radius: 14px; background: var(--ds-raised); }
+.fn-meta { font-size: 12px; color: var(--ds-ink-2); }
+.fn-acts { display: flex; flex-wrap: wrap; gap: 6px; }
+.fn-btn { display: inline-flex; align-items: center; padding: 8px 14px; border: 1px solid #bcd5c8; border-radius: 999px; background: var(--ll-teal-soft); color: var(--ll-teal-dark); font: inherit; font-size: 12.5px; font-weight: 700; text-decoration: none; cursor: pointer; }
+.fn-g { margin: 22px 0 0; }
+.fn-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 0 0 10px; padding-block-end: 7px; border-block-end: 2px solid var(--ll-teal-soft); font-size: 16px; font-weight: 800; line-height: 1.5; color: var(--ds-ink); }
+.fn-n { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 8px; background: var(--ll-teal); color: #fff; font-size: 12.5px; font-weight: 800; }
+.fn-h-en { font-size: 12.5px; font-weight: 700; color: var(--ds-ink-3); }
+.fn-pts { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+.fn-pts li { padding: 10px 12px; border: 1px solid var(--ds-hairline); border-radius: 12px; background: var(--ds-raised); break-inside: avoid; }
+.fn-ar { margin: 0; font-size: 13.5px; line-height: 1.8; color: var(--ds-ink); }
+.fn-en { margin: 4px 0 0; font-size: 12px; line-height: 1.6; color: var(--ds-ink-3); }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .cy-crumb, .cy-kicker, .cy-back, .cy-foot, .fn-acts { display: none; }
+  .fn-g { margin: 0 0 10pt; }
+  .fn-h { font-size: 13pt; margin: 0 0 5pt; break-after: avoid; }
+  .fn-pts { gap: 4pt; }
+  .fn-pts li { border: 0; border-radius: 0; background: #fff; padding: 0 0 3pt; }
+  .fn-ar { font-size: 10.5pt; }
+  .fn-en { font-size: 9.5pt; }
+}

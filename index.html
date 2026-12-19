@@ -280,10 +280,15 @@
     <script>
       /* امسح إعداد وضع المذاكرة القديم، فهو لم يعد مستخدمًا. */
       try { localStorage.removeItem('elol-study-v1'); } catch (e) {}
-      try { localStorage.removeItem('ll-visitor-v1'); } catch (e) {}
+      /* الاسم اللي الزائر كتبه بيتحفظ (elol:name)، فالبوابة بتتخطاه بعد أول مرة. */
+      try { if ((localStorage.getItem('elol:name') || '').trim()) document.documentElement.classList.add('elol-returning'); } catch (e) {}
       window.addEventListener('pageshow', function (event) { if (event.persisted) window.location.reload(); });
       document.documentElement.classList.remove('ll-big', 'll-night');
     </script>
+    <style>
+      /* زائر راجع واسمه محفوظ: نخفي شاشة الاسم لحد ما الدخول التلقائي يتم */
+      html.elol-returning .ll-intro { visibility: hidden !important; }
+    </style>
     <style id="elol-logo">
       /* لوجو إلول: علامة نبض بالقلب تحت الاسم، وبس. */
       .ll-name-wrap{margin:0;font:inherit;font-weight:inherit}
@@ -381,7 +386,7 @@
     </div>
 
     <script src="./extras-v2.js" defer></script>
-    <script src="./curriculum-v1.js?v=59" defer></script>
+    <script src="./curriculum-v1.js?v=66" defer></script>
     <script src="./mistakes-v1.js" defer></script>
     <script src="./lecture-pages-v1.js" defer></script>
     <script src="./quran.js" defer></script>
@@ -390,6 +395,7 @@
     <script src="./extras-v8.js" defer></script>
     <script src="./extras-v9.js" defer></script>
     <script src="./extras-v10.js" defer></script>
+    <script src="./extras-v11.js" defer></script>
     <script>
       /* offline support + video download (added 2026-12-17) */
       (function () {
