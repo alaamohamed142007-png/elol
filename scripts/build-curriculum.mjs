@@ -366,3 +366,6 @@ for (const y of D.years) yearPage(y);
 haPage(D.courses['health-assessment-clinical']);
 obgynPage(D.courses['obgyn-practical']);
 runtimeJs();
+
+/* صفحات «اختبر نفسك» بتتبني من questions.json بتاع كل قسم */
+await import('./build-quiz.mjs');

@@ -188,7 +188,12 @@
             "تصويت"
           ],
           "slug": "01-basic-concept",
-          "files": {}
+          "files": {
+            "summary": true,
+            "video": true,
+            "audio": true,
+            "selftest": true
+          }
         },
         {
           "n": "٢",
@@ -200,7 +205,12 @@
             "تصويت"
           ],
           "slug": "02-respiratory-system",
-          "files": {}
+          "files": {
+            "summary": true,
+            "video": true,
+            "audio": true,
+            "selftest": true
+          }
         },
         {
           "n": "٣",

@@ -1,0 +1,215 @@
+{
+ "section": {
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "n": 1,
+  "slug": "basic-concept",
+  "title_ar": "أساسيات التقييم الصحي",
+  "title_en": "Basic Concept"
+ },
+ "questions": [
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "1. Which type of palpation uses one hand to apply pressure and the other hand to feel the structure?",
+   "q_ar": "أي نوع من اللمس بيستخدم إيد تضغط وإيد تحس؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Light palpation — لمس سطحي",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Deep palpation — لمس عميق",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Moderate palpation — لمس متوسط",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Bimanual palpation — لمس بإيدين",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "2. What is the main purpose of deep palpation?",
+   "q_ar": "إيه الهدف الأساسي من اللمس العميق؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Feel internal organs and masses — حس الأعضاء الداخلية والكتل",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "text": "Evaluate surface characteristics — تقييم سطح الجسم",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Elicit deep tendon reflexes — استثارة ردود الفعل",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Determine the color of a structure — تحديد لون الجزء",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "3. Which of the following organs produces a tympanic sound during percussion?",
+   "q_ar": "أي عضو بيدّي صوت طبلي (tympanic) وقت الطرق؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Lung — الرئة",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Spleen — الطحال",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Distended bladder — المثانة الممتلئة",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Stomach — المعدة",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "4. Which assessment method is used to evaluate superficial tenderness?",
+   "q_ar": "أي طريقة تقييم بتستخدم لتقييم الألم السطحي؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Light percussion — طرق خفيف",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Deep palpation — لمس عميق",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Bimanual percussion — طرق بإيدين",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Light palpation — لمس سطحي",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "5. Which technique is usually used to percuss the kidney?",
+   "q_ar": "أي طريقة بتستخدم عادةً في طرق الكلية؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Light percussion — طرق خفيف",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Intermediate percussion — طرق متوسط",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Mediate percussion — طرق غير مباشر",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Blunt percussion — طرق بضهر الإيد",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "1. The four assessment techniques are performed one at a time and in this order: inspection, palpation, percussion, auscultation.",
+   "q_ar": "الأدوات الأربعة بتتعمل واحدة واحدة وبنفس الترتيب ده.",
+   "answer": "الإجابة: صح (True) — ده نص الكتاب حرفيًا.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "2. Deep palpation is used to assess skin temperature.",
+   "q_ar": "اللمس العميق بيستخدم لتقييم درجة حرارة الجلد.",
+   "answer": "الإجابة: غلط (False) — الحرارة بتتقاس بـ dorsal surface من الإيد، واللمس العميق للأعضاء الداخلية والكتل.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "3. Tympanic sound is normally heard over the abdomen around the umbilicus.",
+   "q_ar": "الصوت الطبلي بيتسمع طبيعي في البطن حوالين السرة.",
+   "answer": "الإجابة: صح (True) — بسبب الهوا في الأمعاء الدقيقة.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "4. Indirect (mediate) percussion is the least used method of percussion.",
+   "q_ar": "الطرق غير المباشر هو أقل طرق الطرق استخدامًا.",
+   "answer": "الإجابة: غلط (False) — الكتاب بيقول إنه الأكثر استخدامًا.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "5. During inspection the nurse should touch the patient first, then look.",
+   "q_ar": "وقت الفحص بالنظر لازم تلمس المريض الأول وبعدين تبص.",
+   "answer": "الإجابة: غلط (False) — القاعدة look before touching، لأن اللمس بيغيّر الشكل.",
+   "type": "tf"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "1. List the four physical assessment techniques in order.",
+   "q_ar": "اذكر أدوات الفحص البدني الأربعة بالترتيب.",
+   "answer": "الإجابة: Inspection → Palpation → Percussion → Auscultation.",
+   "type": "short"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "2. Name the parts of the hand used in palpation and what each one assesses.",
+   "q_ar": "اذكر أجزاء الإيد المستخدمة في اللمس وكل جزء بيقيّم إيه.",
+   "answer": "الإجابة: Tips of fingers → capillary refill · Finger pads → moisture, texture, masses, tenderness, pulsations, organ size & shape · Palmar surface → vibration (fremitus) · Dorsal surface → temperature.",
+   "type": "short"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "3. Mention the types of percussion and one use for each.",
+   "q_ar": "اذكر أنواع الطرق واستخدام واحد لكل نوع.",
+   "answer": "الإجابة: Direct → tenderness of sinuses · Indirect (mediate) → الأكثر استخدامًا لفحص الصدر والبطن · Blunt → tenderness over organs as kidney.",
+   "type": "short"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "4. What are the principles of inspection?",
+   "q_ar": "اذكر قواعد الفحص بالنظر.",
+   "answer": "الإجابة: Comfortable room temperature · good lighting preferably sunlight · look before touching · expose the part and drape the rest · compare symmetric parts.",
+   "type": "short"
+  }
+ ]
+}

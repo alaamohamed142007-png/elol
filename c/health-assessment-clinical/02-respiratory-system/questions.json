@@ -1,0 +1,215 @@
+{
+ "section": {
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "n": 2,
+  "slug": "respiratory-system",
+  "title_ar": "تقييم الجهاز التنفسي",
+  "title_en": "Respiratory System Assessment"
+ },
+ "questions": [
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "1. Which of the following conditions produces a hyper-resonant sound during lung percussion?",
+   "q_ar": "أي حالة بتدّي صوت رنين زايد (hyper-resonant) وقت طرق الرئة؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Emphysema — انتفاخ رئوي",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "text": "Lobar pneumonia — التهاب رئوي فصّي",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Normal lung tissue — رئة طبيعية",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Pleural effusion — سائل في الغشاء",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "2. Which of the following is the main characteristic of bronchial breath sound?",
+   "q_ar": "إيه أهم صفة لصوت التنفس الشعبي (bronchial)؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Low pitched sound — نبرة منخفضة",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "High pitched sound — نبرة عالية",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "text": "Soft pitched sound — نبرة ناعمة",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Moderate pitched sound — نبرة متوسطة",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "3. What does the nurse assess when asking the patient to say the phrase 44 in Arabic?",
+   "q_ar": "الممرض بيقيّم إيه لما يطلب من المريض يقول «44» بالعربي؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Crepitus — فرقعة",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Tenderness — ألم بالضغط",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Surface masses — كتل سطحية",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Tactile vocal fremitus — اهتزاز الصوت",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "4. The nurse notes a bluish discoloration of the patient's conjunctiva. What does this sign indicate?",
+   "q_ar": "الممرض لاحظ لون أزرق في ملتحمة العين. العلامة دي بتدل على إيه؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pallor — شحوب",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Erythema — احمرار",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Cyanosis — ازرقاق",
+     "correct": true
+    },
+    {
+     "letter": "D",
+     "text": "Jaundice — صفار",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "5. Which of the following conditions produces a flat sound during lung percussion?",
+   "q_ar": "أي حالة بتدّي صوت مسطّح (flat) وقت طرق الرئة؟",
+   "type": "mcq",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Emphysema — انتفاخ رئوي",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "text": "Lobar pneumonia — التهاب رئوي فصّي",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "text": "Normal lung tissue — رئة طبيعية",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "text": "Pleural effusion — سائل في الغشاء",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "1. Normal respiratory rate in adults is 12 to 20 breaths per minute.",
+   "q_ar": "معدل التنفس الطبيعي في الكبار من 12 لـ 20 في الدقيقة.",
+   "answer": "الإجابة: صح (True) — وفي الرُضّع يوصل 40.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "2. Tactile vocal fremitus is assessed by asking the patient to say 99 in English or 44 in Arabic.",
+   "q_ar": "الـ fremitus بيتقاس لما تطلب من المريض يقول 99 بالإنجليزي أو 44 بالعربي.",
+   "answer": "الإجابة: صح (True) — براحة الإيد مفتوحة على ناحيتين الضهر.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "3. Increased fremitus on one side indicates pleural effusion on that side.",
+   "q_ar": "زيادة الاهتزاز في ناحية بتدل على سائل في الغشاء في الناحية دي.",
+   "answer": "الإجابة: غلط (False) — الزيادة بتدل على consolidation، والسائل بيقلّل الاهتزاز.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "4. Percussion of the lungs is light except the back, which is heavy.",
+   "q_ar": "طرق الرئة خفيف ما عدا الضهر فهو قوي.",
+   "answer": "الإجابة: صح (True) — والـ clavicle والـ sternum بيتطرقوا direct.",
+   "type": "tf"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "5. Vesicular breath sounds are best heard during expiration.",
+   "q_ar": "أصوات التنفس الحويصلية (vesicular) بتتسمع أوضح وقت الزفير.",
+   "answer": "الإجابة: غلط (False) — بتتسمع أوضح وقت inspiration.",
+   "type": "tf"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "1. List the equipment needed for respiratory assessment.",
+   "q_ar": "اذكر الأدوات اللازمة لتقييم الجهاز التنفسي.",
+   "answer": "الإجابة: Examination gown & drape · gloves · stethoscope (warm diaphragm and bell) · light source · mask.",
+   "type": "short"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "2. What does CRAMPS stand for in chest inspection?",
+   "q_ar": "الـ CRAMPS معناه إيه في فحص الصدر؟",
+   "answer": "الإجابة: Chest wall symmetry · Respiratory rate and pattern · Accessory muscle use · Masses or scars · Paradoxical movement · Skin/related structures.",
+   "type": "short"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "3. Mention the sites of anterior chest percussion.",
+   "q_ar": "اذكر أماكن طرق الصدر من قدام.",
+   "answer": "الإجابة: Apices above the clavicles · upper lobes 2nd–4th ICS midclavicular · inferior lobes 5th–6th ICS midaxillary · وبالعرض على الـ intercostal spaces مع المقارنة.",
+   "type": "short"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "4. What should the nurse comment on after chest auscultation?",
+   "q_ar": "لازم تعلّق على إيه بعد سماع الصدر؟",
+   "answer": "الإجابة: Breath sounds intensity (normal / increased / decreased)، والأفضل نقول breath sounds مش air entry، والطبيعي إنها متساوية على الناحيتين وأعلى في المناطق السفلى.",
+   "type": "short"
+  }
+ ]
+}
