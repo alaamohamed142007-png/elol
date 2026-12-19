@@ -14,29 +14,32 @@ const WA = 'https://wa.me/201551217310?s=t';
 const esc = (s) => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+const clean = (t) => String(t || '').replace(/^\s*\d+\.\s*/, '').trim();
+
 function norm(q) {
   if (q.type === 'mcq' && Array.isArray(q.options)) {
     const opts = q.options.map((o) => String(o.text || '').trim());
     let ok = q.options.findIndex((o) => o.correct === true);
     if (ok < 0 || opts.length < 2) return null;
-    return { kind: 'mcq', q: q.q_en || q.q_ar || '', ar: q.q_ar || '', opts, ok, why: '' };
+    return { kind: 'mcq', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts, ok, why: '' };
   }
   if (q.type === 'tf') {
     const a = String(q.answer || '');
     const isTrue = /\(True\)/.test(a) ? true : /\(False\)/.test(a) ? false : /صح/.test(a);
     return {
-      kind: 'tf', q: q.q_en || q.q_ar || '', ar: q.q_ar || '',
+      kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
       opts: ['صح (True)', 'غلط (False)'], ok: isTrue ? 0 : 1,
       why: a.replace(/^الإجابة:\s*/, '').trim()
     };
   }
-  return { kind: 'short', q: q.q_en || q.q_ar || '', ar: q.q_ar || '', opts: null, ok: -1, why: String(q.answer || '').replace(/^الإجابة:\s*/, '').trim() };
+  return { kind: 'short', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts: null, ok: -1, why: String(q.answer || '').replace(/^الإجابة:\s*/, '').trim() };
 }
 
 function page(sec, questions, slug) {
   const scored = questions.filter((q) => q.opts);
   const short = questions.filter((q) => !q.opts);
-  const data = { course: COURSE, lec: sec.n.padStart(2, '0'), lecName: sec.ar, scored, short };
+  const lecNum = (String(slug).match(/^(\d+)/) || [])[1] || sec.n;
+  const data = { course: COURSE, lec: lecNum, lecName: sec.ar, scored, short };
 
   const rows = [];
   let i = 0;
