@@ -1,0 +1,368 @@
+/* إلول — بيولّد صفحات السنين والمواد (HTML ثابت) من curriculum-v1.json.
+   التشغيل: node scripts/build-curriculum.mjs  (من جذر الريبو) */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = process.cwd();
+const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'curriculum-v1.json'), 'utf8'));
+const BASE = D.base;
+const WA = 'https://wa.me/201551217310?s=t';
+const SHORT = 'https://is.gd/elolnursing';
+
+const esc = (s) => String(s == null ? '' : s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const rel = (depth) => '../'.repeat(depth);
+const abs = (p) => BASE + p;
+
+function head(o) {
+  const css = rel(o.depth) + 'curriculum-v1.css';
+  return `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#f2ebdf" />
+<title>${esc(o.title)}</title>
+<meta name="description" content="${esc(o.desc)}" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="${esc(abs(o.path))}" />
+<link rel="manifest" href="${esc(abs('manifest.webmanifest'))}" />
+<link rel="icon" type="image/png" href="${esc(abs('icon-elol-192-v2.png'))}" />
+<link rel="apple-touch-icon" href="${esc(abs('apple-touch-elol-v2.png'))}" />
+<link rel="stylesheet" href="${esc(css)}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="اللول ملخصات تمريض" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:title" content="${esc(o.title)}" />
+<meta property="og:description" content="${esc(o.desc)}" />
+<meta property="og:url" content="${esc(abs(o.path))}" />
+<meta property="og:image" content="${esc(abs('og-cover.jpg'))}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="${esc(o.title)}" />
+<meta name="twitter:description" content="${esc(o.desc)}" />
+<meta name="twitter:image" content="${esc(abs('og-cover.jpg'))}" />
+${o.ld ? `<script type="application/ld+json">${JSON.stringify(o.ld)}</script>\n` : ''}</head>
+<body>
+<div class="cy-wrap">
+
+  <header class="cy-head">
+    <a class="cy-brand" href="${esc(rel(o.depth))}">
+      <img class="cy-avatar" src="${esc(abs('assets/avatar-4-6e710b3a.jpg'))}" alt="اللول ملخصات تمريض" width="46" height="46" />
+      <span class="cy-who">
+        <span class="cy-name">${esc(D.brand.name)}</span>
+        <span class="cy-tag">${esc(D.brand.tag)}</span>
+      </span>
+    </a>
+    <a class="cy-wa" href="${WA}" rel="noopener">واتساب</a>
+  </header>
+
+  <nav class="cy-crumb" aria-label="مسار الصفحة">
+    <a href="${esc(rel(o.depth))}">اللول ملخصات تمريض</a>
+    <span aria-hidden="true">›</span>
+    ${o.crumb.map((c, i) => (c.url
+      ? `<a href="${esc(c.url)}">${esc(c.name)}</a>`
+      : `<span>${esc(c.name)}</span>`) + (i < o.crumb.length - 1 ? '\n    <span aria-hidden="true">›</span>' : '')).join('\n    ')}
+  </nav>
+
+  <main class="cy-main">
+${o.body}
+  </main>
+
+  <footer class="cy-foot">
+    <p>اللول ملخصات تمريض (ELOL Nursing) — محاضرات وملخصات لكلية التمريض، سنة سنة ومادة مادة.</p>
+    <p>لو عندك سؤال في مادة، <a href="${WA}" rel="noopener">كلمني على واتساب</a>.</p>
+    <p>اللينك القصير للموقع: <a href="${SHORT}">is.gd/elolnursing</a></p>
+  </footer>
+</div>
+</body>
+</html>
+`;
+}
+
+function write(relPath, html) {
+  const full = path.join(ROOT, relPath);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, html);
+  console.log('wrote', relPath, html.length + 'b');
+}
+
+const AR = '٠١٢٣٤٥٦٧٨٩';
+const ar = (n) => String(n).replace(/[0-9]/g, (d) => AR[+d]);
+const count = (n, one, many) => `${ar(n)} ${n === 1 ? one : many}`;
+
+function yearCard(y, depth) {
+  const live = y.courses.filter((c) => c.state === 'live').length;
+  const meta = y.courses.length
+    ? `${count(y.courses.length, 'مادة', 'مواد')} · ${live ? count(live, 'مادة جاهزة', 'مواد جاهزة') : 'لسه مفيش حاجة جاهزة'}`
+    : 'لسه مفيش مواد';
+  return `      <a class="cy-year${y.current ? ' is-here' : ''}" href="${esc(rel(depth) + y.url)}">
+        <span class="cy-year-n" aria-hidden="true">${esc(y.nAr)}</span>
+        <span class="cy-year-body">
+          <span class="cy-year-name">${esc(y.name)}${y.current ? '<span class="cy-here-chip">اللي انت فيه</span>' : ''}</span>
+          <span class="cy-year-en" dir="ltr">${esc(y.en)}</span>
+          <span class="cy-year-meta">${esc(meta)}</span>
+        </span>
+        <span class="cy-year-go" aria-hidden="true">‹</span>
+      </a>`;
+}
+
+function courseCard(c, depth) {
+  const inner = `        <span class="cy-course-body">
+          <span class="cy-course-name">${esc(c.name)}</span>
+          <span class="cy-course-en" dir="ltr">${esc(c.en)}</span>
+          ${c.meta ? `<span class="cy-course-meta">${esc(c.meta)}</span>` : ''}
+        </span>
+        <span class="cy-state${c.state === 'live' ? ' is-live' : ''}">${c.state === 'live' ? 'جاهزة' : 'لسه'}</span>`;
+  if (c.state === 'live' && c.url) {
+    return `      <li><a class="cy-course is-live" href="${esc(rel(depth) + c.url)}">\n${inner}\n      </a></li>`;
+  }
+  return `      <li><div class="cy-course">\n${inner}\n      </div></li>`;
+}
+
+/* ---------- 1) صفحة السنين ---------- */
+function yearsPage() {
+  const depth = 1;
+  const body = `    <p class="cy-kicker">السنين</p>
+    <h1 class="cy-h1">سنين الكلية</h1>
+    <p class="cy-en-title" dir="ltr">Years</p>
+    <p class="cy-lede">الموقع بقى سنتين: أولى تخصصي وثانية تخصصي. اختار سنتك الأول، وبعدين المادة، وكل مادة ليها صفحتها.</p>
+
+    <div class="cy-years">
+${D.years.map((y) => yearCard(y, depth)).join('\n')}
+    </div>
+
+    <p class="cy-note">المحتوى بينزل مادة مادة. اللي مكتوب عليه «جاهزة» بيفتح دلوقتي، واللي عليه «لسه» بيتفتح أول ما محتواه ينزل.</p>`;
+  write('y/index.html', head({
+    depth, path: 'y/',
+    title: 'سنين الكلية — أولى تخصصي وثانية تخصصي | اللول ملخصات تمريض',
+    desc: 'سنين كلية التمريض على موقع اللول: أولى تخصصي وثانية تخصصي، ولكل سنة موادها وصفحاتها ومحاضراتها.',
+    crumb: [{ name: 'السنين' }],
+    ld: {
+      '@context': 'https://schema.org', '@type': 'CollectionPage',
+      name: 'سنين الكلية', inLanguage: 'ar', url: abs('y/'),
+      hasPart: D.years.map((y) => ({ '@type': 'CollectionPage', name: y.name, url: abs(y.url) }))
+    },
+    body
+  }));
+}
+
+/* ---------- 2) صفحة سنة ---------- */
+function yearPage(y) {
+  const depth = 2;
+  const live = y.courses.filter((c) => c.state === 'live');
+  const body = `    <p class="cy-kicker">السنين</p>
+    <h1 class="cy-h1">${esc(y.name)}</h1>
+    <p class="cy-en-title" dir="ltr">${esc(y.en)}</p>
+    <p class="cy-lede">${esc(y.lede)}</p>
+
+    <h2 class="cy-sec-title">المواد <small>${count(y.courses.length, 'مادة', 'مواد')}${live.length ? ' · ' + count(live.length, 'مادة جاهزة', 'مواد جاهزة') : ''}</small></h2>
+    <ul class="cy-courses">
+${y.courses.map((c) => courseCard(c, depth)).join('\n')}
+    </ul>
+${live.length ? '' : `
+    <div class="cy-empty">
+      <p class="cy-empty-t">لسه مفيش محتوى في السنة دي</p>
+      <p class="cy-empty-s">أول ما مادة تنزل هتلاقيها هنا، ومعاها محاضراتها وملفاتها.</p>
+    </div>`}
+
+    <a class="cy-back" href="${esc(rel(depth) + 'y/')}">→ كل السنين</a>`;
+  write(y.url + 'index.html', head({
+    depth, path: y.url,
+    title: `${y.name} — المواد | اللول ملخصات تمريض`,
+    desc: `${y.name} على موقع اللول: ${y.courses.map((c) => c.name).join('، ')}.`,
+    crumb: [{ name: 'السنين', url: rel(depth) + 'y/' }, { name: y.name }],
+    ld: {
+      '@context': 'https://schema.org', '@type': 'CollectionPage',
+      name: y.name, inLanguage: 'ar', url: abs(y.url),
+      hasPart: live.map((c) => ({ '@type': 'Course', name: c.name, url: abs(c.url) }))
+    },
+    body
+  }));
+}
+
+/* ---------- 3) صفحة مادة — تقييم صحي عملي ---------- */
+function slotHref(s, sl, ctx) {
+  if (!s.files || !s.files[sl.k]) return null;
+  return rel(ctx.depth) + 'c/' + ctx.courseId + '/' + s.slug + '/' + sl.file;
+}
+
+function sectionCard(s, slots, ctx) {
+  const ready = slots.filter((sl) => s.files && s.files[sl.k]).length;
+  const slotHtml = slots.map((sl) => {
+    const href = slotHref(s, sl, ctx);
+    const inner = `<span class="cy-slot-k">${esc(sl.name)}</span>
+            <span class="cy-slot-s">${href ? 'افتح' : 'لسه'}</span>`;
+    if (href) return `          <li><a class="cy-slot is-on" href="${esc(href)}">\n            ${inner}\n          </a></li>`;
+    return `          <li class="cy-slot">\n            ${inner}\n          </li>`;
+  }).join('\n');
+  const extras = s.extras && s.extras.length
+    ? `\n        <p class="cy-extras"><span>زي ما بعت كمان (لسه):</span>${s.extras.map((x) => `<span class="cy-extra">${esc(x)}</span>`).join('')}</p>`
+    : '';
+  return `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-n" aria-hidden="true">${esc(s.n)}</span>
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(s.ar)}</span>
+            <span class="cy-sec-en" dir="ltr">${esc(s.en)}</span>
+          </span>
+          <span class="cy-state${ready ? ' is-live' : ''}">${ready ? ar(ready) + ' من ' + ar(slots.length) : 'لسه فاضي'}</span>
+        </div>
+        <ul class="cy-slots">
+${slotHtml}
+        </ul>${extras}
+      </li>`;
+}
+
+function haPage(c) {
+  const depth = 3;
+  const body = `    <p class="cy-kicker">أولى تخصصي</p>
+    <h1 class="cy-h1">${esc(c.title)}</h1>
+    <p class="cy-en-title" dir="ltr">${esc(c.en)}</p>
+    <p class="cy-lede">${esc(c.lede)}</p>
+    <p class="cy-note">${esc(c.note)}</p>
+
+    <ul class="cy-legend" aria-label="خانات كل قسم">
+${c.slots.map((s) => `      <li>${esc(s.name)}</li>`).join('\n')}
+    </ul>
+
+    <h2 class="cy-sec-title">الأقسام <small>${count(c.sections.length, 'قسم', 'أقسام')} · كل قسم فيه ${count(c.slots.length, 'خانة', 'خانات')}</small></h2>
+    <ul class="cy-sections">
+${c.sections.map((s) => sectionCard(s, c.slots, { depth, courseId: 'health-assessment-clinical' })).join('\n')}
+    </ul>
+
+    <h2 class="cy-sec-title">آخر المادة <small>ملاحظات وبنك أسئلة وتصويت</small></h2>
+    <ul class="cy-sections">
+${c.finals.map((f) => `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-n" aria-hidden="true">${esc(f.n)}</span>
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(f.ar)}</span>
+            <span class="cy-sec-en" dir="ltr">${esc(f.en)}</span>
+          </span>
+          <span class="cy-state">لسه</span>
+        </div>
+      </li>`).join('\n')}
+    </ul>
+
+    <h2 class="cy-sec-title">محطات الامتحان العملي <small>${count(c.stations.length, 'محطة', 'محطات')}</small></h2>
+    <ul class="cy-stations">
+${c.stations.map((s) => `      <li class="cy-station">
+        <span class="cy-station-n" aria-hidden="true">${esc(s.n)}</span>
+        <span class="cy-station-t">
+          <span class="cy-station-ar">${esc(s.ar)}</span>
+          <span class="cy-station-en" dir="ltr">${esc(s.en)}</span>
+        </span>
+        <span class="cy-state">لسه</span>
+      </li>`).join('\n')}
+    </ul>
+
+    <a class="cy-back" href="${esc(rel(depth) + 'y/spec-1/')}">→ كل مواد أولى تخصصي</a>`;
+  write(c.url + 'index.html', head({
+    depth, path: c.url,
+    title: `${c.title} — ٦ أقسام و١٠ محطات | اللول ملخصات تمريض`,
+    desc: `${c.title} (${c.en}): ٦ أقسام — ${c.sections.map((s) => s.en).join('، ')} — و١٠ محطات للامتحان العملي. الصفحة جاهزة وخانات المحتوى بتتفتح أول ما ينزل.`,
+    crumb: [
+      { name: 'السنين', url: rel(depth) + 'y/' },
+      { name: 'أولى تخصصي', url: rel(depth) + 'y/spec-1/' },
+      { name: c.title }
+    ],
+    ld: {
+      '@context': 'https://schema.org', '@type': 'Course',
+      name: c.title, alternateName: c.en, inLanguage: 'ar', url: abs(c.url),
+      provider: { '@type': 'Organization', name: 'اللول ملخصات تمريض', url: BASE },
+      hasPart: c.sections.map((s) => ({ '@type': 'LearningResource', name: s.ar, alternateName: s.en }))
+    },
+    body
+  }));
+}
+
+/* ---------- 4) صفحة مادة — التمريض العملي (نسا وتوليد) ---------- */
+function obgynPage(c) {
+  const depth = 3;
+  const body = `    <p class="cy-kicker">ثانية تخصصي</p>
+    <h1 class="cy-h1">${esc(c.title)}</h1>
+    <p class="cy-en-title" dir="ltr">${esc(c.en)}</p>
+    <p class="cy-lede">${esc(c.lede)}</p>
+
+    <a class="cy-cta" href="${esc(rel(depth))}">افتح الكورس التفاعلي</a>
+    <p class="cy-note">${esc(c.note)}</p>
+
+    <h2 class="cy-sec-title">المحاضرات <small>${count(c.lectures.length, 'محاضرة', 'محاضرات')} · لكل واحدة صفحة وملف PDF وفيديو</small></h2>
+    <ul class="cy-lects">
+${c.lectures.map((l) => `      <li><a class="cy-lect" href="${esc(rel(depth) + 'l/' + l.slug + '/')}">
+        <span class="cy-lect-n" aria-hidden="true">${esc(l.n)}</span>
+        <span class="cy-lect-t">
+          <span class="cy-lect-ar">${esc(l.ar)}</span>
+          <span class="cy-lect-en" dir="ltr">${esc(l.en)}</span>
+        </span>
+        <span class="cy-lect-len" dir="ltr">${esc(l.length)}</span>
+      </a></li>`).join('\n')}
+    </ul>
+
+    <h2 class="cy-sec-title">آخر المادة <small>ملاحظات وبنك أسئلة وتصويت</small></h2>
+    <ul class="cy-sections">
+${c.finals.map((f) => `      <li class="cy-sec">
+        <div class="cy-sec-head">
+          <span class="cy-sec-n" aria-hidden="true">${esc(f.n)}</span>
+          <span class="cy-sec-t">
+            <span class="cy-sec-ar">${esc(f.ar)}</span>
+            <span class="cy-sec-en" dir="ltr">${esc(f.en)}</span>
+          </span>
+          <span class="cy-state">لسه</span>
+        </div>
+      </li>`).join('\n')}
+    </ul>
+
+    <a class="cy-back" href="${esc(rel(depth) + 'y/spec-2/')}">→ كل مواد ثانية تخصصي</a>`;
+  write(c.url + 'index.html', head({
+    depth, path: c.url,
+    title: `${c.title} — ١٢ محاضرة PDF وفيديو | اللول ملخصات تمريض`,
+    desc: `${c.title} (${c.en}): ١٢ محاضرة تمريض عملي في نسا وتوليد، لكل محاضرة ملف PDF وفيديو شرح وصفحة خلاصة وأسئلة.`,
+    crumb: [
+      { name: 'السنين', url: rel(depth) + 'y/' },
+      { name: 'ثانية تخصصي', url: rel(depth) + 'y/spec-2/' },
+      { name: c.title }
+    ],
+    ld: {
+      '@context': 'https://schema.org', '@type': 'Course',
+      name: c.title, alternateName: c.en, inLanguage: 'ar', url: abs(c.url),
+      provider: { '@type': 'Organization', name: 'اللول ملخصات تمريض', url: BASE },
+      hasPart: c.lectures.map((l) => ({ '@type': 'LearningResource', name: l.ar, alternateName: l.en, url: abs('l/' + l.slug + '/') }))
+    },
+    body
+  }));
+}
+
+/* ---------- 5) curriculum-v1.js (بيانات + شريط السنين + مساحة الأسماء) ---------- */
+function runtimeJs() {
+  const order = D.years.map((y) => y.id);
+  const data = {
+    root: '/elol/',
+    defaultCourse: 'obgyn-practical',
+    years: D.years.map((y) => ({
+      id: y.id, name: y.name, url: y.url, current: !!y.current,
+      courses: y.courses.map((c) => ({
+        id: c.id, name: c.name, url: c.url || null, state: c.state, here: !!c.here
+      }))
+    })),
+    order,
+    courses: Object.keys(D.courses).reduce((acc, k) => {
+      acc[k] = { name: D.courses[k].title, url: D.courses[k].url };
+      return acc;
+    }, {})
+  };
+  const src = fs.readFileSync(path.join(ROOT, 'scripts/curriculum-runtime.js'), 'utf8');
+  const out = src.replace('/*__DATA__*/ null', JSON.stringify(data));
+  fs.writeFileSync(path.join(ROOT, 'curriculum-v1.js'), out);
+  console.log('wrote curriculum-v1.js', out.length + 'b');
+}
+
+/* ---------- تشغيل ---------- */
+yearsPage();
+for (const y of D.years) yearPage(y);
+haPage(D.courses['health-assessment-clinical']);
+obgynPage(D.courses['obgyn-practical']);
+runtimeJs();

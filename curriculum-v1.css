@@ -1,0 +1,686 @@
+/* إلول — طبقة السنوات والمواد (v1)
+   نفس بالِت الموقع وخط Cairo، عشان صفحات السنين والمواد تبان جزء من الموقع.
+   الصفحات دي HTML ثابت (مفيش جافاسكريبت) وبتتولّد من curriculum-v1.json. */
+
+@font-face {
+  font-family: Cairo;
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url(/elol/assets/cairo1-CJWMIGCx.woff2) format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: Cairo;
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url(/elol/assets/cairo2-PfPtmrPZ.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --ds-page: #f2ebdf;
+  --ds-raised: #faf4ea;
+  --ds-ink: #33302b;
+  --ds-ink-2: #6f675d;
+  --ds-ink-4: #9a9186;
+  --ds-hairline: #e2d7c6;
+  --ll-teal: #3c7d68;
+  --ll-teal-dark: #2f6a56;
+  --ll-teal-soft: #e9f2ec;
+  --ll-rose: #b06a80;
+  --ll-sand: #efe6d8;
+  --ds-font-display: "Cairo", Georgia, serif;
+  --ds-font-text: "Cairo", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--ds-page);
+  color: var(--ds-ink);
+  font-family: var(--ds-font-text);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+a { color: var(--ll-teal-dark); }
+
+.cy-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 16px calc(34px + env(safe-area-inset-bottom));
+}
+
+/* ---------- الهيدر ---------- */
+
+.cy-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block-end: 14px;
+  border-bottom: 1px solid var(--ds-hairline);
+}
+
+.cy-brand {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: inherit;
+  min-width: 0;
+}
+
+.cy-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 33%;
+  flex: none;
+  background: var(--ll-sand);
+}
+
+.cy-who { display: flex; flex-direction: column; min-width: 0; }
+
+.cy-name {
+  position: relative;
+  display: inline-block;
+  font-family: var(--ds-font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.cy-name::after {
+  content: "";
+  display: block;
+  width: calc(100% - 0.3em);
+  height: 0.46em;
+  margin-block-start: 0.1em;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 20' preserveAspectRatio='none'%3E%3Cpath d='M150 12h-34l-7-9-9 17-8-12-5 4h-62' fill='none' stroke='%23b06a80' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12 21c-7.2-5-10-8.4-10-12.2C2 5.9 4.3 3.6 7.3 3.6c1.9 0 3.6 1.1 4.7 2.9 1.1-1.8 2.8-2.9 4.7-2.9 3 0 5.3 2.3 5.3 5.2 0 3.8-2.8 7.2-10 12.2z' fill='%23b06a80' transform='translate(2,0) scale(0.86)'/%3E%3C/svg%3E");
+}
+
+.cy-tag {
+  margin-block-start: 5px;
+  font-size: 11.5px;
+  color: var(--ds-ink-2);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.cy-wa {
+  flex: none;
+  padding: 7px 13px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 999px;
+  background: var(--ds-raised);
+  color: var(--ll-teal-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ---------- المسار ---------- */
+
+.cy-crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-block: 14px 0;
+  font-size: 12px;
+  color: var(--ds-ink-4);
+}
+
+.cy-crumb a { color: var(--ds-ink-2); text-decoration: none; }
+.cy-crumb a:hover { color: var(--ll-teal-dark); }
+.cy-crumb span[aria-hidden] { color: var(--ds-ink-4); }
+
+/* ---------- العنوان ---------- */
+
+.cy-main { padding-block-start: 14px; }
+
+.cy-kicker {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--ll-teal-dark);
+}
+
+.cy-h1 {
+  margin: 4px 0 0;
+  font-family: var(--ds-font-display);
+  font-size: 27px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.cy-en-title {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--ds-ink-4);
+  letter-spacing: 0.02em;
+}
+
+.cy-lede {
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: var(--ds-ink-2);
+}
+
+.cy-note {
+  margin: 12px 0 0;
+  padding: 11px 13px;
+  border: 1px dashed var(--ds-hairline);
+  border-radius: 12px;
+  background: #f7efe3;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--ds-ink-2);
+}
+
+/* ---------- السنين ---------- */
+
+.cy-years {
+  display: grid;
+  gap: 10px;
+  margin-block-start: 18px;
+}
+
+.cy-year {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 16px;
+  background: var(--ds-raised);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.cy-year:active { background: #f4ebdd; }
+.cy-year:hover { border-color: #d3c4ad; }
+
+.cy-year.is-here {
+  border-color: #bcd5c8;
+  background: var(--ll-teal-soft);
+}
+
+.cy-year-n {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #f1e6d6;
+  color: var(--ll-teal-dark);
+  font-family: var(--ds-font-display);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.cy-year.is-here .cy-year-n { background: #d8e9e0; }
+
+.cy-year-body { flex: 1 1 auto; min-width: 0; }
+
+.cy-year-name {
+  display: block;
+  font-family: var(--ds-font-display);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.cy-year-en {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ds-ink-4);
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.cy-year-meta {
+  display: block;
+  margin-block-start: 3px;
+  font-size: 12.5px;
+  color: var(--ds-ink-2);
+  line-height: 1.6;
+}
+
+.cy-year-go {
+  flex: none;
+  font-size: 18px;
+  color: var(--ds-ink-4);
+}
+
+.cy-here-chip {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #d8e9e0;
+  color: var(--ll-teal-dark);
+  font-size: 11px;
+  font-weight: 700;
+  vertical-align: 2px;
+}
+
+/* ---------- المواد ---------- */
+
+.cy-sec-title {
+  margin: 24px 0 10px;
+  font-family: var(--ds-font-display);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.cy-sec-title small {
+  display: block;
+  margin-block-start: 2px;
+  font-family: var(--ds-font-text);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ds-ink-4);
+}
+
+.cy-courses {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cy-course {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 13px 14px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 16px;
+  background: var(--ds-raised);
+  color: inherit;
+  text-decoration: none;
+}
+
+a.cy-course:active { background: #f4ebdd; }
+a.cy-course:hover { border-color: #d3c4ad; }
+
+.cy-course.is-live { border-color: #bcd5c8; }
+
+.cy-course-body { flex: 1 1 auto; min-width: 0; }
+
+.cy-course-name {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cy-course-en {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ds-ink-4);
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+}
+
+.cy-course-meta {
+  display: block;
+  margin-block-start: 4px;
+  font-size: 12.5px;
+  color: var(--ll-teal-dark);
+  line-height: 1.6;
+}
+
+.cy-state {
+  flex: none;
+  align-self: center;
+  padding: 3px 9px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 999px;
+  background: #f4ecdf;
+  color: var(--ds-ink-4);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cy-state.is-live {
+  border-color: #bcd5c8;
+  background: var(--ll-teal-soft);
+  color: var(--ll-teal-dark);
+}
+
+/* ---------- حالة فاضية ---------- */
+
+.cy-empty {
+  margin-block-start: 18px;
+  padding: 26px 18px;
+  border: 1px dashed var(--ds-hairline);
+  border-radius: 18px;
+  background: #f7efe3;
+  text-align: center;
+}
+
+.cy-empty-t {
+  margin: 0;
+  font-family: var(--ds-font-display);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.cy-empty-s {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: var(--ds-ink-2);
+}
+
+/* ---------- أقسام المادة ---------- */
+
+.cy-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-block-start: 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.cy-legend li {
+  padding: 4px 10px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 999px;
+  background: var(--ds-raised);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ds-ink-2);
+}
+
+.cy-sections {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cy-sec {
+  padding: 13px 14px 12px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 16px;
+  background: var(--ds-raised);
+}
+
+.cy-sec-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cy-sec-n {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #f1e6d6;
+  color: var(--ll-teal-dark);
+  font-family: var(--ds-font-display);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.cy-sec-t { flex: 1 1 auto; min-width: 0; }
+
+.cy-sec-ar {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cy-sec-en {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ds-ink-4);
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+.cy-slots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 11px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cy-slot {
+  display: flex;
+  color: inherit;
+  text-decoration: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid #ece2d2;
+  border-radius: 10px;
+  background: #fdf8f0;
+}
+
+.cy-slot-k {
+  min-width: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ds-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cy-slot-s {
+  flex: none;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--ds-ink-4);
+  white-space: nowrap;
+}
+
+.cy-slot.is-on {
+  border-color: #bcd5c8;
+  background: var(--ll-teal-soft);
+}
+
+a.cy-slot:hover { border-color: #bcd5c8; }
+.cy-slot.is-on .cy-slot-k { color: var(--ll-teal-dark); }
+.cy-slot.is-on .cy-slot-s { color: var(--ll-teal-dark); }
+
+.cy-extras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 9px 0 0;
+  font-size: 11.5px;
+  color: var(--ds-ink-4);
+  line-height: 1.6;
+}
+
+.cy-extra {
+  padding: 2px 8px;
+  border: 1px dashed #ddd0ba;
+  border-radius: 999px;
+  background: #fbf4e8;
+  font-size: 11px;
+  color: var(--ds-ink-2);
+}
+
+/* ---------- المحطات ---------- */
+
+.cy-stations {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cy-station {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 13px;
+  background: var(--ds-raised);
+}
+
+.cy-station-n {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f1e6d6;
+  color: var(--ll-teal-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.cy-station-t { flex: 1 1 auto; min-width: 0; }
+
+.cy-station-ar {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cy-station-en {
+  display: block;
+  font-size: 11px;
+  color: var(--ds-ink-4);
+  line-height: 1.45;
+}
+
+/* ---------- المحاضرات (مادة نسا) ---------- */
+
+.cy-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-block-start: 16px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: var(--ll-teal-dark);
+  color: #fffdf7;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 14px #2f6a5626;
+}
+
+.cy-cta:active { background: #275847; }
+
+.cy-lects {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cy-lect {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 12px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 13px;
+  background: var(--ds-raised);
+  color: inherit;
+  text-decoration: none;
+}
+
+.cy-lect:active { background: #f4ebdd; }
+
+.cy-lect-n {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #f1e6d6;
+  color: var(--ll-teal-dark);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.cy-lect-t { flex: 1 1 auto; min-width: 0; }
+
+.cy-lect-ar {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cy-lect-en {
+  display: block;
+  font-size: 11px;
+  color: var(--ds-ink-4);
+  line-height: 1.45;
+}
+
+.cy-lect-len {
+  flex: none;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ds-ink-4);
+}
+
+/* ---------- الفوتر ---------- */
+
+.cy-foot {
+  margin-block-start: 26px;
+  padding-block-start: 16px;
+  border-top: 1px solid var(--ds-hairline);
+  font-size: 12.5px;
+  line-height: 1.9;
+  color: var(--ds-ink-4);
+}
+
+.cy-foot a { color: var(--ds-ink-2); }
+.cy-foot p { margin: 0 0 4px; }
+
+.cy-back {
+  display: inline-block;
+  margin-block-start: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--ll-teal-dark);
+}
