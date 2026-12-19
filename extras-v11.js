@@ -69,11 +69,16 @@
       setTimeout(function () {
         var again = gateButton();
         if (again && !again.disabled) again.click();
-      }, 60);
+      }, 300);
+      setTimeout(function () {
+        if (!gate()) return;
+        var again = gateButton();
+        if (again && !again.disabled) again.click();
+      }, 1200);
     }
 
     /* لو التحية ما اشتغلتش (الضغطة مش من إيد الزائر)، بنقفلها عشان البوابة تفتح */
-    if (clicked && tries % 6 === 0) {
+    if (clicked && tries > 10 && tries % 3 === 0) {
       var audio = document.querySelector('.ll-intro audio');
       if (audio) {
         try { audio.dispatchEvent(new Event('ended')); } catch (e) {}
