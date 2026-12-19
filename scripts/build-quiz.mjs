@@ -16,6 +16,10 @@ const esc = (s) => String(s == null ? '' : s)
 
 const clean = (t) => String(t || '').replace(/^\s*\d+\.\s*/, '').trim();
 
+function arn(n) {
+  return String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
+}
+
 function norm(q) {
   if (q.type === 'mcq' && Array.isArray(q.options)) {
     const en = q.options.map((o) => String(o.en || o.text || '').trim());
@@ -88,7 +92,7 @@ function page(sec, questions, slug) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#f2ebdf" />
 <title>اختبر نفسك · ${esc(sec.ar)} | ${esc(C.title)}</title>
-<meta name="description" content="اختبر نفسك في ${esc(sec.ar)} — ${esc(C.title)}: ${scored.length} سؤال اختيار وصح وغلط بيتصحّحوا على طول، وأي سؤال تغلط فيه بيتسجل في غلطاتي." />
+<meta name="description" content="اختبر نفسك في ${esc(sec.ar)} — ${esc(C.title)}: ${questions.length} سؤال، ${scored.length} منهم بيتصحّحوا على طول، وأي سؤال تغلط فيه بيتسجل في غلطاتي." />
 <meta name="robots" content="index, follow" />
 <link rel="stylesheet" href="../../../curriculum-v1.css" />
 <style>
@@ -118,7 +122,7 @@ function page(sec, questions, slug) {
   <p class="cy-kicker">${esc(C.title)} · قسم ${esc(sec.n)}</p>
   <h1 class="cy-h1">${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Self test</p>
-  <p class="cy-lede">${scored.length} سؤال اختيار وصح وغلط بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.${short.length ? ` وفي ${short.length} أسئلة مقالية بتشوف إجابتها بعد ما تحاول.` : ''}</p>
+  <p class="cy-lede">${arn(questions.length)} سؤال في القسم، ${arn(scored.length)} منهم اختيار وصح وغلط بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.</p>
 
   <div class="qz-bar" role="status" aria-live="polite">
     <span>صح <b class="qz-ok">٠</b></span>
@@ -249,7 +253,7 @@ function printPage(sec, questions, slug) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#f2ebdf" />
 <title>أسئلة ${esc(sec.ar)} — ${esc(C2.title)} | اللول ملخصات تمريض</title>
-<meta name="description" content="أسئلة ${esc(sec.ar)} من ${esc(C2.title)}: ${mcq} سؤال اختيار وصح وغلط والإجابة الصح معلّمة، و${short} أسئلة مقالية بإجابتها. ورقة للطباعة." />
+<meta name="description" content="أسئلة ${esc(sec.ar)} من ${esc(C2.title)}: ${arn(questions.length)} سؤال، والإجابة الصح معلّمة. ورقة للطباعة." />
 <meta name="robots" content="index, follow" />
 <link rel="stylesheet" href="../../../curriculum-v1.css" />
 <style>
@@ -289,10 +293,10 @@ function printPage(sec, questions, slug) {
   <p class="cy-kicker">${esc(C2.title)} · قسم ${esc(sec.n)}</p>
   <h1 class="cy-h1">أسئلة ${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Questions</p>
-  <p class="cy-lede">${mcq} سؤال اختيار وصح وغلط، والإجابة الصح معلّمة بأخضر، و${short} أسئلة مقالية بإجابتها. نفس أسئلة «اختبر نفسك» بالظبط، بس دي للطباعة.</p>
+  <p class="cy-lede">${arn(questions.length)} سؤال في القسم، والإجابة الصح معلّمة بأخضر. نفس أسئلة «اختبر نفسك» بالظبط، بس دي للطباعة.</p>
 
   <div class="qp-head">
-    <span class="qp-meta">${mcq + short} سؤال · ${esc(C2.title)} · قسم ${esc(sec.n)}</span>
+    <span class="qp-meta">${arn(questions.length)} سؤال · ${esc(C2.title)} · قسم ${esc(sec.n)}</span>
     <button type="button" class="qp-print" onclick="window.print()">اطبع الورقة</button>
   </div>
 
