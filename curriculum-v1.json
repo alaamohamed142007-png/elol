@@ -293,6 +293,8 @@
           "files": {
             "summary": true,
             "video": true,
+            "questions": true,
+            "selftest": true,
             "audio": true
           }
         },
@@ -309,6 +311,8 @@
           "files": {
             "summary": true,
             "video": true,
+            "questions": true,
+            "selftest": true,
             "audio": true
           }
         },
@@ -325,6 +329,8 @@
           "files": {
             "summary": true,
             "video": true,
+            "questions": true,
+            "selftest": true,
             "audio": true
           }
         }

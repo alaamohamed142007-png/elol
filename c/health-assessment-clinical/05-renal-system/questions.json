@@ -1,0 +1,240 @@
+{
+ "section": {
+  "year": "أولى تخصصي",
+  "course": "Health Assessment (Clinical)",
+  "n": 5,
+  "slug": "05-renal-system",
+  "title_ar": "تقييم الجهاز الكلوي",
+  "title_en": "Renal System Assessment"
+ },
+ "questions": [
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "During the physical examination, the nurse auscultated the renal artery and heard bruit sounds. What does this sign indicate?",
+   "q_ar": "",
+   "type": "mcq",
+   "why": "A renal bruit suggests turbulent flow through a narrowed renal artery.",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Simple kidney cysts",
+     "ar": "أكياس بسيطة",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Renal artery stenosis",
+     "ar": "ضيق شريان الكلية",
+     "correct": true
+    },
+    {
+     "letter": "C",
+     "en": "Renal tubular acidosis",
+     "ar": "حماض أنبوبي كلوي",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Polycystic kidney disease",
+     "ar": "مرض الكلى المتعددة الأكياس",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "Which of the following techniques is used for assessing the presence of kidney tenderness?",
+   "q_ar": "",
+   "type": "mcq",
+   "why": "Kidney tenderness is the costovertebral angle, assessed by percussion.",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Inspection",
+     "ar": "نظر",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Palpation",
+     "ar": "لمس",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Percussion",
+     "ar": "طرق",
+     "correct": true
+    },
+    {
+     "letter": "D",
+     "en": "Auscultation",
+     "ar": "سماع",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "Mr. Ahmed has a large tumor in his left kidney. Which technique is used to determine the size of his tumor?",
+   "q_ar": "",
+   "type": "mcq",
+   "why": "Palpation delineates organs and masses, so it is used to size a large tumor.",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Palpation",
+     "ar": "لمس",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "en": "Percussion",
+     "ar": "طرق",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Inspection",
+     "ar": "نظر",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Auscultation",
+     "ar": "سماع",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "The nurse percussed the patient's bladder and reported retained urine. Which sound does she hear?",
+   "q_ar": "",
+   "type": "mcq",
+   "why": "Dullness over the bladder after emptying signals retained urine; tympany is normal.",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Flat sound",
+     "ar": "صوت مسطّح",
+     "correct": false
+    },
+    {
+     "letter": "B",
+     "en": "Resonant sound",
+     "ar": "صوت رنين",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Tympanic sound",
+     "ar": "صوت طبلي (ده الطبيعي)",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "Dull sound",
+     "ar": "صوت غليظ",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "group": "أ) اختار الإجابة الصحيحة — MCQ",
+   "q_en": "Where does the nurse place the stethoscope to auscultate the renal arteries?",
+   "q_ar": "",
+   "type": "mcq",
+   "why": "The renal arteries are auscultated above the umbilicus and to both sides of it.",
+   "options": [
+    {
+     "letter": "A",
+     "en": "Above the umbilicus, then to the left and right of it",
+     "ar": "فوق السرة وعلى شمالها ويمينها",
+     "correct": true
+    },
+    {
+     "letter": "B",
+     "en": "Over the symphysis pubis",
+     "ar": "فوق عظمة العانة",
+     "correct": false
+    },
+    {
+     "letter": "C",
+     "en": "Over the costovertebral angle",
+     "ar": "عند الزاوية الضلعية الفقرية",
+     "correct": false
+    },
+    {
+     "letter": "D",
+     "en": "At the right iliac crest",
+     "ar": "عند عرف الحوض اليمين",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "The kidneys are normally palpable.",
+   "q_ar": "",
+   "type": "tf",
+   "answer": "الإجابة: False"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "A renal bruit may indicate renal artery stenosis.",
+   "q_ar": "",
+   "type": "tf",
+   "answer": "الإجابة: True"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "Tympany over the bladder after emptying suggests retained urine.",
+   "q_ar": "",
+   "type": "tf",
+   "answer": "الإجابة: False"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "CVA tenderness is assessed by percussing over the 12th rib posteriorly while the patient sits up.",
+   "q_ar": "",
+   "type": "tf",
+   "answer": "الإجابة: True"
+  },
+  {
+   "group": "ب) صح أو غلط — True or False",
+   "q_en": "An empty bladder is normally neither palpable nor tender.",
+   "q_ar": "",
+   "type": "tf",
+   "answer": "الإجابة: True"
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "How do you assess the costovertebral angle for tenderness?",
+   "q_ar": "",
+   "type": "short",
+   "answer": "Answer: Ask the patient to sit up · place one hand over the posterior costovertebral angle at the 12th rib · percuss gently and note any discomfort."
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "What is the normal percussion sound over the bladder, and what does dullness mean?",
+   "q_ar": "",
+   "type": "short",
+   "answer": "Answer: Tympany is normal after emptying · dullness signals retained urine."
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "Describe how to palpate the right kidney.",
+   "q_ar": "",
+   "type": "short",
+   "answer": "Answer: Patient supine, stand on his right · left hand between the posterior rib cage and the iliac crest · right hand on the abdomen · ask for a deep breath so the kidney moves down · press up with the left hand and down with the right."
+  },
+  {
+   "group": "ج) أسئلة مقالية قصيرة — Short answer",
+   "q_en": "List the inspection points of the renal assessment.",
+   "q_ar": "",
+   "type": "short",
+   "answer": "Answer: General appearance (facial expression, height and weight, position in bed, grooming, hygiene, signs of distress, level of consciousness) · skin for color, bruising and bleeding · tongue and mucous membranes for hydration · flank for asymmetry or discoloration while sitting and supine."
+  }
+ ]
+}
