@@ -59,10 +59,13 @@
 
   function place() {
     if (done || document.querySelector('.elol-apk')) return;
-    var tools = document.querySelector('.ll-tools');
-    if (!tools || !tools.parentNode) return;
+    /* تحت هيدر الصفحة على طول: بعد اللوجو والاسم، قبل أول كارت */
+    var brand = document.querySelector('.ll-brand');
+    var card = document.querySelector('.ll-open .shim-card');
+    var anchor = brand || (card && card.firstElementChild);
+    if (!anchor || !anchor.parentNode) return;
     style();
-    tools.parentNode.insertBefore(build(), tools.nextSibling);
+    anchor.parentNode.insertBefore(build(), anchor.nextSibling);
     done = true;
   }
 
