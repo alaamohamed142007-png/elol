@@ -159,6 +159,28 @@
         ]
       }
     </script>
+    <script>
+      /* مساحة أسماء لتقدّم المذاكرة (2026-12-19): كل مادة ليها مفاتيحها،
+         عشان مادتين فيهم "محاضرة 01" ما يتلخبطوش. المادة اللي على الصفحة دي
+         هي التمريض العملي (نسا وتوليد)، والمفاتيح القديمة بتتقرا زي ما هي. */
+      window.ELOL_COURSE_ID = 'obgyn-practical';
+      (function () {
+        var NS = 'elol:c:obgyn-practical:';
+        var MAP = { 'll-resume-v1': 1, 'll-opened-v1': 1, 'll-exam-done-v1': 1 };
+        try {
+          var proto = window.Storage && window.Storage.prototype;
+          if (!proto || proto.__elolNs) return;
+          proto.__elolNs = 1;
+          var g = proto.getItem, s = proto.setItem, r = proto.removeItem;
+          proto.getItem = function (k) {
+            var v = g.call(this, MAP[k] ? NS + k : k);
+            return v == null && MAP[k] ? g.call(this, k) : v;
+          };
+          proto.setItem = function (k, v) { return s.call(this, MAP[k] ? NS + k : k, v); };
+          proto.removeItem = function (k) { r.call(this, MAP[k] ? NS + k : k); return r.call(this, k); };
+        } catch (e) {}
+      })();
+    </script>
     <script type="module" crossorigin src="./assets/index-exams-v10.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-exams-v1.css">
     <link rel="stylesheet" href="./extras-v3.css" />
@@ -299,6 +321,7 @@
     </div>
 
     <script src="./extras-v2.js" defer></script>
+    <script src="./curriculum-v1.js" defer></script>
     <script src="./mistakes-v1.js" defer></script>
     <script src="./lecture-pages-v1.js" defer></script>
     <script src="./quran.js" defer></script>

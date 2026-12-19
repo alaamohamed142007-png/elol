@@ -4,31 +4,42 @@
 (function () {
   'use strict';
 
-  var KEY = 'elol-mistakes-v1';
-  var app = document.getElementById('app');
-  var state = { mode: 'list', queue: [], i: 0, answered: -1, cleared: 0, missed: 0 };
+  var LEGACY_KEY = 'elol-mistakes-v1';
 
-  /* ---------- المخزن ---------- */
+  /* الغلطات بقت لكل مادة لوحدها (elol:c:<المادة>:mistakes-v1)، والصفحة دي
+     بتجمع كل المواد مع بعض. لو طبقة السنوات مش محمّلة بنقرا المخزن القديم. */
+  function hasApi() { return !!(window.ELOL && window.ELOL.mistakes); }
 
-  function read() {
+  function readLegacy() {
     try {
-      var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      var v = JSON.parse(localStorage.getItem(LEGACY_KEY) || 'null');
       if (v && Object.prototype.toString.call(v.items) === '[object Array]') return v;
     } catch (e) {}
     return { v: 1, items: [] };
   }
 
-  function save(data) {
-    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  function readCourse(id) {
+    if (hasApi()) return ELOL.mistakes.readCourse(id);
+    return readLegacy();
   }
 
-  function drop(id) {
-    var d = read(), out = [], hit = false, i;
-    for (i = 0; i < d.items.length; i++) {
-      if (d.items[i].id === id) hit = true;
-      else out.push(d.items[i]);
+  function saveCourse(id, data) {
+    if (hasApi()) { ELOL.mistakes.saveCourse(id, data); return; }
+    try { localStorage.setItem(LEGACY_KEY, JSON.stringify(data)); } catch (e) {}
+  }
+
+  function stores() {
+    if (hasApi()) return ELOL.mistakes.readAll();
+    return [{ course: '', name: '', items: readLegacy().items }];
+  }
+
+  function drop(course, id) {
+    var store = readCourse(course), out = [], hit = false, i;
+    for (i = 0; i < store.items.length; i++) {
+      if (store.items[i].id === id) hit = true;
+      else out.push(store.items[i]);
     }
-    if (hit) { d.items = out; save(d); }
+    if (hit) { store.items = out; saveCourse(course, store); }
     return hit;
   }
 
@@ -40,11 +51,18 @@
   }
 
   function items() {
-    return read().items.filter(valid);
-  }
-
-  function arNum(n) {
-    try { return Number(n).toLocaleString('ar-EG'); } catch (e) { return String(n); }
+    var out = [], list = stores(), i, j;
+    for (i = 0; i < list.length; i++) {
+      var its = list[i].items || [];
+      for (j = 0; j < its.length; j++) {
+        var it = its[j];
+        if (!valid(it)) continue;
+        it.course = list[i].course;
+        it.courseName = list[i].name || '';
+        out.push(it);
+      }
+    }
+    return out;
   }
 
   /* ---------- أدوات ---------- */
@@ -96,23 +114,36 @@
       return;
     }
 
-    var lectures = {};
-    var order = [];
-    var i, it, k;
+    /* تجميع: مادة › محاضرة › أسئلة */
+    var byCourse = [], ci = {}, i, it;
     for (i = 0; i < list.length; i++) {
       it = list[i];
-      k = it.lec ? 'n' + it.lec : 'x' + (it.lecName || '');
-      if (!lectures[k]) { lectures[k] = []; order.push(k); }
-      lectures[k].push(it);
+      var ck = it.course || '';
+      if (!Object.prototype.hasOwnProperty.call(ci, ck)) {
+        ci[ck] = byCourse.length;
+        byCourse.push({ course: ck, name: it.courseName || '', groups: [], gi: {} });
+      }
+      var co = byCourse[ci[ck]];
+      var lk = it.lec ? 'n' + it.lec : 'x' + (it.lecName || '');
+      if (!Object.prototype.hasOwnProperty.call(co.gi, lk)) {
+        co.gi[lk] = co.groups.length;
+        co.groups.push({ key: lk, items: [] });
+      }
+      co.groups[co.gi[lk]].items.push(it);
     }
-    order.sort(function (a, b) {
-      var na = parseInt(String(a).replace(/^n/, ''), 10);
-      var nb = parseInt(String(b).replace(/^n/, ''), 10);
-      if (isNaN(na) && isNaN(nb)) return 0;
-      if (isNaN(na)) return 1;
-      if (isNaN(nb)) return -1;
-      return na - nb;
-    });
+
+    var lectures = 0;
+    for (i = 0; i < byCourse.length; i++) {
+      byCourse[i].groups.sort(function (a, b) {
+        var na = parseInt(String(a.key).replace(/^n/, ''), 10);
+        var nb = parseInt(String(b.key).replace(/^n/, ''), 10);
+        if (isNaN(na) && isNaN(nb)) return 0;
+        if (isNaN(na)) return 1;
+        if (isNaN(nb)) return -1;
+        return na - nb;
+      });
+      lectures += byCourse[i].groups.length;
+    }
 
     var hero = el('div', 'gh-hero');
     var hn = el('p', 'gh-hero-n');
@@ -121,7 +152,7 @@
     hn.appendChild(document.createTextNode(list.length === 1 ? ' سؤال غلط' : ' أسئلة غلط'));
     hero.appendChild(hn);
     hero.appendChild(el('p', 'gh-hero-s',
-      'من ' + arNum(order.length) + (order.length === 1 ? ' محاضرة' : ' محاضرات') + ' · محفوظين على جهازك لوحده'));
+      'من ' + arNum(lectures) + (lectures === 1 ? ' محاضرة' : ' محاضرات') + ' · محفوظين على جهازك لوحده'));
 
     var start = el('button', 'gh-start', 'ابدأ المراجعة');
     start.type = 'button';
@@ -129,45 +160,51 @@
     hero.appendChild(start);
     app.appendChild(hero);
 
-    for (i = 0; i < order.length; i++) {
-      var group = lectures[order[i]];
-      var sec = el('section', 'gh-g');
-      var head = el('h2', 'gh-gt');
-      head.appendChild(document.createTextNode(lectureLabel(group[0])));
-      head.appendChild(el('span', null, countWord(group.length)));
-      sec.appendChild(head);
+    for (i = 0; i < byCourse.length; i++) {
+      var course = byCourse[i];
+      if (course.name) app.appendChild(el('h2', 'gh-course', course.name));
 
-      var ol = el('ol', 'gh-items');
-      for (var j = 0; j < group.length; j++) {
-        (function (item) {
-          var li = el('li', 'gh-it');
-          var q = el('p', 'gh-q', item.q);
-          if (/[A-Za-z]/.test(item.q)) q.setAttribute('dir', 'ltr');
-          li.appendChild(q);
+      for (var g = 0; g < course.groups.length; g++) {
+        var group = course.groups[g].items;
+        var sec = el('section', 'gh-g');
+        var head = el('h3', 'gh-gt');
+        head.appendChild(document.createTextNode(lectureLabel(group[0])));
+        head.appendChild(el('span', null, countWord(group.length)));
+        sec.appendChild(head);
 
-          var foot = el('div', 'gh-it-foot');
-          foot.appendChild(el('span', 'gh-tag', sourceLabel(item)));
-          var del = el('button', 'gh-del', 'شيلها');
-          del.type = 'button';
-          del.setAttribute('aria-label', 'شيل السؤال من غلطاتي');
-          del.addEventListener('click', function () {
-            drop(item.id);
-            renderList();
-          });
-          foot.appendChild(del);
-          li.appendChild(foot);
-          ol.appendChild(li);
-        })(group[j]);
+        var ol = el('ol', 'gh-items');
+        for (var j = 0; j < group.length; j++) {
+          (function (item) {
+            var li = el('li', 'gh-it');
+            var q = el('p', 'gh-q', item.q);
+            if (/[A-Za-z]/.test(item.q)) q.setAttribute('dir', 'ltr');
+            li.appendChild(q);
+
+            var foot = el('div', 'gh-it-foot');
+            foot.appendChild(el('span', 'gh-tag', sourceLabel(item)));
+            var delBtn = el('button', 'gh-del', 'شيلها');
+            delBtn.type = 'button';
+            delBtn.setAttribute('aria-label', 'شيل السؤال من غلطاتي');
+            delBtn.addEventListener('click', function () {
+              drop(item.course, item.id);
+              renderList();
+            });
+            foot.appendChild(delBtn);
+            li.appendChild(foot);
+            ol.appendChild(li);
+          })(group[j]);
+        }
+        sec.appendChild(ol);
+        app.appendChild(sec);
       }
-      sec.appendChild(ol);
-      app.appendChild(sec);
     }
 
     var wipe = el('button', 'gh-wipe', 'امسح كل الغلطات');
     wipe.type = 'button';
     wipe.addEventListener('click', function () {
       if (!window.confirm('هتتشال كل الغلطات المحفوظة على الجهاز. متأكد؟')) return;
-      save({ v: 1, items: [] });
+      var all = stores(), k;
+      for (k = 0; k < all.length; k++) saveCourse(all[k].course, { v: 1, items: [] });
       renderList();
     });
     app.appendChild(wipe);
@@ -261,7 +298,7 @@
     }
 
     if (ok) {
-      drop(it.id);
+      drop(it.course, it.id);
       state.cleared++;
     } else {
       state.missed++;

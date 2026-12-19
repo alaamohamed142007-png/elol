@@ -10,8 +10,18 @@
 (function () {
   'use strict';
 
-  var KEY = 'elol-mistakes-v1';
+  var LEGACY_KEY = 'elol-mistakes-v1';
   var MAX = 200;
+
+  /* المخزن بقى لكل مادة لوحدها (elol:c:<المادة>:mistakes-v1) عشان مادتين
+     فيهم "محاضرة 01" ما يتلخبطوش. لو طبقة السنوات مش محمّلة بنرجع للمفتاح القديم. */
+  function storeKey() {
+    return (window.ELOL && ELOL.mistakesKey) ? ELOL.mistakesKey(ELOL.courseId) : LEGACY_KEY;
+  }
+
+  function courseId() {
+    return (window.ELOL && ELOL.courseId) || '';
+  }
   var greeted = false;
   var toastTimer = 0;
 
@@ -19,7 +29,7 @@
 
   function read() {
     try {
-      var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      var v = JSON.parse(localStorage.getItem(storeKey()) || 'null');
       if (v && Object.prototype.toString.call(v.items) === '[object Array]') return v;
     } catch (e) {}
     return { v: 1, items: [] };
@@ -27,7 +37,7 @@
 
   function save(data) {
     if (data.items.length > MAX) data.items = data.items.slice(data.items.length - MAX);
-    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+    try { localStorage.setItem(storeKey(), JSON.stringify(data)); } catch (e) {}
     paintBadge();
   }
 
@@ -120,6 +130,7 @@
 
   function base(rec, node) {
     var lc = lectureOf(node);
+    rec.course = courseId();
     rec.lec = lc.n;
     rec.lecName = lc.name;
     rec.at = Date.now();
@@ -289,6 +300,8 @@
   }
 
   function init() {
+    /* انقل غلطات المخزن القديم لمادة نسا وتوليد مرة واحدة */
+    try { if (window.ELOL && ELOL.mistakes) ELOL.mistakes.migrate(); } catch (e) {}
     mount();
     scan();
     if (window.MutationObserver) {
@@ -300,7 +313,7 @@
       });
     }
     window.addEventListener('storage', function (e) {
-      if (e.key === KEY) paintBadge();
+      if (e.key === storeKey()) paintBadge();
     });
   }
 
