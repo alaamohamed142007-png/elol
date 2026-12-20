@@ -79,7 +79,7 @@ const html = `<!doctype html>
 <div class="ex-wrap">
   <p class="cy-crumb"><a href="../../../">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="../../">تقييم صحي — عملي</a> <span aria-hidden="true">›</span> <span>امتحان نهائي</span></p>
   <p class="cy-kicker">تقييم صحي — عملي · آخر المادة</p>
-  <h1 class="cy-h1">تصويت نهائي <span class="cy-h1-en" dir="ltr">/ Final Vote</span></h1>
+  <h1 class="cy-h1">امتحان نهائي <span class="cy-h1-en" dir="ltr">/ Final Exam</span></h1>
   <p class="cy-en-title" dir="ltr">Final Exam</p>
   <p class="cy-lede">${questions.length} سؤال من 7 أوراق من بنك الأسئلة، إنجليزي بس. تختار الإجابة وتمشي، وفي الآخر درجتك من ${questions.length} والأسئلة اللي غلط بإجابتها الصح.</p>
 
