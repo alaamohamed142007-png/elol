@@ -34,9 +34,11 @@ function norm(q) {
     return { kind: 'mcq', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '', opts: en, optsAr: ar, ok, why: '' };
   }
   if (q.type === 'tf') {
-    const a = String(q.answer || '');
-    if (/^[A-D]$/i.test(a.trim()) && Array.isArray(q.options) && q.options.length === 2) {
-      const idx = q.options.findIndex((o) => String(o.letter || '').trim().toUpperCase() === a.trim().toUpperCase());
+    const a = String(q.answer || '').trim();
+    /* بعض الأوراق بتحط الإجابة حرف (A/B)، وبعضها «الإجابة: True»،
+       وبعضها «صح (True) — مع سبب». كلهم لازم يتقروا صح، مش True بس اللي بين قوسين. */
+    if (/^[A-D]$/i.test(a) && Array.isArray(q.options) && q.options.length === 2) {
+      const idx = q.options.findIndex((o) => String(o.letter || '').trim().toUpperCase() === a.toUpperCase());
       if (idx >= 0) {
         return {
           kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
@@ -45,7 +47,10 @@ function norm(q) {
         };
       }
     }
-    const isTrue = /\(True\)/.test(a) ? true : /\(False\)/.test(a) ? false : /صح/.test(a);
+    const body = a.replace(/^الإجابة:\s*/, '');
+    const head = body.match(/^(True|False|صح|غلط)/);
+    const tok = head ? head[1] : ((body.match(/True|False|صح|غلط/) || [])[0] || '');
+    const isTrue = tok === 'True' || tok === 'صح';
     return {
       kind: 'tf', q: clean(q.q_en) || q.q_ar || '', ar: q.q_ar || '',
       opts: ['True', 'False'], optsAr: ['صح', 'غلط'], ok: isTrue ? 0 : 1,

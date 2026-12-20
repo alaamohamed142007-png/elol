@@ -102,13 +102,13 @@
         </div>
         <p class="qz-why" hidden>False</p>
       </li>
-      <li class="qz-q" data-kind="tf" data-ok="1">
+      <li class="qz-q" data-kind="tf" data-ok="0">
         <p class="qz-t" dir="ltr"><b>7</b> A renal bruit may indicate renal artery stenosis.</p>
         <div class="qz-opts">
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden>False</p>
+        <p class="qz-why" hidden>True</p>
       </li>
       <li class="qz-q" data-kind="tf" data-ok="1">
         <p class="qz-t" dir="ltr"><b>8</b> Tympany over the bladder after emptying suggests retained urine.</p>
@@ -118,21 +118,21 @@
         </div>
         <p class="qz-why" hidden>False</p>
       </li>
-      <li class="qz-q" data-kind="tf" data-ok="1">
+      <li class="qz-q" data-kind="tf" data-ok="0">
         <p class="qz-t" dir="ltr"><b>9</b> CVA tenderness is assessed by percussing over the 12th rib posteriorly while the patient sits up.</p>
         <div class="qz-opts">
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden>False</p>
+        <p class="qz-why" hidden>True</p>
       </li>
-      <li class="qz-q" data-kind="tf" data-ok="1">
+      <li class="qz-q" data-kind="tf" data-ok="0">
         <p class="qz-t" dir="ltr"><b>10</b> An empty bladder is normally neither palpable nor tender.</p>
         <div class="qz-opts">
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden>False</p>
+        <p class="qz-why" hidden>True</p>
       </li>
   </ol>
 
@@ -143,7 +143,7 @@
 <script>
 (function () {
   'use strict';
-  var DATA = {"course":"health-assessment-clinical","lec":"05","lecName":"تقييم الجهاز الكلوي","scored":[{"kind":"mcq","q":"During the physical examination, the nurse auscultated the renal artery and heard bruit sounds. What does this sign indicate?","opts":["Simple kidney cysts","Renal artery stenosis","Renal tubular acidosis","Polycystic kidney disease"],"ok":1,"why":""},{"kind":"mcq","q":"Which of the following techniques is used for assessing the presence of kidney tenderness?","opts":["Inspection","Palpation","Percussion","Auscultation"],"ok":2,"why":""},{"kind":"mcq","q":"Mr. Ahmed has a large tumor in his left kidney. Which technique is used to determine the size of his tumor?","opts":["Palpation","Percussion","Inspection","Auscultation"],"ok":0,"why":""},{"kind":"mcq","q":"The nurse percussed the patient's bladder and reported retained urine. Which sound does she hear?","opts":["Flat sound","Resonant sound","Tympanic sound","Dull sound"],"ok":3,"why":""},{"kind":"mcq","q":"Where does the nurse place the stethoscope to auscultate the renal arteries?","opts":["Above the umbilicus, then to the left and right of it","Over the symphysis pubis","Over the costovertebral angle","At the right iliac crest"],"ok":0,"why":""},{"kind":"tf","q":"The kidneys are normally palpable.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"A renal bruit may indicate renal artery stenosis.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Tympany over the bladder after emptying suggests retained urine.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"CVA tenderness is assessed by percussing over the 12th rib posteriorly while the patient sits up.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"An empty bladder is normally neither palpable nor tender.","opts":["True","False"],"ok":1,"why":"False"}],"short":[]};
+  var DATA = {"course":"health-assessment-clinical","lec":"05","lecName":"تقييم الجهاز الكلوي","scored":[{"kind":"mcq","q":"During the physical examination, the nurse auscultated the renal artery and heard bruit sounds. What does this sign indicate?","opts":["Simple kidney cysts","Renal artery stenosis","Renal tubular acidosis","Polycystic kidney disease"],"ok":1,"why":""},{"kind":"mcq","q":"Which of the following techniques is used for assessing the presence of kidney tenderness?","opts":["Inspection","Palpation","Percussion","Auscultation"],"ok":2,"why":""},{"kind":"mcq","q":"Mr. Ahmed has a large tumor in his left kidney. Which technique is used to determine the size of his tumor?","opts":["Palpation","Percussion","Inspection","Auscultation"],"ok":0,"why":""},{"kind":"mcq","q":"The nurse percussed the patient's bladder and reported retained urine. Which sound does she hear?","opts":["Flat sound","Resonant sound","Tympanic sound","Dull sound"],"ok":3,"why":""},{"kind":"mcq","q":"Where does the nurse place the stethoscope to auscultate the renal arteries?","opts":["Above the umbilicus, then to the left and right of it","Over the symphysis pubis","Over the costovertebral angle","At the right iliac crest"],"ok":0,"why":""},{"kind":"tf","q":"The kidneys are normally palpable.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"A renal bruit may indicate renal artery stenosis.","opts":["True","False"],"ok":0,"why":"True"},{"kind":"tf","q":"Tympany over the bladder after emptying suggests retained urine.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"CVA tenderness is assessed by percussing over the 12th rib posteriorly while the patient sits up.","opts":["True","False"],"ok":0,"why":"True"},{"kind":"tf","q":"An empty bladder is normally neither palpable nor tender.","opts":["True","False"],"ok":0,"why":"True"}],"short":[]};
   var KEY = 'elol:c:' + DATA.course + ':mistakes-v1';
   var total = DATA.scored.length;
   var okCount = 0, noCount = 0;

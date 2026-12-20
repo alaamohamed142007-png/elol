@@ -102,21 +102,21 @@
         </div>
         <p class="qz-why" hidden>False</p>
       </li>
-      <li class="qz-q" data-kind="tf" data-ok="1">
+      <li class="qz-q" data-kind="tf" data-ok="0">
         <p class="qz-t" dir="ltr"><b>7</b> Skin that returns slowly over 30 seconds indicates poor skin turgor.</p>
         <div class="qz-opts">
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden>False</p>
+        <p class="qz-why" hidden>True</p>
       </li>
-      <li class="qz-q" data-kind="tf" data-ok="1">
+      <li class="qz-q" data-kind="tf" data-ok="0">
         <p class="qz-t" dir="ltr"><b>8</b> Cool skin may indicate impaired peripheral circulation, shock, or hypothyroidism.</p>
         <div class="qz-opts">
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden>False</p>
+        <p class="qz-why" hidden>True</p>
       </li>
       <li class="qz-q" data-kind="tf" data-ok="1">
         <p class="qz-t" dir="ltr"><b>9</b> Vesicles and bullae are examples of solid lesions.</p>
@@ -126,13 +126,13 @@
         </div>
         <p class="qz-why" hidden>False</p>
       </li>
-      <li class="qz-q" data-kind="tf" data-ok="1">
+      <li class="qz-q" data-kind="tf" data-ok="0">
         <p class="qz-t" dir="ltr"><b>10</b> Excessive hair growth may indicate a hormone imbalance such as Cushing's.</p>
         <div class="qz-opts">
           <button type="button" class="qz-opt" data-k="0"><b>A</b><span>True</span></button>
           <button type="button" class="qz-opt" data-k="1"><b>B</b><span>False</span></button>
         </div>
-        <p class="qz-why" hidden>False</p>
+        <p class="qz-why" hidden>True</p>
       </li>
   </ol>
 
@@ -143,7 +143,7 @@
 <script>
 (function () {
   'use strict';
-  var DATA = {"course":"health-assessment-clinical","lec":"06","lecName":"تقييم الجلد","scored":[{"kind":"mcq","q":"After palpating the patient's skin temperature, the nurse found a localized area of warmth. Which of the following causes this finding?","opts":["Burn or hyperthyroidism","Severe burn in the entire body","Systemic disease or infection","Infection, inflammation, or burn"],"ok":3,"why":""},{"kind":"mcq","q":"Which of the following signs describes solid lesions?","opts":["Vesicles, bullae, nodules","Macules, papules, nodules","Vesicles, bullae, pustules","Macules, papules, vesicles"],"ok":1,"why":""},{"kind":"mcq","q":"During assessment, the nurse noted a yellowish discoloration of the conjunctiva. What does this sign indicate?","opts":["Pallor","Erythema","Cyanosis","Jaundice"],"ok":3,"why":""},{"kind":"mcq","q":"Which assessment finding is most useful to detect pallor in a dark-skinned patient?","opts":["Conjunctivae","Earlobes","Palms of the hands","Skin in the antecubital space"],"ok":2,"why":""},{"kind":"mcq","q":"Which part of the hand is suitable for assessing capillary refill?","opts":["Pads of fingertips","Palm of hand","Back of hand","Tip of finger (nail bed)"],"ok":3,"why":""},{"kind":"tf","q":"Jaundice is best assessed in fluorescent light.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Skin that returns slowly over 30 seconds indicates poor skin turgor.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Cool skin may indicate impaired peripheral circulation, shock, or hypothyroidism.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Vesicles and bullae are examples of solid lesions.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Excessive hair growth may indicate a hormone imbalance such as Cushing's.","opts":["True","False"],"ok":1,"why":"False"}],"short":[]};
+  var DATA = {"course":"health-assessment-clinical","lec":"06","lecName":"تقييم الجلد","scored":[{"kind":"mcq","q":"After palpating the patient's skin temperature, the nurse found a localized area of warmth. Which of the following causes this finding?","opts":["Burn or hyperthyroidism","Severe burn in the entire body","Systemic disease or infection","Infection, inflammation, or burn"],"ok":3,"why":""},{"kind":"mcq","q":"Which of the following signs describes solid lesions?","opts":["Vesicles, bullae, nodules","Macules, papules, nodules","Vesicles, bullae, pustules","Macules, papules, vesicles"],"ok":1,"why":""},{"kind":"mcq","q":"During assessment, the nurse noted a yellowish discoloration of the conjunctiva. What does this sign indicate?","opts":["Pallor","Erythema","Cyanosis","Jaundice"],"ok":3,"why":""},{"kind":"mcq","q":"Which assessment finding is most useful to detect pallor in a dark-skinned patient?","opts":["Conjunctivae","Earlobes","Palms of the hands","Skin in the antecubital space"],"ok":2,"why":""},{"kind":"mcq","q":"Which part of the hand is suitable for assessing capillary refill?","opts":["Pads of fingertips","Palm of hand","Back of hand","Tip of finger (nail bed)"],"ok":3,"why":""},{"kind":"tf","q":"Jaundice is best assessed in fluorescent light.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Skin that returns slowly over 30 seconds indicates poor skin turgor.","opts":["True","False"],"ok":0,"why":"True"},{"kind":"tf","q":"Cool skin may indicate impaired peripheral circulation, shock, or hypothyroidism.","opts":["True","False"],"ok":0,"why":"True"},{"kind":"tf","q":"Vesicles and bullae are examples of solid lesions.","opts":["True","False"],"ok":1,"why":"False"},{"kind":"tf","q":"Excessive hair growth may indicate a hormone imbalance such as Cushing's.","opts":["True","False"],"ok":0,"why":"True"}],"short":[]};
   var KEY = 'elol:c:' + DATA.course + ':mistakes-v1';
   var total = DATA.scored.length;
   var okCount = 0, noCount = 0;
