@@ -119,7 +119,7 @@ const html = `<!doctype html>
 
 <script id="ex-data" type="application/json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 <script>
-function arnClient(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
+function arnClient(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
 (function () {
   'use strict';
   var DATA = JSON.parse(document.getElementById('ex-data').textContent);
