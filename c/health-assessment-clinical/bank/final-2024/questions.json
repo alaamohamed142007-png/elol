@@ -267,14 +267,16 @@
    "options": [
     {
      "letter": "A",
-     "text": "True"
+     "text": "True",
+     "correct": true
     },
     {
      "letter": "B",
-     "text": "False"
+     "text": "False",
+     "correct": false
     }
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "n": 12,
@@ -284,14 +286,16 @@
    "options": [
     {
      "letter": "A",
-     "text": "True"
+     "text": "True",
+     "correct": true
     },
     {
      "letter": "B",
-     "text": "False"
+     "text": "False",
+     "correct": false
     }
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "n": 13,
@@ -301,14 +305,16 @@
    "options": [
     {
      "letter": "A",
-     "text": "True"
+     "text": "True",
+     "correct": true
     },
     {
      "letter": "B",
-     "text": "False"
+     "text": "False",
+     "correct": false
     }
    ],
-   "answer": "B"
+   "answer": "A"
   },
   {
    "n": 14,
