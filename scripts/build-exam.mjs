@@ -3,6 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+const arn = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+
 const [, , src, outDir] = process.argv;
 if (!src || !outDir) {
   console.error('usage: node scripts/build-exam.mjs <questions.json> <out-dir>');
@@ -37,7 +39,7 @@ const html = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#f2ebdf" />
 <title>امتحان نهائي — تقييم صحي — عملي | اللول ملخصات تمريض</title>
-<meta name="description" content="امتحان نهائي لمادة تقييم صحي — عملي: ${questions.length} سؤال اختيار من متعدد وصح وغلط من 7 أوراق من بنك الأسئلة، إنجليزي، والنتيجة والتصحيح في الآخر." />
+<meta name="description" content="امتحان نهائي لمادة تقييم صحي — عملي: ${arn(questions.length)} سؤال اختيار من متعدد وصح وغلط من ${arn(papers.length)} أوراق من بنك الأسئلة، إنجليزي، والنتيجة والتصحيح في الآخر." />
 <meta name="robots" content="index, follow" />
 <link rel="stylesheet" href="../../../curriculum-v1.css" />
 <style>
@@ -81,7 +83,7 @@ const html = `<!doctype html>
   <p class="cy-kicker">تقييم صحي — عملي · آخر المادة</p>
   <h1 class="cy-h1">امتحان نهائي <span class="cy-h1-en" dir="ltr">/ Final Exam</span></h1>
   <p class="cy-en-title" dir="ltr">Final Exam</p>
-  <p class="cy-lede">${questions.length} سؤال من 7 أوراق من بنك الأسئلة، إنجليزي بس. تختار الإجابة وتمشي، وفي الآخر درجتك من ${questions.length} والأسئلة اللي غلط بإجابتها الصح.</p>
+  <p class="cy-lede">${arn(questions.length)} سؤال من ${arn(papers.length)} أوراق من بنك الأسئلة، إنجليزي بس. تختار الإجابة وتمشي، وفي الآخر درجتك من ${arn(questions.length)} والأسئلة اللي غلط بإجابتها الصح.</p>
 
   <section id="ex-start" class="ex-card">
     <p class="ex-h">اختار تمتحن في إيه</p>
@@ -91,7 +93,7 @@ const html = `<!doctype html>
   </section>
 
   <section id="ex-run" class="ex-card" hidden>
-    <p class="ex-meta"><span id="ex-count">سؤال 1 من ${questions.length}</span><span id="ex-paper"></span></p>
+    <p class="ex-meta"><span id="ex-count">سؤال ${arn(1)} من ${arn(questions.length)}</span><span id="ex-paper"></span></p>
     <div class="ex-bar"><i id="ex-fill" style="width:0%"></i></div>
     <p class="ex-q" id="ex-q" dir="ltr"></p>
     <ul class="ex-opts" id="ex-opts"></ul>
@@ -117,6 +119,7 @@ const html = `<!doctype html>
 
 <script id="ex-data" type="application/json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 <script>
+function arnClient(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
 (function () {
   'use strict';
   var DATA = JSON.parse(document.getElementById('ex-data').textContent);
@@ -150,7 +153,7 @@ const html = `<!doctype html>
       var name = document.createElement('b');
       name.textContent = p.ar;
       var n = document.createElement('span');
-      n.textContent = p.count + ' سؤال';
+      n.textContent = arnClient(p.count) + ' سؤال';
       b.appendChild(name); b.appendChild(n);
       b.addEventListener('click', function () {
         chosen = p.slug;
@@ -185,7 +188,7 @@ const html = `<!doctype html>
 
   function render() {
     var q = list[at];
-    countEl.textContent = 'سؤال ' + (at + 1) + ' من ' + list.length;
+    countEl.textContent = 'سؤال ' + arnClient(at + 1) + ' من ' + arnClient(list.length);
     paperEl.textContent = paperName(q.paper);
     fillEl.style.width = Math.round((at / list.length) * 100) + '%';
     qEl.textContent = q.q;

@@ -3,6 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+const arn = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+
 const ROOT = process.cwd();
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'curriculum-v1.json'), 'utf8'));
 const BASE = D.base;
@@ -416,10 +418,10 @@ function notesPage(c, dir, data, depth) {
   const body = `    <p class="cy-kicker">${esc(c.title)} · أولى تخصصي</p>
     <h1 class="cy-h1">${esc(data.title)}</h1>
     <p class="cy-en-title" dir="ltr">${esc(data.en)}</p>
-    <p class="cy-lede">${esc(data.sub)} — ${esc(String(groups.length))} مجموعات و${esc(String(points))} نقطة، كلها من أسئلة البنك.</p>
+    <p class="cy-lede">${esc(data.sub)} — ${arn(groups.length)} مجموعات و${arn(points)} نقطة، كلها من أسئلة البنك.</p>
 
     <div class="fn-head">
-      <span class="fn-meta">${esc(String(groups.length))} مجموعات · ${esc(String(points))} نقطة</span>
+      <span class="fn-meta">${arn(groups.length)} مجموعات · ${arn(points)} نقطة</span>
       <span class="fn-acts">
         <a class="fn-btn" href="notes.pdf" target="_blank" rel="noopener">نسخة PDF للطباعة</a>
         <button type="button" class="fn-btn" onclick="window.print()">اطبع الصفحة</button>
@@ -439,7 +441,7 @@ ${g.points.map((pt) => `        <li><p class="fn-ar">${esc(pt.ar)}</p><p class="
   write(dir + 'index.html', head({
     depth, path: dir,
     title: `${data.title} — ${c.title} | اللول ملخصات تمريض`,
-    desc: `${data.title} لمادة ${c.title}: ${groups.length} مجموعات و${points} نقطة من أسئلة البنك، ومعاها نسخة PDF للطباعة.`,
+    desc: `${data.title} لمادة ${c.title}: ${arn(groups.length)} مجموعات و${arn(points)} نقطة من أسئلة البنك، ومعاها نسخة PDF للطباعة.`,
     crumb: [
       { name: 'السنين', url: rel(depth) + 'y/' },
       { name: 'أولى تخصصي', url: rel(depth) + 'y/spec-1/' },

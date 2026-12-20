@@ -104,7 +104,7 @@ function page(sec, questions, slug) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#f2ebdf" />
 <title>اختبر نفسك · ${esc(sec.ar)} | ${esc(C.title)}</title>
-<meta name="description" content="اختبر نفسك في ${esc(sec.ar)} — ${esc(C.title)}: ${questions.length} سؤال، ${scored.length} منهم بيتصحّحوا على طول، وأي سؤال تغلط فيه بيتسجل في غلطاتي." />
+<meta name="description" content="اختبر نفسك في ${esc(sec.ar)} — ${esc(C.title)}: ${arn(questions.length)} سؤال، ${arn(scored.length)} منهم بيتصحّحوا على طول، وأي سؤال تغلط فيه بيتسجل في غلطاتي." />
 <meta name="robots" content="index, follow" />
 <link rel="stylesheet" href="${upPath(sec)}curriculum-v1.css" />
 <style>
@@ -131,7 +131,7 @@ function page(sec, questions, slug) {
 <body>
 <div class="qz-wrap">
   <p class="cy-crumb"><a href="${upPath(sec)}">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/health-assessment-clinical/">${esc(C.title)}</a> <span aria-hidden="true">›</span> <span>اختبر نفسك</span></p>
-  <p class="cy-kicker">${esc(C.title)} · قسم ${esc(sec.n)}</p>
+  <p class="cy-kicker">${esc(C.title)} · ${sec.bank ? 'بنك الأسئلة' : 'قسم ' + esc(sec.n)}</p>
   <h1 class="cy-h1">${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Self test</p>
   <p class="cy-lede">${arn(scored.length)} سؤال اختيار وصح وغلط بالإنجليزي، بيتصحّحوا أول ما تجاوب، وأي سؤال تغلط فيه بيتسجل في «غلطاتي» تحت المادة دي.${questions.length > scored.length ? ` والأسئلة الـ${arn(questions.length)} كاملة — إنجليزي وعربي — في <a href="questions.html">ورقة الطباعة</a>.` : ''}</p>
@@ -146,7 +146,7 @@ function page(sec, questions, slug) {
 ${rows.join('\n')}
   </ol>
 
-  <p class="qz-done" hidden>خلصت القسم. غلطاتك محفوظة في <a href="../../../ghalati.html">غلطاتي</a>.</p>
+  <p class="qz-done" hidden>خلصت القسم. غلطاتك محفوظة في <a href="${upPath(sec)}ghalati.html">غلطاتي</a>.</p>
   <p class="qz-note">الأسئلة من ملخص القسم نفسه، والإجابات الصح معلّمة على طول. لو حاجة مش واضحة، <a href="${WA}" rel="noopener">كلمني على واتساب</a>.</p>
   <a class="cy-back" href="../../">→ رجوع للمادة</a>
 </div>
@@ -302,13 +302,13 @@ function printPage(sec, questions, slug) {
 <body>
 <div class="qp-wrap">
   <p class="cy-crumb"><a href="${upPath(sec)}">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="${upPath(sec)}y/spec-1/health-assessment-clinical/">${esc(C2.title)}</a> <span aria-hidden="true">›</span> <span>أسئلة القسم</span></p>
-  <p class="cy-kicker">${esc(C2.title)} · قسم ${esc(sec.n)}</p>
+  <p class="cy-kicker">${esc(C2.title)} · ${sec.bank ? 'بنك الأسئلة' : 'قسم ' + esc(sec.n)}</p>
   <h1 class="cy-h1">أسئلة ${esc(sec.ar)}</h1>
   <p class="cy-en-title" dir="ltr">${esc(sec.en)} · Questions</p>
   <p class="cy-lede">${arn(questions.length)} سؤال في القسم، والإجابة الصح معلّمة بأخضر. نفس أسئلة «اختبر نفسك» بالظبط، بس دي للطباعة.</p>
 
   <div class="qp-head">
-    <span class="qp-meta">${arn(questions.length)} سؤال · ${esc(C2.title)} · قسم ${esc(sec.n)}</span>
+    <span class="qp-meta">${arn(questions.length)} سؤال · ${esc(C2.title)} · ${sec.bank ? 'بنك الأسئلة' : 'قسم ' + esc(sec.n)}</span>
     <button type="button" class="qp-print" onclick="window.print()">اطبع الورقة</button>
   </div>
 
@@ -335,7 +335,7 @@ function bankQuizzes() {
     if (!fs.existsSync(qf)) continue;
     const raw = JSON.parse(fs.readFileSync(qf, 'utf8'));
     const list = (raw.questions || []).map(norm).filter(Boolean);
-    const sec = { n: '٠', ar: paper.name, en: paper.name, slug: 'bank/' + paper.id };
+    const sec = { n: arn(bank.papers.indexOf(paper) + 1), ar: paper.name, en: paper.name, slug: 'bank/' + paper.id, bank: true };
     fs.writeFileSync(path.join(dir, 'quiz.html'), page(sec, list, sec.slug));
     fs.writeFileSync(path.join(dir, 'questions.html'), printPage(sec, list, sec.slug));
     console.log('wrote bank quiz', paper.id, list.length + 'q');
