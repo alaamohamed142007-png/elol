@@ -15,6 +15,30 @@
   ],
   "icons": [
     {
+      "src": "./icon-elol-32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-elol-48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-elol-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-elol-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
       "src": "./icon-elol-192-v2.png",
       "sizes": "192x192",
       "type": "image/png",
@@ -23,6 +47,12 @@
     {
       "src": "./icon-elol-512-v2.png",
       "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./apple-touch-elol-v2.png",
+      "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     }
