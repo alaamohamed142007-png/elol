@@ -483,3 +483,17 @@ html.ll-night .ed-date { background: #141817; border-color: #39413d; color: var(
 html.ll-night .ed-line,
 html.ll-night .ed-empty { background: #262c29; color: var(--ds-ink); }
 html.ll-night .ed-line b { color: #7fbfa6; }
+
+/* ---------- مساحات لمس مريحة (٤٤ بكسل) ---------- */
+.ltr-btn { position: relative; }
+.ltr-btn::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+.ltr { gap: 16px; }

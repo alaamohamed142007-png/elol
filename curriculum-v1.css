@@ -842,3 +842,27 @@ a.cy-slot:hover { border-color: #bcd5c8; }
   background: var(--ll-teal-soft); color: var(--ll-teal-dark);
   font: inherit; font-size: 12px; font-weight: 700; cursor: pointer;
 }
+
+/* ---------- مساحات لمس مريحة (٤٤ بكسل) ---------- */
+.cy-crumb a { position: relative; }
+.cy-crumb a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: max(100%, 44px);
+  height: 44px;
+}
+.cy-foot a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 2px;
+}
+.cy-foot p { margin: 0 0 2px; }
+.cy-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

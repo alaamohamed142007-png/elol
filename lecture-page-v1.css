@@ -652,3 +652,7 @@ h1 {
 }
 .lp-share-btn:active { background: #dcebe2; }
 .lp-share-btn svg { flex: none; }
+
+/* ---------- مساحات لمس مريحة (٤٤ بكسل) ---------- */
+.lp-foot a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 2px; }
+.lp-foot p { margin: 0 0 2px; }

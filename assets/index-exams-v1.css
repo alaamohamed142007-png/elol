@@ -53,3 +53,8 @@
 .lst-btn.ll-exam-toggle[aria-expanded="true"]{border-color:var(--ll-teal,#3c7d68);background:#e9f2ec;color:#2f6a56}
 .lst-btn.ll-exam-toggle:focus-visible{outline:2px solid var(--ll-teal,#3c7d68);outline-offset:2px}
 .lst-btn.ll-exam-toggle .lst-ico{font-size:16px}
+
+/* tap targets */
+.ll-phone,.ll-pr-btn,.ll-share-short a{position:relative}
+.ll-phone::after,.ll-pr-btn::after,.ll-share-short a::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100%,44px);height:44px;border-radius:12px}
+.ll-share-btn{min-height:44px}
