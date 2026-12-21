@@ -148,7 +148,7 @@ ${rows.join('\n')}
 
   <p class="qz-done" hidden>خلصت القسم. غلطاتك محفوظة في <a href="${upPath(sec)}ghalati.html">غلطاتي</a>.</p>
   <p class="qz-note">الأسئلة من ملخص القسم نفسه، والإجابات الصح معلّمة على طول. لو حاجة مش واضحة، <a href="${WA}" rel="noopener">كلمني على واتساب</a>.</p>
-  <a class="cy-back" href="../../">→ رجوع للمادة</a>
+  <a class="cy-back" href="${upPath(sec)}y/spec-1/health-assessment-clinical/">→ رجوع للمادة</a>
 </div>
 <script>
 (function () {
@@ -316,7 +316,7 @@ function printPage(sec, questions, slug) {
 ${rows}
   </ol>
 
-  <a class="cy-back" href="../../">→ رجوع للمادة</a>
+  <a class="cy-back" href="${upPath(sec)}y/spec-1/health-assessment-clinical/">→ رجوع للمادة</a>
   <p class="cy-foot">اللول ملخصات تمريض (ELOL Nursing). ورقة أسئلة من ملخص القسم، والإجابات الصح معلّمة.</p>
 </div>
 </body>

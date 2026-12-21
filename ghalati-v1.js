@@ -108,7 +108,7 @@
 
     if (!list.length) {
       var box = el('div', 'gh-empty');
-      box.appendChild(el('p', 'gh-empty-t', 'مفيش غلطات لسه 🎉'));
+      box.appendChild(el('p', 'gh-empty-t', 'مفيش غلطات لحد دلوقتي 🎉'));
       box.appendChild(el('p', 'gh-empty-s', 'امتحن نفسك في أي محاضرة، وأي سؤال تغلط فيه هيتسجل هنا لوحده، وتقدر تراجعه من غير ما تدور عليه.'));
       var go = el('a', 'gh-start', 'روح امتحن نفسك');
       go.href = './';

@@ -79,7 +79,7 @@ const html = `<!doctype html>
 </head>
 <body>
 <div class="ex-wrap">
-  <p class="cy-crumb"><a href="../../../">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="../../">تقييم صحي — عملي</a> <span aria-hidden="true">›</span> <span>امتحان نهائي</span></p>
+  <p class="cy-crumb"><a href="../../../">اللول ملخصات تمريض</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/">أولى تخصصي</a> <span aria-hidden="true">›</span> <a href="../../../y/spec-1/health-assessment-clinical/">تقييم صحي — عملي</a> <span aria-hidden="true">›</span> <span>امتحان نهائي</span></p>
   <p class="cy-kicker">تقييم صحي — عملي · آخر المادة</p>
   <h1 class="cy-h1">امتحان نهائي <span class="cy-h1-en" dir="ltr">/ Final Exam</span></h1>
   <p class="cy-en-title" dir="ltr">Final Exam</p>
@@ -114,7 +114,7 @@ const html = `<!doctype html>
     </div>
   </section>
 
-  <a class="cy-back" href="../../">→ صفحة تقييم صحي — عملي</a>
+  <a class="cy-back" href="../../../y/spec-1/health-assessment-clinical/">→ صفحة تقييم صحي — عملي</a>
 </div>
 
 <script id="ex-data" type="application/json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>

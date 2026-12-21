@@ -467,12 +467,14 @@ a.cy-course:hover { border-color: #d3c4ad; }
 
 .cy-slots {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 6px;
   margin: 11px 0 0;
   padding: 0;
   list-style: none;
 }
+
+.cy-slots > li { min-width: 0; }
 
 .cy-slot {
   display: flex;
