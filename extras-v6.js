@@ -16,6 +16,7 @@
 
   /* مادة جديدة؟ سطر واحد هنا وبس. */
   var SUBJECTS = [
+    { name: 'بنك الأسئلة', icon: 'bank', ready: true, note: 'بنك النسا · ٣٠٤ سؤال', href: '/elol/y/spec-2/obgyn-practical/#bank' },
     { name: 'تمريض النساء والتوليد', icon: 'maternal', ready: true, note: '١٢ محاضرة عملي', href: '#ll-lectures' },
     { name: 'الممارسة التمريضية القائمة على الأدلة', icon: 'evidence', ready: false },
     { name: 'القيادة', icon: 'leadership', ready: false },
@@ -24,6 +25,8 @@
     { name: 'جراحة أطفال', icon: 'pediatric', ready: false },
     { name: 'إحصاء حيوية', icon: 'statistics', ready: false }
   ];
+
+  ICON.bank = '<rect x="3.5" y="6.5" width="17" height="13" rx="2"/><path d="M7 6.5V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.5"/><path d="M8 11h8"/><path d="M8 15h5"/>';
 
   function icon(name) {
     return '<span class="ll-subj-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" ' +
