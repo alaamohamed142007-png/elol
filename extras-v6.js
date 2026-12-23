@@ -35,6 +35,7 @@
   }
 
   function build() {
+    yearTag();
     var list = document.querySelector('.ll-list');
     if (!list || document.querySelector('.ll-subjects')) return;
     var group = list.closest('section.shim-group');
@@ -103,6 +104,17 @@
     sec.appendChild(h);
     sec.appendChild(body);
     group.parentNode.insertBefore(sec, group);
+  }
+
+  /* الصفحة الرئيسية بتاعة ثانية تخصصي — بنكتب ده صريح فوق المحاضرات */
+  function yearTag() {
+    var h = document.querySelector('.shim-header');
+    if (!h || h.querySelector('.ll-year-tag')) return;
+    var t = document.createElement('p');
+    t.className = 'll-year-tag';
+    t.style.cssText = 'margin:0 0 6px;font-size:12.5px;font-weight:700;color:#2f6a56;letter-spacing:.2px';
+    t.innerHTML = 'ثانية تخصصي · التمريض العملي — نسا وتوليد';
+    h.parentNode.insertBefore(t, h);
   }
 
   /* صور المحاضرات تحت الطي: تتحمّل وقت ما الطالب ينزل ليها، مش أول ما يفتح */
