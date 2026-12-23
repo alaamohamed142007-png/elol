@@ -1020,3 +1020,30 @@ a.cy-slot:hover,
 .lp-opt {
   border-radius: var(--ds-radius-sm);
 }
+
+/* --- أيقونة كل مادة --- */
+.cy-course {
+  align-items: center;
+}
+.cy-course-ic {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  background: var(--ll-teal-soft);
+  color: var(--ll-teal-dark);
+}
+.cy-course-ic svg { display: block; }
+.cy-course:not(.is-live) .cy-course-ic {
+  background: #f1e8da;
+  color: #8d8171;
+}
+.cy-note {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ds-ink-4);
+}

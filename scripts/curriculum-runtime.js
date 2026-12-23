@@ -142,7 +142,8 @@
     '.cy-choose-en{display:block;font-size:11.5px;color:#9a9186;line-height:1.4}',
     '.cy-choose-meta{display:block;margin-top:4px;font-size:12.5px;color:#6f675d}',
     '.cy-choose-list{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0;padding:0;list-style:none}',
-    '.cy-choose-list li{padding:2px 9px;border:1px solid #e6dbca;border-radius:999px;background:#fdf8f0;font-size:11px;color:#6f675d}',
+    '.cy-choose-list li{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border:1px solid #e6dbca;border-radius:999px;background:#fdf8f0;font-size:11px;color:#6f675d}',
+    '.cy-choose-li-ic{display:inline-flex;color:#2f6a56}','.cy-choose-li-ic svg{display:block}',
     '.cy-choose-note{margin:14px 0 0;font-size:12px;line-height:1.85;color:#9a9186}',
     '.cy-switch{max-width:720px;margin:0 auto;padding:10px 16px 0;font-family:"Cairo",-apple-system,Arial,sans-serif;',
     'font-size:11.5px;line-height:1.6;color:#9a9186;text-align:start}',
@@ -150,6 +151,31 @@
     '.cy-switch button{margin-inline-start:7px;padding:0;border:0;background:none;color:#2f6a56;font:inherit;',
     'font-weight:700;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}'
   ].join('');
+
+  var ICONS = {
+    'question-bank': '<rect x="3.4" y="6.6" width="17.2" height="13" rx="2.2"/><path d="M7 6.6V5.1a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.5"/><path d="M8 11.2h8"/><path d="M8 15.2h5"/>',
+    'health-assessment-clinical': '<path d="M6 3.5v4a4 4 0 0 0 8 0v-4"/><path d="M10 11.5v2.5a4.8 4.8 0 0 0 9.6 0v-2"/><circle cx="19.6" cy="10" r="2"/>',
+    'health-assessment-theory': '<rect x="5" y="4.4" width="14" height="16" rx="2.6"/><path d="M9.4 4.4v-.6a1.4 1.4 0 0 1 1.4-1.4h2.4a1.4 1.4 0 0 1 1.4 1.4v.6"/><path d="M8.6 11h6.8"/><path d="M8.6 15h4.4"/>',
+    'fundamentals': '<path d="M12 6.6C10.4 5.1 8.4 4.6 4.5 4.6v12.8c3.9 0 5.9.5 7.5 2 1.6-1.5 3.6-2 7.5-2V4.6c-3.9 0-5.9.5-7.5 2z"/><path d="M12 6.6v12.8"/>',
+    'anatomy': '<circle cx="12" cy="5.4" r="2.4"/><path d="M12 7.8v6.4"/><path d="M8.2 10.4h7.6"/><path d="M9 20.4l3-6.2 3 6.2"/>',
+    'physiology': '<path d="M3.4 12.6h3.4l2.1-5.8 3.1 11.2 2.4-5.4h6.2"/>',
+    'biochemistry': '<path d="M10 3.4v5.4L5.7 17a2.2 2.2 0 0 0 1.9 3.4h8.8a2.2 2.2 0 0 0 1.9-3.4L14 8.8V3.4"/><path d="M8.6 3.4h6.8"/><path d="M7.5 14.6h9"/>',
+    'english-1': '<path d="M3.4 18.6 8.5 5.4h1.8l5.1 13.2"/><path d="M5.6 14.4h7.6"/>',
+    'english-2': '<path d="M4 5.6h9"/><path d="M8.5 5.6v2c0 3-2 5.6-4.6 6.6"/><path d="M6 9.2c.9 2 2.6 3.6 4.7 4.3"/><path d="M12.6 19.6l3.5-8.2 3.5 8.2"/><path d="M13.9 16.9h4.4"/>',
+    'community-issues': '<circle cx="9" cy="8" r="3"/><path d="M3.4 20c0-3.1 2.5-5.2 5.6-5.2s5.6 2.1 5.6 5.2"/><circle cx="17.2" cy="9.6" r="2.2"/><path d="M16.2 15.3c2.5.2 4.4 2 4.4 4.7"/>',
+    'obgyn-practical': '<path d="M12 20.4s-6.3-3.8-6.3-8.1A3.6 3.6 0 0 1 12 9.8a3.6 3.6 0 0 1 6.3 2.5c0 4.3-6.3 8.1-6.3 8.1z"/><path d="M6.4 12.6h3l1.3-2.2 1.6 4.4 1.4-2.2h3"/>',
+    'obgyn-theory': '<path d="M5 4.6h9.4A2.4 2.4 0 0 1 16.8 7v13H7.4A2.4 2.4 0 0 1 5 17.6z"/><path d="M16.8 7h2.2v13h-2.2"/><path d="M10.9 9.4v5"/><path d="M8.4 11.9h5"/>',
+    'obgyn-diseases': '<path d="M12 3.4 19 6v5.9c0 4.5-3 7.6-7 8.6-4-1-7-4.1-7-8.6V6z"/><path d="M12 9.2v5.6"/><path d="M9.2 12h5.6"/>',
+    'nursing-practice': '<path d="M8.2 12.4V7a1.6 1.6 0 0 1 3.2 0v4.8"/><path d="M11.4 11.8V5.6a1.6 1.6 0 0 1 3.2 0v6.2"/><path d="M14.6 12V7.4a1.6 1.6 0 0 1 3.2 0v7.1c0 3.6-2.5 6.1-6.1 6.1s-6.1-2.5-6.1-6.1v-3a1.6 1.6 0 0 1 3.2 0"/>',
+    'biostatistics': '<path d="M3.8 20.4h16.4"/><path d="M7.2 20.4v-6.2"/><path d="M12 20.4V7.8"/><path d="M16.8 20.4v-9.2"/>',
+    'leadership': '<path d="M6.2 20.6V4.4"/><path d="M6.2 5h10.6l-1.9 3.7 1.9 3.7H6.2"/>'
+  };
+  function iconFor(id, size) {
+    var d = ICONS[id] || ICONS['question-bank'];
+    var s = size || 21;
+    return '<svg viewBox="0 0 24 24" width="' + s + '" height="' + s + '" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>';
+  }
 
   var AR_D = '٠١٢٣٤٥٦٧٨٩';
   function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return AR_D[+d]; }); }
@@ -234,7 +260,14 @@
 
         if (y.courses.length) {
           var ul = el('ul', 'cy-choose-list');
-          for (var j = 0; j < y.courses.length && j < 4; j++) ul.appendChild(el('li', null, y.courses[j].name));
+          for (var j = 0; j < y.courses.length && j < 4; j++) {
+            var li = el('li', null, null);
+            var isp = el('span', 'cy-choose-li-ic', null);
+            isp.innerHTML = iconFor(y.courses[j].id, 12);
+            li.appendChild(isp);
+            li.appendChild(el('span', null, y.courses[j].name));
+            ul.appendChild(li);
+          }
           if (y.courses.length > 4) ul.appendChild(el('li', null, 'و' + arNum(y.courses.length - 4) + ' كمان'));
           a.appendChild(ul);
         }
@@ -301,10 +334,8 @@
     return null;
   }
 
-  function courseIcon() {
-    return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" ' +
-      'stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v13H7.5A2.5 2.5 0 0 1 5 17.5z"/>' +
-      '<path d="M17 7h2v13h-2"/><path d="M8.5 9h5"/><path d="M8.5 12.5h5"/></svg>';
+  function courseIcon(id) {
+    return iconFor(id, 22);
   }
 
   function paintCourses(y) {
@@ -325,7 +356,7 @@
         var ic = document.createElement('span');
         ic.className = 'll-subj-ic';
         ic.setAttribute('aria-hidden', 'true');
-        ic.innerHTML = courseIcon();
+        ic.innerHTML = courseIcon(c.id);
         var tx = document.createElement('span');
         tx.className = 'll-subj-tx';
         var b = document.createElement('b');

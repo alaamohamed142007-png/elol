@@ -23,14 +23,6 @@
    "lede": "٨ مواد في أولى تخصصي. «تقييم صحي — عملي» هي أول مادة بتتنزل، والباقي بيتفتح مادة مادة.",
    "courses": [
     {
-     "id": "question-bank",
-     "name": "بنك الأسئلة",
-     "en": "Question Bank",
-     "state": "live",
-     "url": "y/spec-2/obgyn-practical/#bank",
-     "meta": "بنك النسا · ٣٠٤ سؤال"
-    },
-    {
      "id": "health-assessment-clinical",
      "name": "تقييم صحي — عملي",
      "en": "Health Assessment | Clinical",
@@ -170,7 +162,7 @@
      "id": "obgyn-theory",
      "name": "تمريض نسا وتوليد — نظري",
      "en": "OB/GYN Nursing | Theory",
-     "state": "empty"
+     "state": "live"
     },
     {
      "id": "obgyn-diseases",
