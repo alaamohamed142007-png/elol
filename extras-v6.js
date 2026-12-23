@@ -54,19 +54,49 @@
     var body = document.createElement('div');
     body.className = 'shim-group-body';
 
-    var grid = document.createElement('div');
-    grid.className = 'll-subj-grid';
+    /* ---- ستايل Bento: كروت كبيرة، حروف تقيلة، والنص تحت في كل كارت ---- */
+    if (!document.getElementById('ll-bento-css')) {
+      var st = document.createElement('style');
+      st.id = 'll-bento-css';
+      st.textContent =
+        '.ll-bento{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.4fr 1fr 1fr 1fr;gap:10px}' +
+        '.ll-bento>a{display:flex;flex-direction:column;justify-content:flex-end;border-radius:26px;padding:16px;' +
+        'text-decoration:none;color:#14121F;transition:transform .16s ease}' +
+        '.ll-bento>a:active{transform:scale(.985)}' +
+        '.ll-bento b{font-size:19px;line-height:1.5;font-weight:800}' +
+        '.ll-bento span{font-size:13px;line-height:1.6;opacity:.85;margin-top:2px}' +
+        '.ll-bento .b-wide{grid-column:span 2}' +
+        '.ll-bento .b-purple{background:#4B2FD6;color:#fff}' +
+        '.ll-bento .b-dark{background:#14121F;color:#fff}' +
+        '.ll-bento .b-pink{background:#FFD6E0}' +
+        '.ll-bento .b-lime{background:#C9F25C}' +
+        '.ll-bento .b-amber{background:#FFE08A}' +
+        '.ll-bento .b-sky{background:#BDE8FF}' +
+        '.ll-bento .b-tag{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;margin-bottom:8px;' +
+        'background:#e9f2ec;color:#2f6a56;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:700}' +
+        '.ll-subjects .shim-group-body{padding-top:2px}';
+      document.head.appendChild(st);
+    }
 
-    SUBJECTS.forEach(function (s) {
-      var el = document.createElement(s.ready ? 'a' : 'div');
-      el.className = 'll-subj' + (s.ready ? ' is-ready' : ' is-soon');
-      if (s.ready) {
-        el.href = s.href || '#ll-lectures';
-        el.setAttribute('aria-label', s.name + ' — ' + (s.note || 'مفتوحة'));
-      }
-      el.innerHTML = icon(s.icon) +
-        '<span class="ll-subj-tx"><b>' + s.name + '</b><span>' + (s.ready ? (s.note || 'مفتوحة') : 'قريبًا') + '</span></span>';
-      grid.appendChild(el);
+    var BENTO = [
+      { cls: 'b-wide b-purple', title: 'التمريض العملي', meta: 'ثانية تخصصي · ١٢ محاضرة', href: 'y/spec-2/obgyn-practical/', tag: 'جاهز' },
+      { cls: 'b-pink', title: 'البارتوجرام', meta: '18:43', href: 'l/04-partograph/' },
+      { cls: 'b-lime', title: 'سلفات الماغنسيوم', meta: '16:24', href: 'l/05-magnesium-sulfate/' },
+      { cls: 'b-amber', title: 'الأوكسيتوسين', meta: '12:36', href: 'l/06-oxytocin/' },
+      { cls: 'b-sky', title: 'رعاية المولود', meta: '14:24', href: 'l/10-immediate-care-of-the-newborn/' },
+      { cls: 'b-wide b-dark', title: 'اختبر نفسك', meta: 'بنك الأسئلة · امتحان سريع بعد كل محاضرة', href: 'y/spec-1/health-assessment-clinical/' }
+    ];
+
+    var grid = document.createElement('div');
+    grid.className = 'll-bento';
+    BENTO.forEach(function (b) {
+      var a = document.createElement('a');
+      a.className = b.cls;
+      a.href = b.href;
+      a.setAttribute('aria-label', b.title + ' — ' + b.meta);
+      a.innerHTML = (b.tag ? '<span class="b-tag">' + b.tag + '</span>' : '') +
+        '<b>' + b.title + '</b><span>' + b.meta + '</span>';
+      grid.appendChild(a);
     });
 
     body.appendChild(grid);
