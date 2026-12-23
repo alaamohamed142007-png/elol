@@ -46,9 +46,11 @@
     },
     {
      "id": "fundamentals",
-     "name": "أساسيات التمريض",
-     "en": "Fundamentals of Nursing",
-     "state": "empty"
+     "name": "أساسيات نظري",
+     "en": "Fundamentals of Nursing | Theory",
+     "state": "live",
+     "url": "y/spec-1/fundamentals/",
+     "meta": "بنك أسئلة Funda T Final · ١٣ ورقة · ٣٦٩ سؤال"
     },
     {
      "id": "anatomy",
