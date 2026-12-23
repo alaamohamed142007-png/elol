@@ -1,639 +1,655 @@
 {
-  "v": 1,
-  "base": "https://alaamohamed142007-png.github.io/elol/",
-  "brand": {
-    "name": "اللول",
-    "tag": "ملخصات التمريض"
+ "v": 1,
+ "base": "https://alaamohamed142007-png.github.io/elol/",
+ "brand": {
+  "name": "اللول",
+  "tag": "ملخصات التمريض"
+ },
+ "slotLegend": [
+  "ملخص المحاضرة",
+  "فيديو الشرح",
+  "الباور",
+  "الأسئلة",
+  "اختبر نفسك",
+  "التسجيل الصوتي"
+ ],
+ "years": [
+  {
+   "id": "spec-1",
+   "nAr": "١",
+   "name": "أولى تخصصي",
+   "en": "Specialized Nursing · Year 1",
+   "url": "y/spec-1/",
+   "lede": "٨ مواد في أولى تخصصي. «تقييم صحي — عملي» هي أول مادة بتتنزل، والباقي بيتفتح مادة مادة.",
+   "courses": [
+    {
+     "id": "question-bank",
+     "name": "بنك الأسئلة",
+     "en": "Question Bank",
+     "state": "live",
+     "url": "y/spec-2/obgyn-practical/#bank",
+     "meta": "بنك النسا · ٣٠٤ سؤال"
+    },
+    {
+     "id": "health-assessment-clinical",
+     "name": "تقييم صحي — عملي",
+     "en": "Health Assessment | Clinical",
+     "state": "live",
+     "url": "y/spec-1/health-assessment-clinical/",
+     "meta": "٦ أقسام"
+    },
+    {
+     "id": "health-assessment-theory",
+     "name": "تقييم صحي — نظري",
+     "en": "Health Assessment | Theory",
+     "state": "empty"
+    },
+    {
+     "id": "fundamentals",
+     "name": "أساسيات التمريض",
+     "en": "Fundamentals of Nursing",
+     "state": "empty"
+    },
+    {
+     "id": "anatomy",
+     "name": "تشريح",
+     "en": "Anatomy",
+     "state": "empty"
+    },
+    {
+     "id": "physiology",
+     "name": "فسيولوجيا",
+     "en": "Physiology",
+     "state": "empty"
+    },
+    {
+     "id": "biochemistry",
+     "name": "كيمياء حيوية",
+     "en": "Biochemistry",
+     "state": "empty"
+    },
+    {
+     "id": "english-1",
+     "name": "إنجليزي ١",
+     "en": "English 1",
+     "state": "empty"
+    },
+    {
+     "id": "community-issues",
+     "name": "قضايا مجتمعية",
+     "en": "Community Issues",
+     "state": "empty"
+    }
+   ],
+   "exams": {
+    "title": "جدول امتحانات الفصل الأول 2026/2027",
+    "note": "المستوى الأول · برنامج بكالوريوس علوم التمريض (التخصصي) · الفصل الدراسي الأول 2026/2027 — زي ما في ورقة الكلية.",
+    "rows": [
+     {
+      "w": "الجمعة",
+      "date": "25/12/2026",
+      "subject": "أساسيات التمريض نظري",
+      "dur": "٣ ساعات",
+      "place": "2562"
+     },
+     {
+      "w": "الثلاثاء",
+      "date": "29/12/2026",
+      "subject": "علم التشريح (نظري وعملي)",
+      "dur": "٣ ساعات",
+      "place": "2556"
+     },
+     {
+      "w": "الجمعة",
+      "date": "01/01/2027",
+      "subject": "التقييم الصحي (نظري)",
+      "dur": "٣ ساعات",
+      "place": "2566"
+     },
+     {
+      "w": "الثلاثاء",
+      "date": "05/01/2027",
+      "subject": "الكيمياء الحيوية والتغذية",
+      "dur": "٣ ساعات",
+      "place": "2567"
+     },
+     {
+      "w": "الثلاثاء",
+      "date": "12/01/2027",
+      "subject": "لغة إنجليزية (1)",
+      "dur": "٣ ساعات",
+      "place": "2548"
+     },
+     {
+      "w": "الجمعة",
+      "date": "15/01/2027",
+      "subject": "علم وظائف الأعضاء",
+      "dur": "٣ ساعات",
+      "place": "2566"
+     },
+     {
+      "w": "الخميس",
+      "date": "21/01/2027",
+      "subject": "القضايا المجتمعية المعاصرة",
+      "dur": "٤ ساعات",
+      "place": "2544"
+     }
+    ]
+   },
+   "homeRedirect": "?year=spec-1"
   },
-  "slotLegend": [
-    "ملخص المحاضرة",
-    "فيديو الشرح",
-    "الباور",
-    "الأسئلة",
-    "اختبر نفسك",
-    "التسجيل الصوتي"
-  ],
-  "years": [
+  {
+   "id": "spec-2",
+   "nAr": "٢",
+   "name": "ثانية تخصصي",
+   "en": "Specialized Nursing · Year 2",
+   "url": "y/spec-2/",
+   "current": true,
+   "lede": "اللي انت فيه دلوقتي. مادة التمريض العملي (نسا وتوليد) كاملة، والباقي بيتفتح واحد ورا التاني.",
+   "courses": [
     {
-      "id": "spec-1",
-      "nAr": "١",
-      "name": "أولى تخصصي",
-      "en": "Specialized Nursing · Year 1",
-      "url": "y/spec-1/",
-      "lede": "٨ مواد في أولى تخصصي. «تقييم صحي — عملي» هي أول مادة بتتنزل، والباقي بيتفتح مادة مادة.",
-      "courses": [
-        {
-          "id": "health-assessment-clinical",
-          "name": "تقييم صحي — عملي",
-          "en": "Health Assessment | Clinical",
-          "state": "live",
-          "url": "y/spec-1/health-assessment-clinical/",
-          "meta": "٦ أقسام"
-        },
-        {
-          "id": "health-assessment-theory",
-          "name": "تقييم صحي — نظري",
-          "en": "Health Assessment | Theory",
-          "state": "empty"
-        },
-        {
-          "id": "fundamentals",
-          "name": "أساسيات التمريض",
-          "en": "Fundamentals of Nursing",
-          "state": "empty"
-        },
-        {
-          "id": "anatomy",
-          "name": "تشريح",
-          "en": "Anatomy",
-          "state": "empty"
-        },
-        {
-          "id": "physiology",
-          "name": "فسيولوجيا",
-          "en": "Physiology",
-          "state": "empty"
-        },
-        {
-          "id": "biochemistry",
-          "name": "كيمياء حيوية",
-          "en": "Biochemistry",
-          "state": "empty"
-        },
-        {
-          "id": "english-1",
-          "name": "إنجليزي ١",
-          "en": "English 1",
-          "state": "empty"
-        },
-        {
-          "id": "community-issues",
-          "name": "قضايا مجتمعية",
-          "en": "Community Issues",
-          "state": "empty"
-        }
-      ],
-      "exams": {
-        "title": "جدول امتحانات الفصل الأول 2026/2027",
-        "note": "المستوى الأول · برنامج بكالوريوس علوم التمريض (التخصصي) · الفصل الدراسي الأول 2026/2027 — زي ما في ورقة الكلية.",
-        "rows": [
-          {
-            "w": "الجمعة",
-            "date": "25/12/2026",
-            "subject": "أساسيات التمريض نظري",
-            "dur": "٣ ساعات",
-            "place": "2562"
-          },
-          {
-            "w": "الثلاثاء",
-            "date": "29/12/2026",
-            "subject": "علم التشريح (نظري وعملي)",
-            "dur": "٣ ساعات",
-            "place": "2556"
-          },
-          {
-            "w": "الجمعة",
-            "date": "01/01/2027",
-            "subject": "التقييم الصحي (نظري)",
-            "dur": "٣ ساعات",
-            "place": "2566"
-          },
-          {
-            "w": "الثلاثاء",
-            "date": "05/01/2027",
-            "subject": "الكيمياء الحيوية والتغذية",
-            "dur": "٣ ساعات",
-            "place": "2567"
-          },
-          {
-            "w": "الثلاثاء",
-            "date": "12/01/2027",
-            "subject": "لغة إنجليزية (1)",
-            "dur": "٣ ساعات",
-            "place": "2548"
-          },
-          {
-            "w": "الجمعة",
-            "date": "15/01/2027",
-            "subject": "علم وظائف الأعضاء",
-            "dur": "٣ ساعات",
-            "place": "2566"
-          },
-          {
-            "w": "الخميس",
-            "date": "21/01/2027",
-            "subject": "القضايا المجتمعية المعاصرة",
-            "dur": "٤ ساعات",
-            "place": "2544"
-          }
-        ]
-      },
-      "homeRedirect": "?year=spec-1"
+     "id": "question-bank",
+     "name": "بنك الأسئلة",
+     "en": "Question Bank",
+     "state": "live",
+     "url": "y/spec-2/obgyn-practical/#bank",
+     "meta": "بنك النسا · ٣٠٤ سؤال"
     },
     {
-      "id": "spec-2",
-      "nAr": "٢",
-      "name": "ثانية تخصصي",
-      "en": "Specialized Nursing · Year 2",
-      "url": "y/spec-2/",
-      "current": true,
-      "lede": "اللي انت فيه دلوقتي. مادة التمريض العملي (نسا وتوليد) كاملة، والباقي بيتفتح واحد ورا التاني.",
-      "courses": [
-        {
-          "id": "obgyn-practical",
-          "name": "التمريض العملي — نسا وتوليد",
-          "en": "OB/GYN Nursing | Practical",
-          "state": "live",
-          "url": "y/spec-2/obgyn-practical/",
-          "meta": "١٢ محاضرة · فيديو وامتحان لكل واحدة",
-          "here": true
-        },
-        {
-          "id": "obgyn-theory",
-          "name": "تمريض نسا وتوليد — نظري",
-          "en": "OB/GYN Nursing | Theory",
-          "state": "empty"
-        },
-        {
-          "id": "obgyn-diseases",
-          "name": "أمراض نسا وتوليد",
-          "en": "OB/GYN Diseases",
-          "state": "empty"
-        },
-        {
-          "id": "nursing-practice",
-          "name": "الممارسة التمريضية",
-          "en": "Nursing Practice",
-          "state": "empty"
-        },
-        {
-          "id": "biostatistics",
-          "name": "إحصاء حيوي",
-          "en": "Biostatistics",
-          "state": "empty"
-        },
-        {
-          "id": "leadership",
-          "name": "القيادة",
-          "en": "Leadership",
-          "state": "empty"
-        },
-        {
-          "id": "english-2",
-          "name": "إنجليزي ٢",
-          "en": "English 2",
-          "state": "empty"
-        }
-      ]
-    }
-  ],
-  "courses": {
-    "health-assessment-clinical": {
-      "yearId": "spec-1",
-      "title": "تقييم صحي — عملي",
-      "en": "Health Assessment | Clinical",
-      "url": "y/spec-1/health-assessment-clinical/",
-      "lede": "المادة ٦ أقسام، وكل قسم فيه: ملخص المحاضرة، فيديو الشرح، الأسئلة، اختبر نفسك، والتسجيل الصوتي. وفي آخر المادة الملاحظات النهائية وبنك الأسئلة.",
-      "note": "كل قسم بينزل لوحده: أول ما يخلص بملخصه وفيديوه ومحاضرة صوته وأسئلته، بيفتح هنا على طول. والملخصات بتتكتب بصيغة الموقع مش نسخ لملفات الكلية.",
-      "slots": [
-        {
-          "k": "summary",
-          "name": "ملخص المحاضرة",
-          "en": "Summary",
-          "file": "summary.pdf"
-        },
-        {
-          "k": "video",
-          "name": "فيديو الشرح",
-          "en": "Video",
-          "file": "video.mp4"
-        },
-        {
-          "k": "questions",
-          "name": "الأسئلة",
-          "en": "Questions",
-          "file": "questions.html",
-          "hint": "ورقة أسئلة للطباعة، من نفس أسئلة «اختبر نفسك»"
-        },
-        {
-          "k": "selftest",
-          "name": "اختبر نفسك",
-          "en": "Self test",
-          "file": "quiz.html"
-        },
-        {
-          "k": "audio",
-          "name": "التسجيل الصوتي",
-          "en": "Audio",
-          "file": "audio.mp3"
-        }
-      ],
-      "sections": [
-        {
-          "n": "١",
-          "ar": "المفهوم الأساسي",
-          "en": "Basic concept",
-          "slug": "01-basic-concept",
-          "files": {
-            "summary": true,
-            "video": true,
-            "questions": true,
-            "selftest": true,
-            "audio": true
-          }
-        },
-        {
-          "n": "٢",
-          "ar": "تقييم الجهاز التنفسي",
-          "en": "Respiratory System Assessment",
-          "slug": "02-respiratory-system",
-          "files": {
-            "summary": true,
-            "video": true,
-            "questions": true,
-            "selftest": true,
-            "audio": true
-          }
-        },
-        {
-          "n": "٣",
-          "ar": "تقييم القلب والأوعية",
-          "en": "Cardiovascular System",
-          "slug": "03-cardiovascular-system",
-          "files": {
-            "summary": true,
-            "video": true,
-            "questions": true,
-            "selftest": true,
-            "audio": true
-          }
-        },
-        {
-          "n": "٤",
-          "ar": "تقييم الجهاز الهضمي",
-          "en": "GIT Assessment",
-          "slug": "04-git-assessment",
-          "files": {
-            "summary": true,
-            "video": true,
-            "questions": true,
-            "selftest": true,
-            "audio": true
-          }
-        },
-        {
-          "n": "٥",
-          "ar": "تقييم الجهاز الكلوي",
-          "en": "Renal System Assessment",
-          "slug": "05-renal-system",
-          "files": {
-            "summary": true,
-            "video": true,
-            "questions": true,
-            "selftest": true,
-            "audio": true
-          }
-        },
-        {
-          "n": "٦",
-          "ar": "تقييم الجلد",
-          "en": "Integumentary system Assessment",
-          "slug": "06-integumentary-system",
-          "files": {
-            "summary": true,
-            "video": true,
-            "questions": true,
-            "selftest": true,
-            "audio": true
-          }
-        }
-      ],
-      "finals": [
-        {
-          "n": "١",
-          "ar": "ملاحظات نهائية",
-          "en": "Final Notes",
-          "dir": "notes",
-          "file": "index.html",
-          "label": "ملاحظات نهائية — ٩ مجموعات و٥٧ نقطة"
-        },
-        {
-          "n": "٢",
-          "ar": "بنك الأسئلة النهائي",
-          "en": "Final Bank",
-          "file": "final-bank.pdf",
-          "dir": "finals",
-          "label": "بنك أسئلة Health Assessment كامل — ٧ أوراق"
-        },
-        {
-          "n": "٣",
-          "ar": "امتحان نهائي",
-          "en": "Final Exam",
-          "dir": "final-exam",
-          "file": "index.html",
-          "label": "امتحان نهائي — ١٣٥ سؤال من ٧ أوراق"
-        }
-      ],
-      "stations": [
-        {
-          "n": "١",
-          "ar": "التحضير للفحص الجسمي",
-          "en": "Preparation for Physical Examination"
-        },
-        {
-          "n": "٢",
-          "ar": "الفحص العام وقياس العلامات الحيوية",
-          "en": "General Examination and Measurement of Vital Signs"
-        },
-        {
-          "n": "٣",
-          "ar": "أوضاع المريض",
-          "en": "Patient Positioning"
-        },
-        {
-          "n": "٤",
-          "ar": "فحص الأنف",
-          "en": "Examination of the Nose"
-        },
-        {
-          "n": "٥",
-          "ar": "فحص الغدة الدرقية",
-          "en": "Examination of the Thyroid"
-        },
-        {
-          "n": "٦",
-          "ar": "فحص الثدي",
-          "en": "Examination of the Breast"
-        },
-        {
-          "n": "٧",
-          "ar": "فحص الكوع",
-          "en": "Examination of the Elbow"
-        },
-        {
-          "n": "٨",
-          "ar": "فحص البطن",
-          "en": "Examination of the Abdomen"
-        },
-        {
-          "n": "٩",
-          "ar": "فحص مفصل الورك",
-          "en": "Examination of the Hip"
-        },
-        {
-          "n": "١٠",
-          "ar": "فحص الشرج والمستقيم",
-          "en": "Examination of the Anus and Rectum"
-        }
-      ],
-      "bank": {
-        "title": "بنك الأسئلة",
-        "note": "كل ورقة لوحدها: ملفها PDF بالإجابات، فيديو حل، وامتحان على نفس الورقة. اختار الورقة اللي عايز تتمرن عليها.",
-        "paperSlots": [
-          {
-            "k": "pdf",
-            "name": "الورقة PDF"
-          },
-          {
-            "k": "video",
-            "name": "فيديو الحل"
-          },
-          {
-            "k": "selftest",
-            "name": "اختبر نفسك"
-          }
-        ],
-        "papers": [
-          {
-            "id": "quiz-1-2-2024",
-            "name": "كويز 1 و2 · 2024",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "video.mp4"
-            },
-            "labels": {
-              "video": "فيديو حل الأسئلة — كويز 1 و2 2024"
-            }
-          },
-          {
-            "id": "quiz-1-2025",
-            "name": "كويز 1 · 2025",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "bank/solution-full.mp4"
-            },
-            "labels": {
-              "video": "فيديو الحل — البنك كامل"
-            }
-          },
-          {
-            "id": "quiz-2-2025",
-            "name": "كويز 2 · 2025",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "bank/solution-full.mp4"
-            },
-            "labels": {
-              "video": "فيديو الحل — البنك كامل"
-            }
-          },
-          {
-            "id": "quiz-2-2026",
-            "name": "كويز 2 · 2026",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "bank/solution-full.mp4"
-            },
-            "labels": {
-              "video": "فيديو الحل — البنك كامل"
-            }
-          },
-          {
-            "id": "final-2024",
-            "name": "فاينل · 2024",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "bank/solution-full.mp4"
-            },
-            "labels": {
-              "video": "فيديو الحل — البنك كامل"
-            }
-          },
-          {
-            "id": "final-2025",
-            "name": "فاينل · 2025",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "bank/solution-full.mp4"
-            },
-            "labels": {
-              "video": "فيديو الحل — البنك كامل"
-            }
-          },
-          {
-            "id": "important-questions",
-            "name": "الأسئلة المهمة",
-            "files": {
-              "pdf": "paper.pdf",
-              "selftest": "quiz.html",
-              "video": "bank/solution-full.mp4"
-            },
-            "labels": {
-              "video": "فيديو الحل — البنك كامل"
-            }
-          }
-        ],
-        "fullVideo": {
-          "label": "فيديو حل البنك كامل — ٧ أوراق (١٣٥ سؤال)",
-          "file": "solution-full.mp4"
-        },
-        "fullAudio": {
-          "label": "تسجيل صوتي — حل البنك كامل",
-          "file": "solution-full.mp3"
-        }
-      },
-      "finalVote": {
-        "question": "",
-        "options": [
-          {
-            "id": "a",
-            "label": "",
-            "key": "alaa-elol-final-a"
-          },
-          {
-            "id": "b",
-            "label": "",
-            "key": "alaa-elol-final-b"
-          },
-          {
-            "id": "c",
-            "label": "",
-            "key": "alaa-elol-final-c"
-          }
-        ]
-      },
-      "notes": {
-        "dir": "notes",
-        "json": "notes.json"
-      }
+     "id": "obgyn-practical",
+     "name": "التمريض العملي — نسا وتوليد",
+     "en": "OB/GYN Nursing | Practical",
+     "state": "live",
+     "url": "y/spec-2/obgyn-practical/",
+     "meta": "١٢ محاضرة · فيديو وامتحان لكل واحدة",
+     "here": true
     },
-    "obgyn-practical": {
-      "yearId": "spec-2",
-      "title": "التمريض العملي — نسا وتوليد",
-      "en": "OB/GYN Nursing | Practical",
-      "url": "y/spec-2/obgyn-practical/",
-      "lede": "١٢ محاضرة، ولكل محاضرة ملف مذاكرة PDF وفيديو شرح وخلاصة وخطوات وامتحان سريع. الكورس التفاعلي فيه الفيديوهات والامتحانات وتقدمك في المذاكرة، والصفحة دي فهرس المادة.",
-      "note": "الكورس شغال زي ما هو. الفيديوهات والامتحانات وتقدمك في الكورس التفاعلي، وصفحة كل محاضرة فيها الخلاصة وخطوات المحاضرة والأسئلة.",
-      "lectures": [
-        {
-          "n": "01",
-          "ar": "تقييم ما قبل الولادة",
-          "en": "Antenatal Assessment",
-          "length": "14:15",
-          "slug": "01-antenatal-assessment"
-        },
-        {
-          "n": "02",
-          "ar": "تقييم الوذمة",
-          "en": "Pitting Edema",
-          "length": "7:22",
-          "slug": "02-pitting-edema"
-        },
-        {
-          "n": "03",
-          "ar": "تحليل البول",
-          "en": "Urine Analysis",
-          "length": "9:18",
-          "slug": "03-urine-analysis"
-        },
-        {
-          "n": "04",
-          "ar": "البارتوجرام",
-          "en": "Partograph",
-          "length": "18:05",
-          "slug": "04-partograph"
-        },
-        {
-          "n": "05",
-          "ar": "سلفات الماغنسيوم",
-          "en": "Magnesium Sulfate",
-          "length": "16:16",
-          "slug": "05-magnesium-sulfate"
-        },
-        {
-          "n": "06",
-          "ar": "الأوكسيتوسين",
-          "en": "Oxytocin",
-          "length": "12:27",
-          "slug": "06-oxytocin"
-        },
-        {
-          "n": "07",
-          "ar": "العناية بالعجان",
-          "en": "Perineal Care",
-          "length": "12:12",
-          "slug": "07-perineal-care"
-        },
-        {
-          "n": "08",
-          "ar": "العناية بالثدي",
-          "en": "Breast Care",
-          "length": "10:44",
-          "slug": "08-breast-care"
-        },
-        {
-          "n": "09",
-          "ar": "المنعكسات الوترية",
-          "en": "Deep Tendon Reflexes (DTR)",
-          "length": "10:32",
-          "slug": "09-deep-tendon-reflexes"
-        },
-        {
-          "n": "10",
-          "ar": "رعاية المولود الفورية",
-          "en": "Immediate Care of the Newborn",
-          "length": "14:14",
-          "slug": "10-immediate-care-of-the-newborn"
-        },
-        {
-          "n": "11",
-          "ar": "تدليك الرحم",
-          "en": "Uterine Massage",
-          "length": "11:06",
-          "slug": "11-uterine-massage"
-        },
-        {
-          "n": "12",
-          "ar": "الراوندات العملية الخمسة",
-          "en": "The Five Practical Rounds",
-          "length": "27:15",
-          "slug": "12-practical-rounds"
-        }
-      ],
-      "finals": [],
-      "lectureSlots": [
-        {
-          "k": "pdf",
-          "name": "ملخص المحاضرة",
-          "tpl": "pdf/NN.pdf"
-        },
-        {
-          "k": "video",
-          "name": "فيديو الشرح",
-          "tpl": "media/NN.mp4"
-        },
-        {
-          "k": "page",
-          "name": "صفحة المحاضرة والأسئلة",
-          "tpl": "l/SLUG/"
-        }
-      ]
+    {
+     "id": "obgyn-theory",
+     "name": "تمريض نسا وتوليد — نظري",
+     "en": "OB/GYN Nursing | Theory",
+     "state": "empty"
+    },
+    {
+     "id": "obgyn-diseases",
+     "name": "أمراض نسا وتوليد",
+     "en": "OB/GYN Diseases",
+     "state": "empty"
+    },
+    {
+     "id": "nursing-practice",
+     "name": "الممارسة التمريضية",
+     "en": "Nursing Practice",
+     "state": "empty"
+    },
+    {
+     "id": "biostatistics",
+     "name": "إحصاء حيوي",
+     "en": "Biostatistics",
+     "state": "empty"
+    },
+    {
+     "id": "leadership",
+     "name": "القيادة",
+     "en": "Leadership",
+     "state": "empty"
+    },
+    {
+     "id": "english-2",
+     "name": "إنجليزي ٢",
+     "en": "English 2",
+     "state": "empty"
     }
+   ]
   }
+ ],
+ "courses": {
+  "health-assessment-clinical": {
+   "yearId": "spec-1",
+   "title": "تقييم صحي — عملي",
+   "en": "Health Assessment | Clinical",
+   "url": "y/spec-1/health-assessment-clinical/",
+   "lede": "المادة ٦ أقسام، وكل قسم فيه: ملخص المحاضرة، فيديو الشرح، الأسئلة، اختبر نفسك، والتسجيل الصوتي. وفي آخر المادة الملاحظات النهائية وبنك الأسئلة.",
+   "note": "كل قسم بينزل لوحده: أول ما يخلص بملخصه وفيديوه ومحاضرة صوته وأسئلته، بيفتح هنا على طول. والملخصات بتتكتب بصيغة الموقع مش نسخ لملفات الكلية.",
+   "slots": [
+    {
+     "k": "summary",
+     "name": "ملخص المحاضرة",
+     "en": "Summary",
+     "file": "summary.pdf"
+    },
+    {
+     "k": "video",
+     "name": "فيديو الشرح",
+     "en": "Video",
+     "file": "video.mp4"
+    },
+    {
+     "k": "questions",
+     "name": "الأسئلة",
+     "en": "Questions",
+     "file": "questions.html",
+     "hint": "ورقة أسئلة للطباعة، من نفس أسئلة «اختبر نفسك»"
+    },
+    {
+     "k": "selftest",
+     "name": "اختبر نفسك",
+     "en": "Self test",
+     "file": "quiz.html"
+    },
+    {
+     "k": "audio",
+     "name": "التسجيل الصوتي",
+     "en": "Audio",
+     "file": "audio.mp3"
+    }
+   ],
+   "sections": [
+    {
+     "n": "١",
+     "ar": "المفهوم الأساسي",
+     "en": "Basic concept",
+     "slug": "01-basic-concept",
+     "files": {
+      "summary": true,
+      "video": true,
+      "questions": true,
+      "selftest": true,
+      "audio": true
+     }
+    },
+    {
+     "n": "٢",
+     "ar": "تقييم الجهاز التنفسي",
+     "en": "Respiratory System Assessment",
+     "slug": "02-respiratory-system",
+     "files": {
+      "summary": true,
+      "video": true,
+      "questions": true,
+      "selftest": true,
+      "audio": true
+     }
+    },
+    {
+     "n": "٣",
+     "ar": "تقييم القلب والأوعية",
+     "en": "Cardiovascular System",
+     "slug": "03-cardiovascular-system",
+     "files": {
+      "summary": true,
+      "video": true,
+      "questions": true,
+      "selftest": true,
+      "audio": true
+     }
+    },
+    {
+     "n": "٤",
+     "ar": "تقييم الجهاز الهضمي",
+     "en": "GIT Assessment",
+     "slug": "04-git-assessment",
+     "files": {
+      "summary": true,
+      "video": true,
+      "questions": true,
+      "selftest": true,
+      "audio": true
+     }
+    },
+    {
+     "n": "٥",
+     "ar": "تقييم الجهاز الكلوي",
+     "en": "Renal System Assessment",
+     "slug": "05-renal-system",
+     "files": {
+      "summary": true,
+      "video": true,
+      "questions": true,
+      "selftest": true,
+      "audio": true
+     }
+    },
+    {
+     "n": "٦",
+     "ar": "تقييم الجلد",
+     "en": "Integumentary system Assessment",
+     "slug": "06-integumentary-system",
+     "files": {
+      "summary": true,
+      "video": true,
+      "questions": true,
+      "selftest": true,
+      "audio": true
+     }
+    }
+   ],
+   "finals": [
+    {
+     "n": "١",
+     "ar": "ملاحظات نهائية",
+     "en": "Final Notes",
+     "dir": "notes",
+     "file": "index.html",
+     "label": "ملاحظات نهائية — ٩ مجموعات و٥٧ نقطة"
+    },
+    {
+     "n": "٢",
+     "ar": "بنك الأسئلة النهائي",
+     "en": "Final Bank",
+     "file": "final-bank.pdf",
+     "dir": "finals",
+     "label": "بنك أسئلة Health Assessment كامل — ٧ أوراق"
+    },
+    {
+     "n": "٣",
+     "ar": "امتحان نهائي",
+     "en": "Final Exam",
+     "dir": "final-exam",
+     "file": "index.html",
+     "label": "امتحان نهائي — ١٣٥ سؤال من ٧ أوراق"
+    }
+   ],
+   "stations": [
+    {
+     "n": "١",
+     "ar": "التحضير للفحص الجسمي",
+     "en": "Preparation for Physical Examination"
+    },
+    {
+     "n": "٢",
+     "ar": "الفحص العام وقياس العلامات الحيوية",
+     "en": "General Examination and Measurement of Vital Signs"
+    },
+    {
+     "n": "٣",
+     "ar": "أوضاع المريض",
+     "en": "Patient Positioning"
+    },
+    {
+     "n": "٤",
+     "ar": "فحص الأنف",
+     "en": "Examination of the Nose"
+    },
+    {
+     "n": "٥",
+     "ar": "فحص الغدة الدرقية",
+     "en": "Examination of the Thyroid"
+    },
+    {
+     "n": "٦",
+     "ar": "فحص الثدي",
+     "en": "Examination of the Breast"
+    },
+    {
+     "n": "٧",
+     "ar": "فحص الكوع",
+     "en": "Examination of the Elbow"
+    },
+    {
+     "n": "٨",
+     "ar": "فحص البطن",
+     "en": "Examination of the Abdomen"
+    },
+    {
+     "n": "٩",
+     "ar": "فحص مفصل الورك",
+     "en": "Examination of the Hip"
+    },
+    {
+     "n": "١٠",
+     "ar": "فحص الشرج والمستقيم",
+     "en": "Examination of the Anus and Rectum"
+    }
+   ],
+   "bank": {
+    "title": "بنك الأسئلة",
+    "note": "كل ورقة لوحدها: ملفها PDF بالإجابات، فيديو حل، وامتحان على نفس الورقة. اختار الورقة اللي عايز تتمرن عليها.",
+    "paperSlots": [
+     {
+      "k": "pdf",
+      "name": "الورقة PDF"
+     },
+     {
+      "k": "video",
+      "name": "فيديو الحل"
+     },
+     {
+      "k": "selftest",
+      "name": "اختبر نفسك"
+     }
+    ],
+    "papers": [
+     {
+      "id": "quiz-1-2-2024",
+      "name": "كويز 1 و2 · 2024",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "video.mp4"
+      },
+      "labels": {
+       "video": "فيديو حل الأسئلة — كويز 1 و2 2024"
+      }
+     },
+     {
+      "id": "quiz-1-2025",
+      "name": "كويز 1 · 2025",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "bank/solution-full.mp4"
+      },
+      "labels": {
+       "video": "فيديو الحل — البنك كامل"
+      }
+     },
+     {
+      "id": "quiz-2-2025",
+      "name": "كويز 2 · 2025",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "bank/solution-full.mp4"
+      },
+      "labels": {
+       "video": "فيديو الحل — البنك كامل"
+      }
+     },
+     {
+      "id": "quiz-2-2026",
+      "name": "كويز 2 · 2026",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "bank/solution-full.mp4"
+      },
+      "labels": {
+       "video": "فيديو الحل — البنك كامل"
+      }
+     },
+     {
+      "id": "final-2024",
+      "name": "فاينل · 2024",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "bank/solution-full.mp4"
+      },
+      "labels": {
+       "video": "فيديو الحل — البنك كامل"
+      }
+     },
+     {
+      "id": "final-2025",
+      "name": "فاينل · 2025",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "bank/solution-full.mp4"
+      },
+      "labels": {
+       "video": "فيديو الحل — البنك كامل"
+      }
+     },
+     {
+      "id": "important-questions",
+      "name": "الأسئلة المهمة",
+      "files": {
+       "pdf": "paper.pdf",
+       "selftest": "quiz.html",
+       "video": "bank/solution-full.mp4"
+      },
+      "labels": {
+       "video": "فيديو الحل — البنك كامل"
+      }
+     }
+    ],
+    "fullVideo": {
+     "label": "فيديو حل البنك كامل — ٧ أوراق (١٣٥ سؤال)",
+     "file": "solution-full.mp4"
+    },
+    "fullAudio": {
+     "label": "تسجيل صوتي — حل البنك كامل",
+     "file": "solution-full.mp3"
+    }
+   },
+   "finalVote": {
+    "question": "",
+    "options": [
+     {
+      "id": "a",
+      "label": "",
+      "key": "alaa-elol-final-a"
+     },
+     {
+      "id": "b",
+      "label": "",
+      "key": "alaa-elol-final-b"
+     },
+     {
+      "id": "c",
+      "label": "",
+      "key": "alaa-elol-final-c"
+     }
+    ]
+   },
+   "notes": {
+    "dir": "notes",
+    "json": "notes.json"
+   }
+  },
+  "obgyn-practical": {
+   "yearId": "spec-2",
+   "title": "التمريض العملي — نسا وتوليد",
+   "en": "OB/GYN Nursing | Practical",
+   "url": "y/spec-2/obgyn-practical/",
+   "lede": "١٢ محاضرة، ولكل محاضرة ملف مذاكرة PDF وفيديو شرح وخلاصة وخطوات وامتحان سريع. الكورس التفاعلي فيه الفيديوهات والامتحانات وتقدمك في المذاكرة، والصفحة دي فهرس المادة.",
+   "note": "الكورس شغال زي ما هو. الفيديوهات والامتحانات وتقدمك في الكورس التفاعلي، وصفحة كل محاضرة فيها الخلاصة وخطوات المحاضرة والأسئلة.",
+   "lectures": [
+    {
+     "n": "01",
+     "ar": "تقييم ما قبل الولادة",
+     "en": "Antenatal Assessment",
+     "length": "14:15",
+     "slug": "01-antenatal-assessment"
+    },
+    {
+     "n": "02",
+     "ar": "تقييم الوذمة",
+     "en": "Pitting Edema",
+     "length": "7:22",
+     "slug": "02-pitting-edema"
+    },
+    {
+     "n": "03",
+     "ar": "تحليل البول",
+     "en": "Urine Analysis",
+     "length": "9:18",
+     "slug": "03-urine-analysis"
+    },
+    {
+     "n": "04",
+     "ar": "البارتوجرام",
+     "en": "Partograph",
+     "length": "18:05",
+     "slug": "04-partograph"
+    },
+    {
+     "n": "05",
+     "ar": "سلفات الماغنسيوم",
+     "en": "Magnesium Sulfate",
+     "length": "16:16",
+     "slug": "05-magnesium-sulfate"
+    },
+    {
+     "n": "06",
+     "ar": "الأوكسيتوسين",
+     "en": "Oxytocin",
+     "length": "12:27",
+     "slug": "06-oxytocin"
+    },
+    {
+     "n": "07",
+     "ar": "العناية بالعجان",
+     "en": "Perineal Care",
+     "length": "12:12",
+     "slug": "07-perineal-care"
+    },
+    {
+     "n": "08",
+     "ar": "العناية بالثدي",
+     "en": "Breast Care",
+     "length": "10:44",
+     "slug": "08-breast-care"
+    },
+    {
+     "n": "09",
+     "ar": "المنعكسات الوترية",
+     "en": "Deep Tendon Reflexes (DTR)",
+     "length": "10:32",
+     "slug": "09-deep-tendon-reflexes"
+    },
+    {
+     "n": "10",
+     "ar": "رعاية المولود الفورية",
+     "en": "Immediate Care of the Newborn",
+     "length": "14:14",
+     "slug": "10-immediate-care-of-the-newborn"
+    },
+    {
+     "n": "11",
+     "ar": "تدليك الرحم",
+     "en": "Uterine Massage",
+     "length": "11:06",
+     "slug": "11-uterine-massage"
+    },
+    {
+     "n": "12",
+     "ar": "الراوندات العملية الخمسة",
+     "en": "The Five Practical Rounds",
+     "length": "27:15",
+     "slug": "12-practical-rounds"
+    }
+   ],
+   "finals": [],
+   "lectureSlots": [
+    {
+     "k": "pdf",
+     "name": "ملخص المحاضرة",
+     "tpl": "pdf/NN.pdf"
+    },
+    {
+     "k": "video",
+     "name": "فيديو الشرح",
+     "tpl": "media/NN.mp4"
+    },
+    {
+     "k": "page",
+     "name": "صفحة المحاضرة والأسئلة",
+     "tpl": "l/SLUG/"
+    }
+   ]
+  }
+ }
 }
