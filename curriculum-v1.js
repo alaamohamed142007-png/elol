@@ -496,15 +496,8 @@
     var q = window.location.search || '';
     var yearParam = /[?&]year=/.test(q);
     var fromCourse = /[?&]in=1/.test(q);
-    /* السنة المحفوظة بترجّع صاحبها لصفحتها، مش لصفحة السنة التانية */
-    if (!yearParam && saved) {
-      var sy = yearById(saved);
-      var cy = currentYear();
-      if (sy && cy && sy.id !== cy.id) {
-        window.location.replace(DATA.root + '?year=' + sy.id);
-        return;
-      }
-    }
+    /* السنة المحفوظة بتتفتح في شريط التبديل بس — مفيش تحويل،
+       عشان الصفحة الرئيسية (القرآن والجدول ومواعيد الصلاة) تفضل تظهر دايماً */
     if (!saved && !fromCourse && !yearParam) chooser();
     else switchLine();
     if (yearParam) {
