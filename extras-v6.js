@@ -45,6 +45,9 @@
     group.classList.add('ll-lectures-group');
     /* المستخدم طلب إن قايمة المحاضرات متظهرش في الرئيسية — المحاضرات مكانها صفحة المادة */
     group.style.display = 'none';
+    /* صندوق التحميل أوفلاين اتشال من الرئيسية */
+    var offs = document.querySelectorAll('.ll-offline');
+    for (var oi = 0; oi < offs.length; oi++) offs[oi].style.display = 'none';
     /* الرئيسية = الواجهة + المواد بس: نشيل قايمة المحاضرات والفهرس ووصف المحاضرات */
     var HIDE = ['المحاضرات', 'الفهرس', 'عن المحاضرات'];
     var labs = document.querySelectorAll('.shim-group-label');
