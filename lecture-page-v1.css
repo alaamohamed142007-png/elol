@@ -810,3 +810,41 @@ a.cy-slot:hover,
 .lp-opt {
   border-radius: var(--ds-radius-sm);
 }
+
+/* ================= Bento layer v2 — صفحات المحاضرات ================= */
+:root {
+  --bn-purple: #4B2FD6;
+  --bn-dark: #14121F;
+  --bn-pink: #FFD6E0;
+  --bn-lime: #C9F25C;
+  --bn-amber: #FFE08A;
+  --bn-sky: #BDE8FF;
+  --bn-ink: #14121F;
+}
+.lp-btn {
+  border: 0;
+  border-radius: 18px;
+  min-height: 48px;
+  padding: 12px 16px;
+  background: var(--bn-dark);
+  color: #fff;
+  font-weight: 800;
+  box-shadow: 0 10px 22px rgba(20, 18, 31, .16);
+}
+.lp-btn + .lp-btn { background: var(--bn-purple); box-shadow: 0 10px 22px rgba(75, 47, 214, .18); }
+.lp-btn-ghost {
+  background: #fffdf8;
+  color: var(--bn-ink);
+  border: 1px solid #e2d7c6;
+  box-shadow: none;
+}
+.lp-chip {
+  border-radius: 999px;
+  background: var(--bn-sky);
+  color: var(--bn-ink);
+  border: 0;
+}
+.lp-chips > li:nth-child(3n+1) .lp-chip { background: var(--bn-pink); }
+.lp-chips > li:nth-child(3n+2) .lp-chip { background: var(--bn-lime); }
+.lp-chips > li:nth-child(3n+3) .lp-chip { background: var(--bn-amber); }
+.lp-sec h2 { font-size: 20px; font-weight: 800; letter-spacing: -.2px; }
