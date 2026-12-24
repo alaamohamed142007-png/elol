@@ -1162,3 +1162,22 @@ a.cy-slot:hover,
 .qz-q {
   border-radius: 22px;
 }
+/* --- واجهة اللول فوق صفحات السنوات: صلاة وواتساب وتطبيق وقرآن --- */
+.cy-hero { margin: 16px 0 6px; display: grid; gap: 10px; }
+.cy-hero-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cy-hero-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 46px; padding: 10px 12px; border-radius: 16px;
+  border: 1px solid var(--ds-hairline); background: #fffdf8;
+  color: var(--ll-teal-dark); font-size: 13.5px; font-weight: 800; text-decoration: none;
+}
+.cy-hero-btn:active { transform: scale(.99); }
+.cy-hero-card {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 14px 16px; border-radius: 20px; text-decoration: none; color: inherit;
+}
+.cy-hero-apk { background: #e9f2ec; border: 1px solid rgba(60,125,104,.22); }
+.cy-hero-quran { background: #2f6a56; color: #fff; }
+.cy-hero-t { font-size: 16px; font-weight: 800; }
+.cy-hero-s { font-size: 12px; opacity: .85; }
+.cy-year-label { margin: 2px 0 0; font-size: 13.5px; font-weight: 700; color: var(--ll-teal-dark); }
