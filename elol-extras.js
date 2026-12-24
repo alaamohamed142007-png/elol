@@ -2395,7 +2395,7 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
       document.head.appendChild(st);
     }
 
-    var BENTO_COLORS = ['b-purple', 'b-pink', 'b-lime', 'b-amber', 'b-sky', 'b-purple'];
+    var BENTO_COLORS = ['b-pink', 'b-lime', 'b-amber', 'b-sky'];
     var SUBJ_ICON = {
     'health-assessment-clinical': '<path d="M6 3.5v4a4 4 0 0 0 8 0v-4"/><path d="M10 11.5v2.5a4.8 4.8 0 0 0 9.6 0v-2"/><circle cx="19.6" cy="10" r="2"/>',
     'health-assessment-theory': '<rect x="5" y="4.4" width="14" height="16" rx="2.6"/><path d="M9.4 4.4v-.6a1.4 1.4 0 0 1 1.4-1.4h2.4a1.4 1.4 0 0 1 1.4 1.4v.6"/><path d="M8.6 11h6.8"/><path d="M8.6 15h4.4"/>',
@@ -2452,7 +2452,7 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
     }
     list.forEach(function (s, i) {
       var a = document.createElement(s.href ? 'a' : 'div');
-      a.className = (i === 0 ? 'b-wide ' : '') + BENTO_COLORS[i % BENTO_COLORS.length] + (s.ready ? '' : ' b-soon');
+      a.className = (i === 0 ? 'b-wide b-purple' : BENTO_COLORS[(i - 1) % BENTO_COLORS.length]) + (s.ready ? '' : ' b-soon');
       if (s.href) a.href = s.href;
       a.setAttribute('aria-label', s.name + ' — ' + s.meta);
       a.innerHTML = '<span class="b-tag">' + (s.ready ? 'جاهزة' : 'قريبًا') + '</span>' +
