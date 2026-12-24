@@ -115,10 +115,14 @@
     function subjects() {
       var d = window.ELOL && window.ELOL.data;
       if (!d || !d.years || !d.years.length) return [];
-      var saved = null;
-      try { saved = localStorage.getItem('elol:year'); } catch (e) {}
-      var y = null, i;
-      for (i = 0; i < d.years.length; i++) if (d.years[i].id === saved) y = d.years[i];
+      /* السنة المعروضة على الصفحة نفسها: ?year= أو اللي التبديل حطها،
+         وإلا السنة الحالية — مش سنة قديمة محفوظة من زمان */
+      var want = null, i;
+      var q = /[?&]year=([a-z0-9-]+)/.exec(window.location.search || '');
+      if (q) want = q[1];
+      if (!want) want = document.documentElement.getAttribute('data-elol-year');
+      var y = null;
+      if (want) for (i = 0; i < d.years.length; i++) if (d.years[i].id === want) y = d.years[i];
       if (!y) for (i = 0; i < d.years.length; i++) if (d.years[i].current) y = d.years[i];
       if (!y) y = d.years[0];
       var list = [];
