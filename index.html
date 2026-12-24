@@ -286,8 +286,9 @@
     <script>
       /* امسح إعداد وضع المذاكرة القديم، فهو لم يعد مستخدمًا. */
       try { localStorage.removeItem('elol-study-v1'); } catch (e) {}
-      /* الاسم اللي الزائر كتبه بيتحفظ (elol:name)، فالبوابة بتتخطاه بعد أول مرة. */
-      try { if ((localStorage.getItem('elol:name') || '').trim()) document.documentElement.classList.add('elol-returning'); } catch (e) {}
+      /* البوابة (صلّي على النبي) بتظهر أول فتحة في كل جلسة، وبعد كده بتتخطى
+         لحد ما الجلسة تخلص — والاسم بيفضل محفوظ فمش بيكتبه تاني. */
+      try { if (sessionStorage.getItem('elol:gate-done') === '1') document.documentElement.classList.add('elol-returning'); } catch (e) {}
       window.addEventListener('pageshow', function (event) { if (event.persisted) window.location.reload(); });
       document.documentElement.classList.remove('ll-big', 'll-night');
     </script>

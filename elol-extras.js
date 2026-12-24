@@ -3249,6 +3249,33 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
   }, true);
 
   var name = saved();
+
+  function sessionDone() {
+    try { return sessionStorage.getItem('elol:gate-done') === '1'; } catch (e) { return false; }
+  }
+  function markSession() {
+    try { sessionStorage.setItem('elol:gate-done', '1'); } catch (e) {}
+  }
+
+  /* أول فتحة في الجلسة: البوابة تظهر بالاسم مليان، والزائر هو اللي يدوس */
+  if (!sessionDone()) {
+    showGate();
+    if (name) {
+      var t0 = setInterval(function () {
+        var input = gateInput();
+        if (input) {
+          if (!input.value) type(input, name);
+          clearInterval(t0);
+        }
+      }, 150);
+      setTimeout(function () { clearInterval(t0); }, 6000);
+    }
+    document.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('.ll-intro-btn')) markSession();
+    }, true);
+    return;
+  }
+
   if (!name) { showGate(); return; }
 
   var tries = 0;
