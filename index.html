@@ -251,7 +251,7 @@
         } catch (e) {}
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-exams-v10.js"></script>
+    <script type="module" crossorigin src="./assets/index-exams-v10.js?v=123"></script>
     <style>
       /* static fallback shown before the app boots (and to crawlers); replaced by the app */
       .ll-fallback{display:none!important;max-width:720px;margin:0 auto;padding:28px 20px 40px;background:var(--ds-page,#f2ebdf);color:var(--ds-ink,#33302b);font-family:var(--ds-font-text,"Cairo",-apple-system,"Helvetica Neue",Arial,sans-serif);line-height:1.75}
@@ -392,7 +392,7 @@
       </div>
     </div>
 
-    <script src="./elol-extras.js" defer></script>
+    <script src="./elol-extras.js?v=123" defer></script>
     <script>
       /* offline support + video download (added 2026-12-17) */
       (function () {
@@ -404,11 +404,28 @@
 
         /* --- service worker: shell precached, PDFs cached as they are opened --- */
         if ('serviceWorker' in navigator) {
+          /* أي نسخة جديدة تاخد مكان القديمة على طول، والصفحة تعيد تحميل نفسها مرة واحدة */
+          var swReloaded = false;
+          navigator.serviceWorker.addEventListener('controllerchange', function () {
+            if (swReloaded) return;
+            swReloaded = true;
+            window.location.reload();
+          });
+          function swUpdate() {
+            try {
+              navigator.serviceWorker.getRegistrations().then(function (rs) {
+                for (var i = 0; i < rs.length; i++) { try { rs[i].update(); } catch (e) {} }
+              }).catch(function () {});
+            } catch (e) {}
+          }
           window.addEventListener('load', function () {
             navigator.serviceWorker
               .register('./sw.js', { scope: './', updateViaCache: 'none' })
-              .then(function (reg) { try { reg.update(); } catch (e) {} })
+              .then(function (reg) { try { reg.update(); } catch (e) {} swUpdate(); })
               .catch(function () {});
+          });
+          document.addEventListener('visibilitychange', function () {
+            if (document.visibilityState === 'visible') swUpdate();
           });
         }
 
