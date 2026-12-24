@@ -2352,6 +2352,18 @@ var RECITERS=[{n:"محمد صديق المنشاوي",s:"https://cdn.mp3quran.ne
 
     group.id = group.id || 'll-lectures';
     group.classList.add('ll-lectures-group');
+    /* المستخدم طلب إن قايمة المحاضرات متظهرش في الرئيسية — المحاضرات مكانها صفحة المادة */
+    group.style.display = 'none';
+    /* الرئيسية = الواجهة + المواد بس: نشيل قايمة المحاضرات والفهرس ووصف المحاضرات */
+    var HIDE = ['المحاضرات', 'الفهرس', 'عن المحاضرات'];
+    var labs = document.querySelectorAll('.shim-group-label');
+    for (var li = 0; li < labs.length; li++) {
+      var lt = (labs[li].textContent || '').trim();
+      if (HIDE.indexOf(lt) < 0) continue;
+      labs[li].style.display = 'none';
+      var par = labs[li].closest('.shim-group') || labs[li].parentElement;
+      if (par && par !== group) par.style.display = 'none';
+    }
 
     var sec = document.createElement('section');
     sec.className = 'shim-group is-heading ll-subjects';
