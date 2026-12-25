@@ -2,7 +2,7 @@
    Shell (HTML, JS, CSS, fonts, avatar, background, og-cover) is precached on
    install. PDFs, audio and lecture images are cached the first time they are
    opened. Videos stay network-only on purpose (too big to keep on a phone). */
-const VERSION = 'v124';
+const VERSION = 'v125';
 const SHELL = 'elol-shell-' + VERSION;
 // Keep existing offline downloads; only the shell changed.
 const RUNTIME = 'elol-runtime-v14';
@@ -14,7 +14,10 @@ function isRetiredStats(pathname) {
   try { pathname = decodeURIComponent(pathname); } catch (e) { return false; }
   return pathname === BASE + 'stats.html' || pathname === BASE + 'stats.json';
 }
-const VIDEO_RE = /\/media\/[^/]*\.(mp4|webm|mov|m4v)$/i;
+/* Media (lecture videos, lecture audio) is network-only: iOS Safari will not
+   play media that a service worker answers through fetch(). */
+const MEDIA_RE = /\.(mp4|m4v|webm|mov|m4a)$/i;
+const MEDIA_DIR_RE = /\/videos\/|\/audio\/theory-obgyn\//i;
 /* small audio files (gate salawat, greeting, khair) are precached so the
    "صلّي على النبي" button and the name gate keep working with no connection */
 const AUDIO = ['gate-salawat-v2.mp3', 'greeting.mp3', 'khair.mp3', 'salawat.mp3', 'salawat-v2.mp3'];
@@ -271,7 +274,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (/\/sw\.js$/i.test(url.pathname)) return; // never intercept our own script
-  if (VIDEO_RE.test(url.pathname)) return; // videos: network only
+  if (MEDIA_RE.test(url.pathname) || MEDIA_DIR_RE.test(url.pathname)) return; // media: network only
 
   if (/\.pdf$/i.test(url.pathname)) {
     event.respondWith(cacheFirst(req, url, RUNTIME));
@@ -286,7 +289,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (/\/(?:assets|audio)\//.test(url.pathname) ||
-      /\.(?:png|jpe?g|webp|svg|gif|mp3|m4a|wav|ogg)$/i.test(url.pathname)) {
+      /\.(?:png|jpe?g|webp|svg|gif|mp3|wav|ogg)$/i.test(url.pathname)) {
     event.respondWith(cacheFirst(req, url, RUNTIME));
     return;
   }
