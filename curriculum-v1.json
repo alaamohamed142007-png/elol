@@ -166,7 +166,9 @@
           "id": "nursing-practice",
           "name": "الممارسة التمريضية",
           "en": "Nursing Practice",
-          "state": "empty"
+          "state": "live",
+          "url": "y/spec-2/nursing-practice/",
+          "meta": "٧ ملفات · PDF لكل محاضرة"
         },
         {
           "id": "biostatistics",
